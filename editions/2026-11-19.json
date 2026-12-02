@@ -70,12 +70,7 @@
     0.5
    ]
   ],
-  "image": {
-   "src": "img/wealthfolio__wealthfolio.jpg",
-   "from": "https://raw.githubusercontent.com/wealthfolio/wealthfolio/HEAD/apps/frontend/public/screenshot.webp",
-   "w": 1400,
-   "h": 1220
-  }
+  "image": null
  },
  {
   "title": "Twenty",
@@ -328,12 +323,7 @@
     0.4
    ]
   ],
-  "image": {
-   "src": "img/croffasia__itsaplan.jpg",
-   "from": "https://raw.githubusercontent.com/croffasia/itsaplan/HEAD/assets/screenshots/tour.gif",
-   "w": 1400,
-   "h": 837
-  }
+  "image": null
  },
  {
   "title": "AFFiNE",
