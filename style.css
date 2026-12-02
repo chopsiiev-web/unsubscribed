@@ -116,6 +116,7 @@ nav.top a{text-decoration:none;padding:6px 0}nav.top a span{color:var(--mute);fo
 .tile h2{font:600 22px/1.15 Fraunces,serif;margin:0}.tile p{margin:0;font:400 13px 'IBM Plex Mono',monospace;color:var(--mute)}
 .tile .tp s{color:var(--cancel);font-weight:600}.tile .tn b{color:var(--ink);font-size:18px}
 .more{font:400 13px 'IBM Plex Mono',monospace;color:var(--mute);margin-top:28px}
+.src{font:400 12px/1.4 'IBM Plex Mono',monospace;color:var(--mute);margin:0 0 4px}.src a{color:var(--mute)}
 .about{max-width:680px}.about section{margin:0 0 30px}.about h2{font:600 24px/1.2 Fraunces,serif;margin:0 0 8px}.about p{margin:0 0 8px;font-size:16px;line-height:1.55}.about a{color:var(--ink)}
 .rules{border-collapse:collapse;width:100%;margin:8px 0 14px;font:400 13px/1.4 'IBM Plex Mono',monospace}
 .rules th{text-align:left;font-weight:600;color:var(--mute);padding:6px 10px 6px 0;border-bottom:1px solid var(--rule)}
