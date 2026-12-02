@@ -1,0 +1,177 @@
+[
+ {
+  "title": "dbx",
+  "intro": "Open-source database client for people who work with a lot of different kinds of databases.",
+  "kind": "cancel",
+  "body": "DataGrip costs €10.90 a month for one person. dbx is free, and the README lists a lot of databases it works with. You can run it on your desktop or in Docker. If a driver breaks on your setup there's nobody to call, and that's a fair reason to keep paying for DataGrip. 483 people have worked on dbx so far and someone pushed a commit today.",
+  "verdict": "If all you do is browse tables and run queries, a free client does the job and DataGrip can go.",
+  "other_side": "Keep paying if your whole day already runs on DataGrip and you don't want to move it.",
+  "facts": {
+   "repo": "t8y2/dbx",
+   "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+   "language": "Rust",
+   "stars": 32186,
+   "starsSince": 145,
+   "created": "2026-04-29",
+   "last_commit": "2026-12-02",
+   "license": "Apache-2.0",
+   "contributors": 483,
+   "commits": 10267,
+   "days_old": 217,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 32,
+   "replaces": "JetBrains DataGrip",
+   "plan": "DataGrip Commercial (Individuals)",
+   "price": "€10.90",
+   "per": "month",
+   "price_quote": "€10.90 per month incl. VAT €13.41",
+   "pricing_url": "https://www.jetbrains.com/datagrip/buy/",
+   "readme_excerpt": "    100+ databases in 25 MB. Desktop, Docker, CLI, built-in AI assistant, and MCP Server.                                                                                                                               English |  前往中文版本  |  Polski                              ## ❤️ Sponsors                 JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databases, websites, RemoteApp, VirtualApp, and more.  Visit JumpServer                    RainYun is a cloud service provider offering cloud servers, physical servers, game hosting, and developer-friendly infrastructure services.  Visit RainYun                    HuaLongAI is a model API relay built for heavy AI developers, offering 100% official-source Codex and Claude models with transparent token-level billing, enterprise contracts, and invoicing.  Visit HuaLongAI                    UCloud is the first public cloud provider listed on China's STAR Market, with 28 global regions for cloud hosting, databases, and CDN; its AstraFlow platform offers one-click access to 200+ mainstream LLMs.  Enterprise access: after completing enterprise certification, contact the platform for details if you need access to frontier models.  Visit UCloud                    x6.ai connects Claude, GPT, Gemini, Grok, and 100+ mainstream models, including leading Chinese models, with a single API key, with a ",
+   "url": "https://github.com/t8y2/dbx",
+   "strongest_verdict": "cancel",
+   "stars_today": 145,
+   "stars_average_day": 148,
+   "forks_today": 19,
+   "forks_average_day_before": 12.6,
+   "commits_last_12_weeks": 4055,
+   "commits_last_full_week": 366,
+   "issues_opened_last_days": 235,
+   "issue_window_days": 7,
+   "owner_public_repos": 28,
+   "owner_stars_all_repos": 35617,
+   "owner_other_top_repos": [
+    [
+     "motty",
+     3035
+    ],
+    [
+     "unihub",
+     272
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Backend & databases",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    39.2
+   ],
+   [
+    "TypeScript",
+    30.9
+   ],
+   [
+    "Vue",
+    15.8
+   ],
+   [
+    "Go",
+    6.6
+   ],
+   [
+    "Java",
+    6.3
+   ],
+   [
+    "JavaScript",
+    0.6
+   ]
+  ],
+  "image": {
+   "src": "img/t8y2__dbx.jpg",
+   "from": "https://dl.dbxio.com/assets/screenshot-light.png",
+   "w": 1400,
+   "h": 876
+  }
+ },
+ {
+  "title": "SignuDoc",
+  "intro": "An open-source e-signature app for teams that send contracts out to be signed, and you deploy it on your own accounts.",
+  "kind": "cancel",
+  "body": "DocuSign Personal is 9 € a month on the yearly plan. SignuDoc covers the main part of that. You send a PDF for signature and it keeps the sealed copy with the audit certificate. It runs on your own hosting accounts, so if something breaks you fix it yourself, and the README says the free plans there are enough for about 250 documents a month. There was a commit today and it got a lot more stars than it usually does.",
+  "verdict": "If you don't send that many documents and you can click a deploy button on Vercel, you can cancel DocuSign.",
+  "other_side": "Keep paying if you want someone else on the hook when a signature fails.",
+  "facts": {
+   "repo": "NYLLON-SOFTWARE/SignuDoc",
+   "description": "Open-source document signature platform. Not affiliated with DocuSign.",
+   "language": "TypeScript",
+   "stars": 3940,
+   "starsSince": 58,
+   "created": "2026-03-26",
+   "last_commit": "2026-12-02",
+   "license": "MIT",
+   "contributors": 21,
+   "commits": 631,
+   "days_old": 251,
+   "days_since_commit": 0,
+   "issues_ever": 117,
+   "stars_per_issue": 34,
+   "replaces": "DocuSign eSignature",
+   "plan": "Personal",
+   "price": "9 €",
+   "per": "month",
+   "price_quote": "Personal Para indivíduos e empresários em nome individual com necessidades básicas de assinatura eletrónica 9 € /mês 108 € faturado anualmente",
+   "pricing_url": "https://www.docusign.com/products-and-pricing",
+   "readme_excerpt": "        An e-signature app for your own organization, on your own Vercel account.  Upload a PDF, place fields, send signing links, and keep the sealed, signed copy with its audit certificate.           or  copy this to your LLM        Features  ·  SignuDoc vs DocuSign  ·  What it costs  ·  Get started  ·  Self-hosting guide    ## Why SignuDoc **No seats to pay for.** SignuDoc is open source, and the Deploy button sets it up on free plans from Vercel, Neon and Resend, which carry about 250 documents a month for $0. A 15-person team pays DocuSign $8,100 a year for Business Pro seats, or $5,400 for Standard. SignuDoc costs the same whether one person sends or fifty. **No envelope allowance to watch.** DocuSign's Standard and Business Pro plans include 100 envelopes per user per year. SignuDoc has no limit of its own. What you can send depends on your hosting plans, and the free ones carry about 250 documents a month. **Your documents stay in your accounts.** PDFs live in a private Vercel Blob store and everything else in a Neon Postgres database, both in your name and in the region you choose. Nobody else hosts your agreements, and the code is yours to read, change and run. **Evidence anyone can check.** Every finished PDF and its audit certificate carry a PAdES seal that PDF readers check for changes, the audit trail is hash-chained so an edited or deleted row shows, and anyone holding a copy can check it on the install's public Verify page. **One click, nothing to look after.*",
+   "url": "https://github.com/NYLLON-SOFTWARE/SignuDoc",
+   "strongest_verdict": "cancel",
+   "stars_today": 58,
+   "stars_average_day": 16,
+   "forks_today": 4,
+   "forks_average_day_before": 29.2,
+   "commits_last_12_weeks": 412,
+   "commits_last_full_week": 50,
+   "issues_opened_last_days": 108,
+   "issue_window_days": 30,
+   "owner_public_repos": 4,
+   "owner_stars_all_repos": 5351,
+   "owner_other_top_repos": [
+    [
+     "ember-cloudflare",
+     1376
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Legal & e-signature",
+   "audience": "Small team",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    77.0
+   ],
+   [
+    "JavaScript",
+    22.6
+   ],
+   [
+    "CSS",
+    0.2
+   ],
+   [
+    "PLpgSQL",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/nyllon-software__signudoc.jpg",
+   "from": "https://raw.githubusercontent.com/NYLLON-SOFTWARE/SignuDoc/HEAD/docs/images/banner.png",
+   "w": 1400,
+   "h": 700
+  }
+ }
+]
