@@ -1,0 +1,446 @@
+[
+ {
+  "title": "Twenty",
+  "intro": "An open-source CRM for technical teams who'd rather set up their sales tool in code and keep it under version control.",
+  "kind": "try",
+  "body": "In Twenty, deals and fields are set up in code, and the team deploys them along with the rest of their code. The README says it's made for technical teams. 808 people have contributed so far. Salesforce Starter Suite costs $25 a user a month. Self-hosting Twenty means someone on the team runs the server and fixes it when it goes down.",
+  "verdict": "If your developers want to run the CRM themselves, try Twenty next to Salesforce for a while and move over when the team trusts it.",
+  "other_side": "Keep paying if nobody on your team writes code or wants to look after a server.",
+  "facts": {
+   "repo": "twentyhq/twenty",
+   "description": "The open alternative to Salesforce, designed for AI.",
+   "language": "TypeScript",
+   "stars": 61835,
+   "starsSince": 57,
+   "created": "2022-12-01",
+   "last_commit": "2026-12-03",
+   "license": "NOASSERTION",
+   "contributors": 808,
+   "commits": 19783,
+   "days_old": 1463,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 62,
+   "replaces": "Salesforce Sales Cloud",
+   "plan": "Starter Suite",
+   "price": "$25",
+   "per": "user per month",
+   "price_quote": "$25 USD/User/Month (Billed monthly or annually)",
+   "pricing_url": "https://www.salesforce.com/sales/pricing/",
+   "readme_excerpt": "           The #1 Open-Source CRM      Website  ·    Documentation  ·    Roadmap   ·    Discord  ·    Figma                       # Why Twenty Twenty gives technical teams the building blocks for a custom CRM that meets complex business needs and quickly adapts as the business evolves. Twenty is the CRM you build, ship, and version like the rest of your stack.    Learn more about why we built Twenty    # Installation ###   Cloud The fastest way to get started. Sign up at [twenty.com](https://twenty.com) and spin up a workspace in under a minute, with no infrastructure to manage and always up to date. ###   Build an app Scaffold a new app with the Twenty CLI: ```bash npm install -g twenty twenty app init my-app cd my-app yarn install ``` Define objects, fields, and views as code: ```ts import { defineObject, FieldType } from 'twenty-sdk/define'; export default defineObject({ nameSingular: 'deal', namePlural: 'deals', labelSingular: 'Deal', labelPlural: 'Deals', fields: [ { name: 'name', label: 'Name', type: FieldType.TEXT }, { name: 'amount', label: 'Amount', type: FieldType.CURRENCY }, { name: 'closeDate', label: 'Close Date', type: FieldType.DATE_TIME }, ], }); ``` Then ship it to your workspace: ```bash twenty auth login --url https://your-workspace.twenty.com twenty app publish --private ``` See the [app development guide](https://docs.twenty.com/developers/extend/apps/getting-started) for objects, views, agents, and logic functions. Building with a coding agent? Install t",
+   "url": "https://github.com/twentyhq/twenty",
+   "strongest_verdict": "cancel",
+   "stars_today": 57,
+   "stars_average_day": 42,
+   "forks_today": 7,
+   "forks_average_day_before": 16.7,
+   "commits_last_12_weeks": 4212,
+   "commits_last_full_week": 577,
+   "issues_opened_last_days": 23,
+   "issue_window_days": 6,
+   "owner_public_repos": 4,
+   "owner_stars_all_repos": 62295,
+   "owner_other_top_repos": [
+    [
+     "favicon",
+     449
+    ]
+   ],
+   "price_team_of_10": 250.0
+  },
+  "tags": {
+   "domain": "Sales & CRM",
+   "audience": "Company",
+   "runs": [
+    "Your own server",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    82.0
+   ],
+   [
+    "MDX",
+    15.9
+   ],
+   [
+    "JavaScript",
+    1.7
+   ],
+   [
+    "CSS",
+    0.2
+   ],
+   [
+    "Python",
+    0.1
+   ]
+  ],
+  "image": {
+   "src": "img/twentyhq__twenty.jpg",
+   "from": "https://raw.githubusercontent.com/twentyhq/twenty/HEAD/packages/twenty-website/public/images/readme/github-cover-light.webp",
+   "w": 1400,
+   "h": 523
+  }
+ },
+ {
+  "title": "Jan",
+  "intro": "A desktop app that runs open AI models on your own computer, for anyone who wants their own private ChatGPT.",
+  "kind": "try",
+  "body": "ChatGPT Plus costs $20 a month. Jan runs open models like Llama and Qwen on your own computer, and it downloads them for you. GPT and Claude work in it too if you put in your own API keys, and you pay for those calls yourself. 193 people have worked on it. The last commit was 10 days ago.",
+  "verdict": "Run Jan next to ChatGPT Plus for a few weeks. If the local models do your daily work fine, cancel the subscription.",
+  "other_side": "Keep paying if you just want OpenAI's models and don't want to download or set up anything.",
+  "facts": {
+   "repo": "janhq/jan",
+   "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+   "language": "Rust",
+   "stars": 46356,
+   "starsSince": 29,
+   "created": "2023-08-17",
+   "last_commit": "2026-11-23",
+   "license": "NOASSERTION",
+   "contributors": 193,
+   "commits": 9595,
+   "days_old": 1204,
+   "days_since_commit": 10,
+   "issues_ever": 1000,
+   "stars_per_issue": 46,
+   "replaces": "ChatGPT Plus",
+   "plan": "Plus",
+   "price": "$20",
+   "per": "month",
+   "price_quote": "Plus Best for advanced work and productivity $20 / month",
+   "pricing_url": "https://openai.com/chatgpt/pricing/",
+   "readme_excerpt": "# Jan - Open-source ChatGPT replacement      English  ·  中文  ·  日本語                       Getting Started  -  Community  -  Changelog  -  Bug reports    Jan is bringing the best of open-source AI in an easy-to-use product. Download and run LLMs with **full control** and **privacy**. ## Installation                                          The easiest way to get started is by downloading one of the following versions for your respective operating system:       Platform     Download         Windows     jan.exe         macOS     jan.dmg         Linux (deb)     jan.deb         Linux (AppImage)     jan.AppImage         Linux (Arm64)     How-to       Download from [jan.ai](https://jan.ai/) or [GitHub Releases](https://github.com/janhq/jan/releases). ## Features - **Local AI Models**: Download and run LLMs (Llama, Gemma, Qwen, GPT-oss etc.) from HuggingFace - **Cloud Integration**: Connect to GPT models via OpenAI, Claude models via Anthropic, Mistral, Groq, MiniMax, and others - **Custom Assistants**: Create specialized AI assistants for your tasks - **OpenAI-Compatible API**: Local server at `localhost:1337` for other applications - **Model Context Protocol**: MCP integration for agentic capabilities - **Privacy First**: Everything runs locally when you want it to ## Build from Source For those who enjoy the scenic route: ### Prerequisites - Node.js ≥ 20.0.0 - Yarn ≥ 4.5.3 - Make ≥ 3.81 - Rust (for Tauri) - (macOS Apple Silicon only) MetalToolchain `xcodebuild -downloadComponent M",
+   "url": "https://github.com/janhq/jan",
+   "strongest_verdict": "cancel",
+   "stars_today": 29,
+   "stars_average_day": 39,
+   "forks_today": 2,
+   "forks_average_day_before": 7.0,
+   "commits_last_12_weeks": 792,
+   "commits_last_full_week": 0,
+   "issues_opened_last_days": 71,
+   "issue_window_days": 30,
+   "owner_public_repos": 48,
+   "owner_stars_all_repos": 54351,
+   "owner_other_top_repos": [
+    [
+     "cortex.cpp",
+     2746
+    ],
+    [
+     "ichigo",
+     2494
+    ],
+    [
+     "awesome-local-ai",
+     2062
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    56.6
+   ],
+   [
+    "TypeScript",
+    39.6
+   ],
+   [
+    "Python",
+    1.2
+   ],
+   [
+    "JavaScript",
+    1.0
+   ],
+   [
+    "Swift",
+    0.4
+   ],
+   [
+    "Shell",
+    0.3
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Firecrawl",
+  "intro": "Open source tool from the people who make Firecrawl Cloud that turns web pages into clean Markdown for AI agents to read.",
+  "kind": "try",
+  "body": "Firecrawl Cloud's Hobby plan is $16 a month if you pay for the year. This repo is the self-hosted version from the same company. Firecrawl Local is one binary that runs on your machine and serves the Firecrawl API on localhost. The README says Cloud has search and Alexandria and Local doesn't. If you self-host the full server, you run it and you fix it. 181 people have contributed to it. It got 839 stars today. On a normal day it gets about 224.",
+  "verdict": "If you mostly scrape pages, run Firecrawl Local next to Cloud for a bit. When it covers all your work you can drop Cloud.",
+  "other_side": "Keep paying if you need search or Alexandria, or you just don't want to run anything.",
+  "facts": {
+   "repo": "firecrawl/firecrawl",
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "language": "TypeScript",
+   "stars": 215752,
+   "starsSince": 839,
+   "created": "2024-04-15",
+   "last_commit": "2026-12-02",
+   "license": "AGPL-3.0",
+   "contributors": 181,
+   "commits": 7047,
+   "days_old": 962,
+   "days_since_commit": 1,
+   "issues_ever": 1000,
+   "stars_per_issue": 216,
+   "replaces": "Firecrawl Cloud",
+   "plan": "Hobby",
+   "price": "$16",
+   "per": "month",
+   "price_quote": "Hobby: $19/month billed monthly, or $16/month billed annually, for 5,000 credits per month",
+   "pricing_url": "https://www.firecrawl.dev/pricing",
+   "readme_excerpt": "                                                               --- # **🔥 Firecrawl** **Knowledge infrastructure to make your agents smarter.** Firecrawl connects your agents to the web, and to [Alexandria](#alexandria), our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. - **[Firecrawl Local](#firecrawl-local).** One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API on localhost. - **[Firecrawl Cloud](#firecrawl-cloud).** Everything Local does, at scale, with nothing to run. Cloud adds search and [Alexandria](https://alexandria.firecrawl.dev). - **[Self-hosting](#self-hosting).** Deploy the full Firecrawl server from `apps/api` on your own infrastructure. Try it now, with no signup or API key: ```bash npx -y firecrawl-cli@latest scrape https://firecrawl.dev ``` _Pst. Hey, you, join our stargazers :)_       --- ## Firecrawl Cloud Firecrawl Cloud runs everything Firecrawl Local does at scale, with no browser or machine of your own to look after. It also adds search, [Alexandria](#alexandria), Interact and Agent, all through a single API. - **Wo",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "strongest_verdict": "cancel",
+   "stars_today": 839,
+   "stars_average_day": 224,
+   "forks_today": 21,
+   "forks_average_day_before": 53.8,
+   "commits_last_12_weeks": 766,
+   "commits_last_full_week": 84,
+   "issues_opened_last_days": 52,
+   "issue_window_days": 23,
+   "owner_public_repos": 100,
+   "owner_stars_all_repos": 314482,
+   "owner_other_top_repos": [
+    [
+     "open-lovable",
+     28998
+    ],
+    [
+     "anydoc",
+     23824
+    ],
+    [
+     "pdf-inspector",
+     20189
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Company",
+   "runs": [
+    "Your own server",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    73.2
+   ],
+   [
+    "Python",
+    10.1
+   ],
+   [
+    "Rust",
+    5.2
+   ],
+   [
+    "Java",
+    2.8
+   ],
+   [
+    "PHP",
+    2.2
+   ],
+   [
+    "Elixir",
+    1.7
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "It's a Plan",
+  "intro": "An issue tracker you host yourself, for teams where AI agents take tasks from the same board as the people do.",
+  "kind": "try",
+  "body": "Linear Basic costs $10 per user a month. This one says in the README that it works as a plain issue tracker from day one. You have to run it on your own server though, and the agents need your API key or your own Claude Code or Codex account. It has 65 contributors and the last commit was yesterday. It's still young, and when it breaks nobody's on call but you.",
+  "verdict": "Worth trying next to Linear if your team already has a server and wants agents on the board.",
+  "other_side": "Keep paying if nobody on your team wants to look after a server.",
+  "facts": {
+   "repo": "croffasia/itsaplan",
+   "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
+   "language": "TypeScript",
+   "stars": 2850,
+   "starsSince": 25,
+   "created": "2026-07-14",
+   "last_commit": "2026-12-02",
+   "license": "AGPL-3.0",
+   "contributors": 65,
+   "commits": 747,
+   "days_old": 142,
+   "days_since_commit": 1,
+   "issues_ever": 237,
+   "stars_per_issue": 12,
+   "replaces": "Linear",
+   "plan": "Basic",
+   "price": "$10",
+   "per": "user per month",
+   "price_quote": "Basic $10 per user/month",
+   "pricing_url": "https://linear.app/pricing",
+   "readme_excerpt": "    # The open-source Linear alternative where AI agents take issues like teammates Use it as a regular issue tracker from day one. When you are ready, give an agent an issue the way you give it to a colleague, and review the result yourself or let another agent check it. Put agents on a schedule, or build a workflow that passes an issue from agent to agent. Self-hosted, on your own server.         If It's a Plan looks useful to you, star the repo ⭐ and [leave a review on Product Hunt](https://www.producthunt.com/products/it-s-a-plan/reviews).  For news and updates, [follow us on Threads](https://www.threads.com/@itsaplandev).                   **Trusted by**                     [All teams](ADOPTERS.md) · [Add your team →](https://itsaplan.dev/account/showcase)   ## Why It's a Plan - **Agents as project members.** Each gets a role, permissions and an assignee slot, and works on the same board as your people. - **Two kinds of agents.** Internal agents run on your server, on any model with your API key. External agents run on your machine through [`@itsaplan/runner`](packages/runner), under your own Claude Code, Codex, Copilot CLI or opencode account. - **Any kind of work.** Software, marketing, design, support, sales, operations, research. - **Yours to run.** Your server and your database. ## Community features | Area | What you get | | --------- | ------------------------------------------------------------------------------------- | | Product management | Kanban, table, time",
+   "url": "https://github.com/croffasia/itsaplan",
+   "strongest_verdict": "try",
+   "stars_today": 25,
+   "stars_average_day": 20,
+   "forks_today": 1,
+   "forks_average_day_before": 3.6,
+   "commits_last_12_weeks": 462,
+   "commits_last_full_week": 47,
+   "issues_opened_last_days": 74,
+   "issue_window_days": 30,
+   "owner_public_repos": 10,
+   "owner_stars_all_repos": 3065,
+   "owner_other_top_repos": [
+    [
+     "cc-blueprint-toolkit",
+     199
+    ]
+   ],
+   "price_team_of_10": 100.0
+  },
+  "tags": {
+   "domain": "Project management",
+   "audience": "Small team",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": true
+  },
+  "langs": [
+   [
+    "TypeScript",
+    98.4
+   ],
+   [
+    "JavaScript",
+    1.0
+   ],
+   [
+    "CSS",
+    0.4
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "AFFiNE",
+  "intro": "An open-source workspace with docs and whiteboards in one place, for people who keep their work in Notion.",
+  "kind": "cancel",
+  "body": "AFFiNE got 463 stars today. On a normal day it gets about 52.\n\nThe README calls it local-first and says it's an alternative to Notion and Miro. Notion Plus costs €9.50 per seat a month.\n\nIf you want it for a team you have to self-host it and run it yourself, and nobody picks up when it breaks. It has 296 contributors and the last commit was today.",
+  "verdict": "If you mostly write and sketch on your own, or you can host it yourself for the team, you can cancel Notion Plus.",
+  "other_side": "Keep paying if your team needs it hosted and wants someone else to keep it running.",
+  "facts": {
+   "repo": "toeverything/AFFiNE",
+   "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+   "language": "TypeScript",
+   "stars": 81889,
+   "starsSince": 463,
+   "created": "2022-07-31",
+   "last_commit": "2026-12-03",
+   "license": "NOASSERTION",
+   "contributors": 296,
+   "commits": 11660,
+   "days_old": 1586,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 82,
+   "replaces": "Notion",
+   "plan": "Plus",
+   "price": "€9.50",
+   "per": "user per month",
+   "price_quote": "Plus* €9.50 per seat / month For small teams and professionals to work together.",
+   "pricing_url": "https://www.notion.com/pricing",
+   "readme_excerpt": "      AFFiNE.Pro    Write, Draw and Plan All at Once               A privacy-focused, local-first, open-source, and ready-to-use alternative for Notion & Miro.   One hyper-fused platform for wildly creative minds.                  Home Page  |  Discord  |  Live Demo  |  Blog  |  Documentation      [ ](https://github.com/toeverything/AFFiNE/releases/latest) [![All Contributors][all-contributors-badge]](#contributors) [![TypeScript-version-icon]](https://www.typescriptlang.org/)        Docs, canvas and tables are hyper-merged with AFFiNE - just like the word affine (əˈfʌɪn | a-fine).            ## Getting started & staying tuned with us. Star us, and you will receive all release notifications from GitHub without any delay!   ## What is AFFiNE [AFFiNE](https://affine.pro) is an open-source, all-in-one workspace and an operating system for all the building blocks that assemble your knowledge base and much more -- wiki, knowledge management, presentation and digital assets. It's a better alternative to Notion and Miro. ## Features **A true canvas for blocks in any form. Docs and whiteboard are now fully merged.** - Many editor apps claim to be a canvas for productivity, but AFFiNE is one of the very few which allows you to put any building block on an edgeless canvas -- rich text, sticky notes, any embedded web pages, multi-view databases, linked pages, shapes and even slides. We have it all. **Multimodal AI partner ready to kick in any work** - Write up a professional work report",
+   "url": "https://github.com/toeverything/AFFiNE",
+   "strongest_verdict": "cancel",
+   "stars_today": 463,
+   "stars_average_day": 52,
+   "forks_today": 7,
+   "forks_average_day_before": 25.5,
+   "commits_last_12_weeks": 211,
+   "commits_last_full_week": 109,
+   "issues_opened_last_days": 59,
+   "issue_window_days": 30,
+   "owner_public_repos": 36,
+   "owner_stars_all_repos": 90554,
+   "owner_other_top_repos": [
+    [
+     "blocksuite",
+     6117
+    ],
+    [
+     "OctoBase",
+     2096
+    ],
+    [
+     "awesome-affine",
+     179
+    ]
+   ],
+   "price_team_of_10": 95.0
+  },
+  "tags": {
+   "domain": "Notes & knowledge",
+   "audience": "Small team",
+   "runs": [
+    "Desktop app",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    81.1
+   ],
+   [
+    "Rust",
+    11.9
+   ],
+   [
+    "Swift",
+    4.7
+   ],
+   [
+    "Kotlin",
+    1.1
+   ],
+   [
+    "PLpgSQL",
+    0.4
+   ],
+   [
+    "JavaScript",
+    0.4
+   ]
+  ],
+  "image": {
+   "src": "img/toeverything__affine.jpg",
+   "from": "https://github.com/toeverything/AFFiNE/assets/79301703/49a426bb-8d2b-4216-891a-fa5993642253",
+   "w": 1400,
+   "h": 994
+  }
+ }
+]
