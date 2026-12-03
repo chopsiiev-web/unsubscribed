@@ -22,7 +22,7 @@ const vals=(d,k)=>Array.isArray(d[k])?d[k]:[d[k]];
 function read(){const p=new URLSearchParams(location.hash.slice(1));KEYS.forEach(k=>{sel[k]=new Set((p.get(k)||'').split('|').filter(Boolean))});
  q=p.get('q')||'';sort=p.get('sort')||'saving';document.getElementById('q').value=q;document.getElementById('sort').value=sort}
 function write(){const p=new URLSearchParams();KEYS.forEach(k=>{if(sel[k].size)p.set(k,[...sel[k]].join('|'))});if(q)p.set('q',q);if(sort!=='saving')p.set('sort',sort);
- history.replaceState(null,'',p.toString()?'#'+p.toString():location.pathname)}
+ history.replaceState(null,'',location.pathname+location.search+(p.toString()?'#'+p.toString():''))}
 const hitQ=d=>!q||(d.title+' '+d.repo+' '+d.replaces+' '+d.intro).toLowerCase().includes(q.toLowerCase());
 const pass=(d,skip)=>hitQ(d)&&KEYS.every(k=>k===skip||!sel[k].size||vals(d,k).some(v=>sel[k].has(v)));
 const nf=new Intl.NumberFormat('en');
