@@ -1,0 +1,238 @@
+[
+ {
+  "title": "mini-swe-agent",
+  "intro": "A small open-source coding agent that runs in the terminal and helps developers fix issues there.",
+  "kind": "try",
+  "body": "Devin Teams costs $80 a month for shared credits. mini-swe-agent you host and run yourself, and the whole agent is a short Python file. It's from the team that made SWE-agent. The README says it does better than Claude Code and Codex on DeepSWE.",
+  "verdict": "If your team works in the terminal, try it next to Devin for a while, and if it keeps up you can cancel Devin later.",
+  "other_side": "Keep paying if you want a hosted agent and nobody on your team wants to run one themselves.",
+  "facts": {
+   "repo": "SWE-agent/mini-swe-agent",
+   "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
+   "language": "Python",
+   "stars": 10295,
+   "starsSince": 35,
+   "created": "2025-06-28",
+   "last_commit": "2026-11-23",
+   "license": "MIT",
+   "contributors": 39,
+   "commits": 1022,
+   "days_old": 524,
+   "days_since_commit": 11,
+   "issues_ever": 297,
+   "stars_per_issue": 35,
+   "replaces": "Devin",
+   "plan": "Teams",
+   "price": "$80",
+   "per": "month",
+   "price_quote": "$80 per month Shared on-demand credits for up to 100 members",
+   "pricing_url": "https://devin.ai/pricing",
+   "readme_excerpt": "        # The minimal AI software engineering agent 📣 [mini-swe-agent now powers Ramp SWE-Bench](https://labs.ramp.com/swebench)  📣 [mini-swe-agent beats Claude Code and Codex on DeepSWE](https://deepswe.datacurve.ai/blog#evaluation-harness)  📣 [Run mini-swe-agent on our new & extremely challenging benchmark, ProgramBench](https://mini-swe-agent.com/latest/usage/programbench/)  📣 [New tutorial on building minimal AI agents](https://minimal-agent.com/) [ ](https://mini-swe-agent.com/latest/) [ ](https://join.slack.com/t/swe-bench/shared_invite/zt-36pj9bu5s-o3_yXPZbaH2wVnxnss1EkQ) [ ](https://pypi.org/project/mini-swe-agent/) > [!WARNING] > This is **mini-swe-agent v2**. Read the [migration guide](https://mini-swe-agent.com/latest/advanced/v2_migration/). For the previous version, check out the [v1 branch](https://github.com/SWE-agent/mini-swe-agent/tree/v1). In 2024, we built [SWE-bench](https://github.com/swe-bench/SWE-bench) & [SWE-agent](https://github.com/swe-agent/swe-agent) and helped kickstart the coding agent revolution. We now ask: **What if our agent was 100x simpler, and still worked nearly as well?** `mini` is - **Widely adopted**: Used by Meta, NVIDIA, Essential AI, IBM, Nebius, Anyscale, Princeton University, Stanford University, and many more. - **Minimal**: Just some 100 lines of python for the [agent class](https://github.com/SWE-agent/mini-swe-agent/blob/main/src/minisweagent/agents/default.py) (and a bit more for the [environment](https://github.com/SWE-agen",
+   "url": "https://github.com/SWE-agent/mini-swe-agent",
+   "strongest_verdict": "cancel",
+   "stars_today": 35,
+   "stars_average_day": 20,
+   "forks_today": 2,
+   "forks_average_day_before": 4.7,
+   "commits_last_12_weeks": 0,
+   "commits_last_full_week": 0,
+   "issues_opened_last_days": 7,
+   "issue_window_days": 30,
+   "owner_public_repos": 10,
+   "owner_stars_all_repos": 31937,
+   "owner_other_top_repos": [
+    [
+     "SWE-agent",
+     20920
+    ],
+    [
+     "SWE-ReX",
+     670
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    100.0
+   ]
+  ],
+  "image": {
+   "src": "img/swe-agent__mini-swe-agent.jpg",
+   "from": "https://raw.githubusercontent.com/SWE-agent/swe-agent-media/main/media/mini/gif/mini.gif?raw=true",
+   "w": 1400,
+   "h": 1001
+  }
+ },
+ {
+  "title": "Pi",
+  "intro": "An open-source coding agent for the terminal, for developers who'd rather shape their own tools.",
+  "kind": "try",
+  "body": "Pi installs with one curl line. You change how it works with extensions and packages people share over npm or git. The README says it skips sub-agents and plan mode, so you build those yourself or find someone's package. It's self-hosted. Claude Pro is $20 a month. Paid for the year it comes to $17. Pi has 323 contributors and the last commit was today.",
+  "verdict": "If you like building your own setup, run Pi next to Claude Code for a while. Cancel only when Pi gets you through a normal day of work.",
+  "other_side": "Keep paying if you want plan mode and sub-agents and don't want to build them yourself.",
+  "facts": {
+   "repo": "earendil-works/pi",
+   "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "language": "TypeScript",
+   "stars": 125559,
+   "starsSince": 215,
+   "created": "2025-08-09",
+   "last_commit": "2026-12-04",
+   "license": "MIT",
+   "contributors": 323,
+   "commits": 10898,
+   "days_old": 482,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 126,
+   "replaces": "Claude Code (Claude Pro)",
+   "plan": "Pro",
+   "price": "$17",
+   "per": "month",
+   "price_quote": "$17 Per month with annual subscription discount ($200 billed up front). $20 if billed monthly.",
+   "pricing_url": "https://claude.com/pricing",
+   "readme_excerpt": "                      > New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See [CONTRIBUTING.md](CONTRIBUTING.md). # Pi Pi is a minimal, extensible agent harness that you can make your own. Adapt Pi to your workflows, not the other way around. Customize Pi with [extensions](packages/coding-agent/docs/extensions.md), [skills](packages/coding-agent/docs/skills.md), [prompt templates](packages/coding-agent/docs/prompt-templates.md), and [themes](packages/coding-agent/docs/themes.md). Bundle them as [Pi packages](packages/coding-agent/docs/packages.md) and share via npm or git. Pi ships with powerful defaults but skips features like sub-agents and plan mode. Ask Pi to build what you want, or install a package that does it your way. Use Pi [interactively](packages/coding-agent/docs/usage.md), automate it in [print or JSON mode](packages/coding-agent/docs/cli.md), control it over [RPC](packages/coding-agent/docs/rpc.md), or build apps with the [Pi TypeScript SDK](packages/coding-agent/docs/sdk.md). See [OpenClaw](https://github.com/OpenClaw/OpenClaw) for a real-world integration. ## Getting started Install the command-line interface: ```bash curl -fsSL https://pi.dev/install.sh | sh ``` On Windows: ```shell powershell -c \"irm https://pi.dev/install.ps1 | iex\" ``` The installer pins all dependencies and updates Pi with `pi update`. Alternatively, install directly with npm, which does not pin transitive dependencies: ```b",
+   "url": "https://github.com/earendil-works/pi",
+   "strongest_verdict": "cancel",
+   "stars_today": 215,
+   "stars_average_day": 260,
+   "forks_today": 16,
+   "forks_average_day_before": 35.3,
+   "commits_last_12_weeks": 2704,
+   "commits_last_full_week": 903,
+   "issues_opened_last_days": 306,
+   "issue_window_days": 15,
+   "owner_public_repos": 24,
+   "owner_stars_all_repos": 133663,
+   "owner_other_top_repos": [
+    [
+     "absurd",
+     2589
+    ],
+    [
+     "gondolin",
+     2505
+    ],
+    [
+     "pi-review",
+     597
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    93.1
+   ],
+   [
+    "HTML",
+    2.7
+   ],
+   [
+    "Swift",
+    1.2
+   ],
+   [
+    "JavaScript",
+    1.1
+   ],
+   [
+    "C#",
+    0.9
+   ],
+   [
+    "CSS",
+    0.5
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Wealthfolio",
+  "intro": "A free, open-source app for tracking your investments and net worth, and everything stays on your own device.",
+  "kind": "try",
+  "body": "Monarch Money Core is $99.99 a year. Wealthfolio stores the money data on your own computer or phone, and you don't make an account at all.\n\nThe repo has 113 contributors and someone committed to it yesterday.\n\nTyping entries in by hand is free, and so is CSV import. Brokerage accounts that update by themselves need Wealthfolio Connect. The README says that's a paid add-on. You need it too if you want the data on more than one device.",
+  "verdict": "Use Wealthfolio next to Monarch for a month. If typing in trades or importing CSVs doesn't bother you, cancel Monarch.",
+  "other_side": "Keep paying if you want every account to update by itself and don't want to set anything up.",
+  "facts": {
+   "repo": "wealthfolio/wealthfolio",
+   "description": "A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.",
+   "language": "Rust",
+   "stars": 9885,
+   "starsSince": 13,
+   "created": "2024-05-27",
+   "last_commit": "2026-12-03",
+   "license": "AGPL-3.0",
+   "contributors": 113,
+   "commits": 6098,
+   "days_old": 921,
+   "days_since_commit": 1,
+   "issues_ever": 1000,
+   "stars_per_issue": 10,
+   "replaces": "Monarch Money",
+   "plan": "Core",
+   "price": "$8.33",
+   "per": "month",
+   "price_quote": "$8.33/month billed $99.99 annually",
+   "pricing_url": "https://www.monarchmoney.com/pricing",
+   "readme_excerpt": "         Wealthfolio    The open-source, private portfolio tracker — investments, net worth, spending, and simulations.   Local-first: your data lives on your device.      Website  ·  Discord  ·  Twitter  ·  Releases        ⬇️&nbsp;&nbsp;Download for macOS · Windows · Linux   &nbsp;·&nbsp;  📱&nbsp;iOS&nbsp;App  &nbsp;·&nbsp;  🤖&nbsp;Android&nbsp;App  &nbsp;·&nbsp;  🐳&nbsp;Docker        [ ](https://www.buymeacoffee.com/afadil)                      ## Introduction **Wealthfolio** is an open-source, private portfolio tracker — investments, net worth, spending, and simulations. All your data is stored locally on your device: no cloud database, no account required, free forever. For automatic brokerage syncing (30+ institutions, read-only) and encrypted multi-device sync, there's **[Wealthfolio Connect](https://wealthfolio.app/connect?utm_source=github&utm_medium=readme)** — an optional subscription that covers the real cost of the brokerage data connections. The app never requires it: manual tracking and CSV import are free, forever. Visit the website at [wealthfolio.app](https://wealthfolio.app/?utm_source=github&utm_medium=readme).   ### ✨ Key Features - **📊 Portfolio Tracking** - Track your investments across multiple accounts and asset types, including options and short positions - **📈 Performance Analytics** - True time-weighted and money-weighted returns, benchmark comparison, historical analysis, and a choice of cost basis method (FIFO, weighted average, LIFO, HIFO) - **💰 ",
+   "url": "https://github.com/wealthfolio/wealthfolio",
+   "strongest_verdict": "cancel",
+   "stars_today": 13,
+   "stars_average_day": 11,
+   "forks_today": 0,
+   "forks_average_day_before": 2.8,
+   "issues_opened_last_days": 133,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "Personal finance",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Mobile app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    51.3
+   ],
+   [
+    "TypeScript",
+    46.6
+   ],
+   [
+    "HTML",
+    0.9
+   ],
+   [
+    "CSS",
+    0.6
+   ],
+   [
+    "JavaScript",
+    0.5
+   ]
+  ],
+  "image": null
+ }
+]
