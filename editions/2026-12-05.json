@@ -1,0 +1,460 @@
+[
+ {
+  "title": "Sellbird",
+  "intro": "A self-hosted agent that finds leads and sends them cold emails it writes itself, for people who do sales outreach.",
+  "kind": "try",
+  "body": "Apollo's Basic plan is $49 a seat a month, billed yearly. Sellbird does the prospecting and the cold emails on your own computer and uses your Claude or ChatGPT plan. According to the README nothing goes out until you approve it. It got 291 stars today, which is a lot more than it usually gets. There's also no one to call if it breaks.",
+  "verdict": "If you already work in Claude Code or Codex, try Sellbird next to Apollo.",
+  "other_side": "Keep paying if your sales team needs a hosted tool that just works.",
+  "facts": {
+   "repo": "ethanplusai/sellbird",
+   "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+   "language": "Python",
+   "stars": 8404,
+   "starsSince": 291,
+   "created": "2026-03-12",
+   "last_commit": "2026-12-04",
+   "license": "AGPL-3.0",
+   "contributors": 32,
+   "commits": 584,
+   "days_old": 268,
+   "days_since_commit": 1,
+   "issues_ever": 30,
+   "stars_per_issue": 280,
+   "replaces": "Apollo.io",
+   "plan": "Basic",
+   "price": "$49",
+   "per": "user per month",
+   "price_quote": "Basic Take prospecting, outreach & deal management to the next level. ###### $49 Per seat per month, billed annually",
+   "pricing_url": "https://www.apollo.io/pricing",
+   "readme_excerpt": "                  The open-source outreach platform that lives inside your agent, on your Claude or ChatGPT plan.     Sellbird finds companies that need what you sell, finds the person who decides, checks their email address, writes each one a personal cold email, sends it and handles the replies. It runs on your own machine, and by default nothing goes out until you approve it.                                     > **[Harvey is now Sellbird.](https://sellbird.ai/harvey/)** Same project, same history, new name. Already running Harvey? Your setup carries over: see [Upgrading from Harvey](#upgrading-from-harvey). **New releases, features and the roadmap go out first on X: [follow @sellbirdagent](https://x.com/sellbirdagent).** Coming soon: a hosted version of Sellbird, at sellbird.ai. ## Inside your agent New in 0.5: Sellbird lives where you already work, in Claude Code, Claude desktop and Codex. Run `sellbird connect` once (or press **Connect** in the dashboard), then ask your agent **\"What needs me?\"** or **\"What did you do overnight?\"**. It answers with a card in the chat: what Sellbird did, what waits for your OK, how each campaign is doing. One click opens the full app beside the chat, already signed in.                 Your agent can read everything, draft, plan and explain. Approving, sending, buying and resuming are always your clicks, in the app. Your agent gets its own key with limited reach, never your dashboard token, and Set up, Your agent logs every call it makes ",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "strongest_verdict": "cancel",
+   "stars_today": 291,
+   "stars_average_day": 31,
+   "forks_today": 10,
+   "forks_average_day_before": 28.1,
+   "commits_last_12_weeks": 372,
+   "commits_last_full_week": 35,
+   "issues_opened_last_days": 8,
+   "issue_window_days": 30,
+   "owner_public_repos": 33,
+   "owner_stars_all_repos": 10720,
+   "owner_other_top_repos": [
+    [
+     "jarvis",
+     1049
+    ],
+    [
+     "codex-on-crack",
+     826
+    ],
+    [
+     "astro-conversion-kit",
+     144
+    ]
+   ],
+   "price_team_of_10": 490.0
+  },
+  "tags": {
+   "domain": "Sales & CRM",
+   "audience": "Small team",
+   "runs": [
+    "Your own server",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    86.8
+   ],
+   [
+    "JavaScript",
+    8.2
+   ],
+   [
+    "CSS",
+    3.2
+   ],
+   [
+    "HTML",
+    1.7
+   ]
+  ],
+  "image": {
+   "src": "img/ethanplusai__sellbird.jpg",
+   "from": "https://raw.githubusercontent.com/ethanplusai/sellbird/HEAD/docs/screenshots/in-claude-light.png",
+   "w": 1400,
+   "h": 904
+  }
+ },
+ {
+  "title": "ERPNext",
+  "intro": "A free open source ERP that keeps a business's accounting and inventory in one place.",
+  "kind": "cancel",
+  "body": "Odoo Standard is $24 per user a month, and that gets expensive once the whole team is on it. ERPNext is free, and the README says it does accounting and inventory in one place. You host it yourself, so somebody on the team has to look after the server and the updates. The repo is active and somebody pushed a commit today. Odoo's price includes support, and on ERPNext the team would have to sort out any problems with the books on its own.",
+  "verdict": "Cancel Odoo if someone on your team can run a server and keep it running.",
+  "other_side": "Keep paying if nobody on your team wants to look after a server.",
+  "facts": {
+   "repo": "frappe/erpnext",
+   "description": "Free and Open Source Enterprise Resource Planning (ERP)",
+   "language": "Python",
+   "stars": 41892,
+   "starsSince": 30,
+   "created": "2011-06-08",
+   "last_commit": "2026-12-05",
+   "license": "GPL-3.0",
+   "contributors": 968,
+   "commits": 71276,
+   "days_old": 5659,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 42,
+   "replaces": "Odoo",
+   "plan": "Standard",
+   "price": "$24",
+   "per": "user per month",
+   "price_quote": "### Standard $24 31.90.10 US$31.10 US$38.90 * / user / month * **All apps**",
+   "pricing_url": "https://www.odoo.com/pricing",
+   "readme_excerpt": "          ERPNext     Powerful, Intuitive and Open-Source ERP    [ ](https://frappe.school)   [ ](https://github.com/frappe/erpnext/actions/workflows/server-tests-mariadb.yml) [ ](https://hub.docker.com/r/frappe/erpnext)            Live Demo  -  Website  -  Documentation    ## ERPNext 100% Open-Source ERP System to help you run your business. ### Motivation Running a business is a complex task - handling invoices, tracking stock, managing personnel, and other daily operations. In a market where software is sold separately to manage each of these tasks, ERPNext does all of the above and more, for free. ### Key Features - **Accounting**: All the tools you need to manage cash flow in one place, right from recording transactions to summarizing and analyzing financial reports. - **Order Management**: Track inventory levels, replenish stock, and manage sales orders, customers, suppliers, shipments, deliverables, and order fulfillment. - **Manufacturing**: Simplifies the production cycle, helps track material consumption, exhibits capacity planning, handles subcontracting, and more! - **Asset Management**: From purchase to disposal, IT infrastructure to equipment. Covers every branch of your organization, all in one centralized system. - **Projects**: Deliver both internal and external projects on time, budget and profitability. Track tasks, timesheets, and issues by project.    More            ### Under the Hood - [**Frappe Framework**](https://github.com/frappe/frappe): A full-sta",
+   "url": "https://github.com/frappe/erpnext",
+   "strongest_verdict": "cancel",
+   "stars_today": 30,
+   "stars_average_day": 7,
+   "forks_today": 1,
+   "forks_average_day_before": 12.9,
+   "commits_last_12_weeks": 8301,
+   "commits_last_full_week": 925,
+   "issues_opened_last_days": 12,
+   "issue_window_days": 2,
+   "owner_public_repos": 218,
+   "owner_stars_all_repos": 121357,
+   "owner_other_top_repos": [
+    [
+     "charts",
+     15108
+    ],
+    [
+     "frappe",
+     11207
+    ],
+    [
+     "hrms",
+     9203
+    ]
+   ],
+   "price_team_of_10": 240.0
+  },
+  "tags": {
+   "domain": "Accounting & invoicing",
+   "audience": "Company",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    82.7
+   ],
+   [
+    "JavaScript",
+    11.6
+   ],
+   [
+    "TypeScript",
+    3.2
+   ],
+   [
+    "HTML",
+    1.2
+   ],
+   [
+    "Vue",
+    1.0
+   ],
+   [
+    "SCSS",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/frappe__erpnext.jpg",
+   "from": "https://raw.githubusercontent.com/frappe/erpnext/HEAD/erpnext/public/images/v16/hero_image.png",
+   "w": 1400,
+   "h": 890
+  }
+ },
+ {
+  "title": "Infisical",
+  "intro": "An open-source tool where dev teams keep and manage their app secrets and keys.",
+  "kind": "cancel",
+  "body": "Doppler's Team plan is $21 a month per user. Infisical keeps secrets for all your environments in one dashboard and syncs them to places like GitHub and AWS. You can self-host it or use Infisical Cloud. If you host it yourself, the server and the upkeep are yours and there's nobody to call when it breaks. The last commit was today. It got 57 forks today, and a normal day is about 6.",
+  "verdict": "If your team can run its own secrets server and keep it up, cancel Doppler.",
+  "other_side": "Keep paying if you want someone else on call when secrets stop loading.",
+  "facts": {
+   "repo": "Infisical/infisical",
+   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "language": "TypeScript",
+   "stars": 31532,
+   "starsSince": 66,
+   "created": "2022-08-05",
+   "last_commit": "2026-12-05",
+   "license": "NOASSERTION",
+   "contributors": 297,
+   "commits": 34458,
+   "days_old": 1583,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 32,
+   "replaces": "Doppler",
+   "plan": "Team",
+   "price": "$21",
+   "per": "user per month",
+   "price_quote": "Free for 14 days $21/mo per user",
+   "pricing_url": "https://www.doppler.com/pricing",
+   "readme_excerpt": "                The open-source security infrastructure platform : Manage secrets, certificates, keys, privileged access, and AI agent access in one platform.       Community  |  Infisical Cloud  |  Self-Hosting  |  Docs  |  Website  |  X  |  Hiring (Remote/SF)                                  ## Introduction **[Infisical](https://infisical.com)** is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access. We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up. ## Features ### Secrets Management Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in. - **[Dashboard](https://infisical.com/docs/documentation/platform/project)**: Manage secrets across projects and environments (e.g. development, production, etc.) through a user-friendly interface. - **[Secret Syncs](https://infisical.com/docs/integrations/secret-syncs/overview)**: Sync secrets to platforms like [GitHub](https://infisical.com/docs/integrations/secret-syncs/github), [Vercel](https://infisical.com/docs/integrations/secret-syncs/vercel), [AWS](https://infisical.com/docs/integrations/secret-syncs/aws-secrets-manager), and use tools like [Terraform](https://infisical.com/docs/integrations/frameworks/terraform), [Ansible](https://infisical.c",
+   "url": "https://github.com/Infisical/infisical",
+   "strongest_verdict": "cancel",
+   "stars_today": 66,
+   "stars_average_day": 20,
+   "forks_today": 57,
+   "forks_average_day_before": 6.0,
+   "commits_last_12_weeks": 6815,
+   "commits_last_full_week": 667,
+   "issues_opened_last_days": 7,
+   "issue_window_days": 15,
+   "owner_public_repos": 65,
+   "owner_stars_all_repos": 35048,
+   "owner_other_top_repos": [
+    [
+     "agent-vault",
+     2597
+    ],
+    [
+     "cli",
+     106
+    ]
+   ],
+   "price_team_of_10": 210.0
+  },
+  "tags": {
+   "domain": "Security & privacy",
+   "audience": "Company",
+   "runs": [
+    "Your own server",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    91.8
+   ],
+   [
+    "Go",
+    7.9
+   ]
+  ],
+  "image": {
+   "src": "img/infisical__infisical.jpg",
+   "from": "https://raw.githubusercontent.com/Infisical/infisical/HEAD/img/infisical_github_repo4.png",
+   "w": 1400,
+   "h": 875
+  }
+ },
+ {
+  "title": "Harper",
+  "intro": "Grammar checker that runs on your computer without internet, and the text stays there too.",
+  "kind": "cancel",
+  "body": "Harper is an English grammar checker made by Automattic, the company behind wp-calypso. It runs locally on your machine. The README says it's fast and nothing leaves your computer. The last commit was yesterday. Grammarly Pro costs $12 a month. Harper has no support, so if it breaks you're the one sorting it out.",
+  "verdict": "If you write in English and don't want your texts sitting on someone else's servers, you can cancel Grammarly.",
+  "other_side": "Keep paying if you write in other languages, or if you want a vendor to call when something breaks.",
+  "facts": {
+   "repo": "Automattic/harper",
+   "description": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
+   "language": "Rust",
+   "stars": 18205,
+   "starsSince": 26,
+   "created": "2023-10-22",
+   "last_commit": "2026-12-04",
+   "license": "Apache-2.0",
+   "contributors": 182,
+   "commits": 5060,
+   "days_old": 1140,
+   "days_since_commit": 1,
+   "issues_ever": 1000,
+   "stars_per_issue": 18,
+   "replaces": "Grammarly",
+   "plan": "Pro",
+   "price": "$12",
+   "per": "month",
+   "price_quote": "## Pro Achieve your goals with clear and confident writing. ### $12 ### USD Try for free",
+   "pricing_url": "https://www.grammarly.com/plans",
+   "readme_excerpt": "     Harper    [ ](https://github.com/automattic/harper/actions/workflows/binaries.yml) [ ](https://github.com/automattic/harper/actions/workflows/build_web.yml) [ ](https://github.com/automattic/harper/actions/workflows/just_checks.yml) [ ](https://crates.io/crates/harper-ls)       Harper is an English grammar checker designed to be _just right._ I created it after years of dealing with the shortcomings of the competition. Grammarly was too expensive and too overbearing. Its suggestions lacked context, and were often just plain _wrong_. Not to mention: it's a privacy nightmare. Everything you write with Grammarly is sent to their servers. Their privacy policy claims they don't sell the data, but that doesn't mean they don't use it to train large language models and god knows what else. Not only that, but the round-trip-time of the network request makes revising your work all the more tedious. LanguageTool is great, if you have gigabytes of RAM to spare and are willing to download the ~16GB n-gram dataset. Besides the memory requirements, I found LanguageTool too slow: it would take several seconds to lint even a moderate-size document. That's why I created Harper: it is the grammar checker that fits my needs. Not only does it take milliseconds to lint a document, take less than 1/50th of LanguageTool's memory footprint, but it is also completely private. Harper is even small enough to load via [WebAssembly.](https://writewithharper.com) ## Language Support Harper currently o",
+   "url": "https://github.com/Automattic/harper",
+   "strongest_verdict": "cancel",
+   "stars_today": 26,
+   "stars_average_day": 16,
+   "forks_today": 2,
+   "forks_average_day_before": 3.6,
+   "commits_last_12_weeks": 415,
+   "commits_last_full_week": 24,
+   "issues_opened_last_days": 121,
+   "issue_window_days": 30,
+   "owner_public_repos": 1170,
+   "owner_stars_all_repos": 140626,
+   "owner_other_top_repos": [
+    [
+     "mongoose",
+     27449
+    ],
+    [
+     "wp-calypso",
+     12650
+    ],
+    [
+     "_s",
+     10937
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Docs & office",
+   "audience": "Just me",
+   "runs": [
+    "Browser extension",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    54.2
+   ],
+   [
+    "HTML",
+    30.0
+   ],
+   [
+    "TypeScript",
+    7.7
+   ],
+   [
+    "Svelte",
+    5.8
+   ],
+   [
+    "JavaScript",
+    0.8
+   ],
+   [
+    "Just",
+    0.4
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Airbyte",
+  "intro": "Open-source tool for data teams that moves data from apps and databases into a warehouse or a lake.",
+  "kind": "try",
+  "body": "Fivetran's pricing page lists a $5 base charge on Standard connections. Airbyte does the same pipeline job and the README has a long list of connectors. If you deploy Airbyte Core yourself you have to run the server, and fixing a broken sync is on you too. There was a commit today, so people are still working on it.",
+  "verdict": "Run Airbyte next to Fivetran on a few connections first and cancel later. Moving every pipeline at once is a big bet.",
+  "other_side": "Keep paying if nobody on your team wants to run a data server and keep patching it.",
+  "facts": {
+   "repo": "airbytehq/airbyte",
+   "description": "Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud.",
+   "language": "Python",
+   "stars": 22479,
+   "starsSince": 5,
+   "created": "2020-07-27",
+   "last_commit": "2026-12-05",
+   "license": "NOASSERTION",
+   "contributors": 1275,
+   "commits": 57247,
+   "days_old": 2322,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 22,
+   "replaces": "Fivetran",
+   "plan": "Standard",
+   "price": "$5",
+   "per": "month",
+   "price_quote": "We apply a $5 base charge to all standard connections that have a monthly usage between 1 MAR and 1M MAR.",
+   "pricing_url": "https://www.fivetran.com/pricing",
+   "readme_excerpt": "           Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications                                                  We believe that only an **open-source solution to data movement** can cover the long tail of data sources while empowering data engineers to customize existing connectors. Our ultimate vision is to help you move data from any source to any destination — whether that destination is a data warehouse, a data lake, or an AI agent through the Airbyte MCP. Airbyte provides a [catalog](https://docs.airbyte.com/integrations/) of 700+ connectors for APIs, databases, data warehouses, data lakes, and AI applications.   _Screenshot taken from [Airbyte Cloud](https://cloud.airbyte.com/signup)_. ### Getting Started - **Move and sync data.** Deploy [Airbyte Core](https://docs.airbyte.com/quickstart/deploy-airbyte) or [sign up for Airbyte Cloud](https://cloud.airbyte.com/signup) and follow the [Cloud getting started guide](https://docs.airbyte.com/cloud/getting-started-with-airbyte-cloud). Choose from [700+ connectors](https://docs.airbyte.com/integrations/) for APIs, databases, warehouses, lakes, and other data systems. - **Work with Airbyte from your AI agent through the Airbyte MCP.** Your AI agent (Claude, ChatGPT, Cursor, VS Code Copilot, and many others) can build and manage data pipelines, troubleshoot syncs, read logs, and answer questions about Airbyte. Start with the [overview](https://docs.air",
+   "url": "https://github.com/airbytehq/airbyte",
+   "strongest_verdict": "cancel",
+   "stars_today": 5,
+   "stars_average_day": 10,
+   "forks_today": 0,
+   "forks_average_day_before": 5.2,
+   "commits_last_12_weeks": 9820,
+   "commits_last_full_week": 51,
+   "issues_opened_last_days": 32,
+   "issue_window_days": 18,
+   "owner_public_repos": 39,
+   "owner_stars_all_repos": 24177,
+   "owner_other_top_repos": [
+    [
+     "PyAirbyte",
+     344
+    ],
+    [
+     "airbyte-platform",
+     316
+    ],
+    [
+     "quickstarts",
+     215
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Analytics & data",
+   "audience": "Company",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    51.0
+   ],
+   [
+    "Kotlin",
+    42.8
+   ],
+   [
+    "Java",
+    3.7
+   ],
+   [
+    "MDX",
+    0.9
+   ],
+   [
+    "JavaScript",
+    0.7
+   ],
+   [
+    "Shell",
+    0.6
+   ]
+  ],
+  "image": {
+   "src": "img/airbytehq__airbyte.jpg",
+   "from": "https://github.com/airbytehq/airbyte/assets/38087517/35b01d0b-00bf-407b-87e6-a5cd5cd720b5",
+   "w": 1400,
+   "h": 1032
+  }
+ }
+]
