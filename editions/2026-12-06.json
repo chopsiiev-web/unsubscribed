@@ -1,0 +1,330 @@
+[
+ {
+  "title": "wacrm",
+  "intro": "An open-source WhatsApp CRM you run on your own server, for teams that sell and do support in WhatsApp.",
+  "kind": "cancel",
+  "body": "Kommo's Base plan is $25 per user a month. wacrm does the shared inbox and sales pipelines on the official WhatsApp Business API, and the README says there are no seat fees. The catch is that the app and your data sit in your own Supabase project. So hosting and upkeep are on you, and nobody picks up when it breaks. It got 167 stars today. On a normal day it gets about 14, and it has 24 contributors.",
+  "verdict": "If the team pays for several Kommo seats and someone can run a Supabase project, cancel Kommo.",
+  "other_side": "Keep paying if you want someone else to deal with the hosting and support.",
+  "facts": {
+   "repo": "ArnasDon/wacrm",
+   "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+   "language": "TypeScript",
+   "stars": 3369,
+   "starsSince": 167,
+   "created": "2026-04-16",
+   "last_commit": "2026-12-04",
+   "license": "MIT",
+   "contributors": 24,
+   "commits": 931,
+   "days_old": 234,
+   "days_since_commit": 2,
+   "issues_ever": 133,
+   "stars_per_issue": 25,
+   "replaces": "Kommo",
+   "plan": "Base",
+   "price": "$25",
+   "per": "user per month",
+   "price_quote": "##### $25 USD per user/month What’s my total cost? Total: $150 USD per user for 6 months",
+   "pricing_url": "https://www.kommo.com/pricing/",
+   "readme_excerpt": "# wacrm — open-source WhatsApp CRM > Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox, > contacts, sales pipelines, broadcasts, and no-code automations on the > official WhatsApp Business API. Fork it, brand it, host it. **Website and docs: [wacrm.tech](https://wacrm.tech)** · [Docs](https://wacrm.tech/docs) · [Compare with Kommo, Trengo, Chatwoot and others](https://wacrm.tech/alternatives) · [Guides](https://wacrm.tech/blog)           [ ](./LICENSE) [ ](https://github.com/ArnasDon/wacrm/actions/workflows/ci.yml) [ ](https://nextjs.org) [ ](https://supabase.com) [ ](https://github.com/ArnasDon/wacrm/stargazers) This repo is the product — clone or fork it to run your own CRM. The website, self-host docs and comparison guides are at [wacrm.tech](https://wacrm.tech). > **Not to be confused with** the WACRM Chrome extension, the WACRM > Shopify app or wacrm.net. Those are separate products with a similar > name; this project is the open-source one at wacrm.tech. ## How wacrm compares | | wacrm | Hosted WhatsApp CRMs (Kommo, Trengo, respond.io, WATI) | |---|---|---| | Licence | MIT, free | Proprietary subscription | | Where your data lives | Your own Supabase project | The vendor's cloud | | Per-seat fees | None | Usually per seat or per plan tier | | WhatsApp connection | Official Business API (Cloud API) | Official Business API | | Public API | Included | Often limited to higher plans | Detailed, sourced head-to-heads, including where each competitor is the bett",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "strongest_verdict": "cancel",
+   "stars_today": 167,
+   "stars_average_day": 14,
+   "forks_today": 35,
+   "forks_average_day_before": 21.0,
+   "commits_last_12_weeks": 116,
+   "commits_last_full_week": 1,
+   "issues_opened_last_days": 8,
+   "issue_window_days": 30,
+   "price_team_of_10": 250.0
+  },
+  "tags": {
+   "domain": "Sales & CRM",
+   "audience": "Small team",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    93.1
+   ],
+   [
+    "PLpgSQL",
+    6.6
+   ],
+   [
+    "CSS",
+    0.3
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Donut Browser",
+  "intro": "An open source anti-detect browser for people who run a lot of accounts and don't want them linked to each other.",
+  "kind": "try",
+  "body": "Donut Browser lets you run as many browser profiles as you want, each with its own fingerprint and proxy. The fingerprints come from Wayfern, which is a Chromium fork. It costs nothing, and Multilogin Pro starts at $7.67 a month if you pay for the year. You run Donut yourself, so when it breaks there's nobody to call. It got 13 forks today. Usually it gets around two.",
+  "verdict": "Run it next to Multilogin on a few accounts first, and cancel only after that.",
+  "other_side": "Keep paying if you want a vendor to call when something breaks.",
+  "facts": {
+   "repo": "donutbrowser/donutbrowser",
+   "description": "The Most Private Anti-Detect Browser 🍩",
+   "language": "Rust",
+   "stars": 4732,
+   "starsSince": 63,
+   "created": "2025-05-29",
+   "last_commit": "2026-12-06",
+   "license": "AGPL-3.0",
+   "contributors": 15,
+   "commits": 2108,
+   "days_old": 556,
+   "days_since_commit": 0,
+   "issues_ever": 272,
+   "stars_per_issue": 17,
+   "replaces": "Multilogin",
+   "plan": "Pro",
+   "price": "$7.67",
+   "per": "month",
+   "price_quote": "Paid plans now start from $7.67 per month when billed annually",
+   "pricing_url": "https://multilogin.com/pricing/",
+   "readme_excerpt": "     Donut Browser    The open source anti-detect browser for macOS, Windows and Linux.  Unlimited browser profiles, each with its own fingerprint, cookies and proxy.                          Install  ·  Features  ·  Automation  ·  Privacy  ·  Docs  ·  Website                  Websites link accounts that come from the same device, and then one ban can take all of them. In Donut Browser, each account runs in its own profile, and each profile shows websites a different device. The fingerprints come from [Wayfern](https://wayfern.com), a Chromium fork that sets them in the engine, with no scripts on the page. ## Install                   | OS | Package | x64 | ARM64 | |---|---|---|---| | macOS | DMG | | [Apple Silicon](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_aarch64.dmg) | | Windows | Installer | [setup.exe](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_x64-setup.exe) | | | Windows | Portable | [zip](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_x64-portable.zip) | | | Linux | deb | [amd64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_amd64.deb) | [arm64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_arm64.deb) | | Linux | rpm | [x86_64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut-0.37.0-1.x86_64.rpm) | [aarch64](https://github.com/donutbrowser/donutbro",
+   "url": "https://github.com/donutbrowser/donutbrowser",
+   "strongest_verdict": "try",
+   "stars_today": 63,
+   "stars_average_day": 9,
+   "forks_today": 13,
+   "forks_average_day_before": 2.4,
+   "commits_last_12_weeks": 426,
+   "commits_last_full_week": 21,
+   "issues_opened_last_days": 19,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "Security & privacy",
+   "audience": "Small team",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    56.8
+   ],
+   [
+    "TypeScript",
+    29.6
+   ],
+   [
+    "JavaScript",
+    12.0
+   ],
+   [
+    "Python",
+    1.1
+   ],
+   [
+    "Shell",
+    0.2
+   ],
+   [
+    "CSS",
+    0.1
+   ]
+  ],
+  "image": {
+   "src": "img/donutbrowser__donutbrowser.jpg",
+   "from": "https://raw.githubusercontent.com/donutbrowser/donutbrowser/HEAD/public/clips/welcome-light.webp",
+   "w": 1400,
+   "h": 466
+  }
+ },
+ {
+  "title": "VoiceStudio",
+  "intro": "Open-source voice app that clones and dubs speech on your own device, for creators who use ElevenLabs.",
+  "kind": "cancel",
+  "body": "VoiceStudio says it clones voices and dubs video on your own computer, and you only download the models you need. It all runs on your machine, so if something breaks you're the one fixing it. The README also links to VoiceStudio Pro and VoiceStudio Cloud. ElevenLabs Starter is $6 a month, and for that money it's fine to just pay and not bother with any of this. 179 people have contributed so far, and someone pushed a commit today.",
+  "verdict": "If your machine is decent and setting up local models doesn't bother you, you can cancel ElevenLabs Starter.",
+  "other_side": "Keep paying if you don't want to run models on your own hardware.",
+  "facts": {
+   "repo": "debpalash/VoiceStudio",
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "language": "Python",
+   "stars": 123710,
+   "starsSince": 756,
+   "created": "2026-04-09",
+   "last_commit": "2026-12-06",
+   "license": "AGPL-3.0",
+   "contributors": 179,
+   "commits": 8721,
+   "days_old": 241,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 124,
+   "replaces": "ElevenLabs",
+   "plan": "Starter",
+   "price": "$6",
+   "per": "month",
+   "price_quote": "Billed monthly Until Dec 15 $1 first month Then $6 per month",
+   "pricing_url": "https://elevenlabs.io/pricing",
+   "readme_excerpt": "       VoiceStudio           AI voice studio. On your device.   Clone, design, dub, dictate, transcribe and narrate in 646 languages.   Runs on your laptop, desktop, servers, phone, tablets and more     Website  ·  Download  ·  Get started  ·  Docs  ·  VoiceStudio Pro  ·  VoiceStudio Cloud             🇬🇧 English  ·  🇨🇳 简体中文  ·  🇯🇵 日本語  ·  🇰🇷 한국어  ·  🇷🇺 Русский  ·  🇸🇦 العربية  ·  🇩🇪 Deutsch  ·  🇪🇸 Español  ·  🇫🇷 Français  ·  🇮🇳 हिन्दी    🇮🇩 Bahasa Indonesia  ·  🇮🇹 Italiano  ·  🇳🇱 Nederlands  ·  🇵🇱 Polski  ·  🇵🇹 Português  ·  🇹🇭 ไทย  ·  🇹🇷 Türkçe  ·  🇹🇼 繁體中文  ·  🇺🇦 Українська  ·  🇻🇳 Tiếng Việt                                  Strategic sponsors                       ·  Special sponsor                                 Demo workspace · Default dark theme ·  Watch the HD tour                         ## What you can do              Voice cloning    Turn a clean reference recording into speech in a familiar voice.            Video dubbing    Translate and dub videos with speech timed to the original.                Voice design    Describe a voice in words and generate it.            Local models    Choose your engines and download only the models you need.           More screenshots             Workspace overview         Model packs         - **Dictate & transcribe** — A floating dictation widget and local transcription - **Narrate & batch** — Stories, audiobooks and queued jobs - **Connect & automate** — Local API, MCP, reusable recipes and watch folders Start with **VoiceStudio** ",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "strongest_verdict": "cancel",
+   "stars_today": 756,
+   "stars_average_day": 513,
+   "forks_today": 49,
+   "forks_average_day_before": 70.7,
+   "commits_last_12_weeks": 4079,
+   "commits_last_full_week": 203,
+   "issues_opened_last_days": 102,
+   "issue_window_days": 21,
+   "owner_public_repos": 29,
+   "owner_stars_all_repos": 124256,
+   "owner_other_top_repos": [
+    [
+     "OpenGTM",
+     225
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Voice & speech",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    53.8
+   ],
+   [
+    "TypeScript",
+    27.8
+   ],
+   [
+    "Swift",
+    5.6
+   ],
+   [
+    "Kotlin",
+    5.5
+   ],
+   [
+    "JavaScript",
+    5.3
+   ],
+   [
+    "Rust",
+    0.5
+   ]
+  ],
+  "image": {
+   "src": "img/debpalash__voicestudio.jpg",
+   "from": "https://raw.githubusercontent.com/debpalash/VoiceStudio/HEAD/docs/media/electron/voicestudio.gif",
+   "w": 1400,
+   "h": 972
+  }
+ },
+ {
+  "title": "Editkin",
+  "intro": "A video editor that runs on your own machine, with a timeline Codex or Claude Code can edit for you.",
+  "kind": "keep",
+  "body": "Premiere is US$22.99 a month on the annual plan. This one is from the maker of video-autopilot-kit, and it got 219 stars today, way more than usual. The README says the source stops at a preview release and won't be updated. Later versions are free but closed. Two people built it.",
+  "verdict": "Stick with Premiere for now. Editkin is still young, and the open source edition already stopped getting updates.",
+  "other_side": "Switch if you already run your edits through an MCP agent and you're fine without support.",
+  "facts": {
+   "repo": "Hao0321/Editkin",
+   "description": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
+   "language": "TypeScript",
+   "stars": 1112,
+   "starsSince": 219,
+   "created": "2026-09-23",
+   "last_commit": "2026-12-05",
+   "license": "GPL-3.0",
+   "contributors": 2,
+   "commits": 31,
+   "days_old": 74,
+   "days_since_commit": 1,
+   "issues_ever": 47,
+   "stars_per_issue": 24,
+   "replaces": "Adobe Premiere Pro",
+   "plan": "Premiere",
+   "price": "$22.99",
+   "per": "month",
+   "price_quote": "US$22.99/mo _Annual, billed monthly_",
+   "pricing_url": "https://www.adobe.com/products/premiere/plans.html",
+   "readme_excerpt": "# Editkin > **Notice (2026-11-05):** The source code in this repository stops at 0.15.0-preview.20261029 and stays available under the GPL for anyone who wants to keep developing it. It will not be updated. From Editkin 0.16.0 on, Editkin is free proprietary software that anyone may use, including commercially, forever. Download the installer from [Releases](https://github.com/Hao0321/Editkin/releases). [繁體中文說明](README.zh-TW.md) Editkin is a local-first video editor with an editable timeline, a shared EditGraph, and structured commands for AI tools. This repository is the community source edition. It includes neutral default presets and synthetic demo footage. It does not contain the maintainer's private creative packs, music, personal Skills, model weights, signing credentials, or prebuilt media runtimes. ## Automatic editing with Video Autopilot Kit [Video Autopilot Kit](https://github.com/Hao0321/video-autopilot-kit) supplies the agent-side editing rules and public design references. Codex, Claude Code, or another MCP-compatible agent reads that Kit, inspects the source material, and uses Editkin's local MCP tools to prepare, audit, apply, and render an editable v4 plan. Editkin supplies the editing engine; the agent makes the editorial decisions. For integration development, install or clone the Kit and set `EDITKIN_VIDEO_AUTOPILOT_SKILL` to the absolute path of its `codex-skill/video-autopilot/SKILL.md` before starting Editkin with `npm run mcp` in your agent's MCP confi",
+   "url": "https://github.com/Hao0321/Editkin",
+   "strongest_verdict": "keep",
+   "stars_today": 219,
+   "stars_average_day": 15,
+   "forks_today": 17,
+   "forks_average_day_before": 4.0,
+   "commits_last_12_weeks": 31,
+   "commits_last_full_week": 0,
+   "issues_opened_last_days": 14,
+   "issue_window_days": 30,
+   "owner_public_repos": 12,
+   "owner_stars_all_repos": 5065,
+   "owner_other_top_repos": [
+    [
+     "video-autopilot-kit",
+     2402
+    ],
+    [
+     "claude-skill-social-post",
+     922
+    ],
+    [
+     "ai-media-generator",
+     283
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Video & audio",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    55.9
+   ],
+   [
+    "Rust",
+    22.9
+   ],
+   [
+    "JavaScript",
+    19.0
+   ],
+   [
+    "CSS",
+    1.0
+   ],
+   [
+    "WGSL",
+    0.6
+   ],
+   [
+    "Python",
+    0.5
+   ]
+  ],
+  "image": null
+ }
+]
