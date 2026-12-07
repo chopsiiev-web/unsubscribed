@@ -1,0 +1,419 @@
+[
+ {
+  "title": "Upscayl",
+  "intro": "A free desktop app for anyone who needs to make a small blurry photo bigger and sharper.",
+  "kind": "cancel",
+  "body": "Topaz Gigapixel is $149 a year on Mac and PC. Upscayl does the same job for free, but it needs a GPU with Vulkan support and a lot of integrated graphics chips don't have that, so check your laptop first. It got 157 stars today. On a normal day it gets around 34. Last commit was yesterday.",
+  "verdict": "If your graphics card supports Vulkan, you can cancel Topaz Gigapixel.",
+  "other_side": "Keep paying if your machine only has integrated graphics.",
+  "facts": {
+   "repo": "upscayl/upscayl",
+   "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
+   "language": "TypeScript",
+   "stars": 53930,
+   "starsSince": 157,
+   "created": "2022-07-30",
+   "last_commit": "2026-12-06",
+   "license": "AGPL-3.0",
+   "contributors": 49,
+   "commits": 1114,
+   "days_old": 1591,
+   "days_since_commit": 1,
+   "issues_ever": 1000,
+   "stars_per_issue": 54,
+   "replaces": "Topaz Gigapixel",
+   "plan": "Topaz Gigapixel",
+   "price": "$149",
+   "per": "year",
+   "price_quote": "Topaz Gigapixel Mac and PC $149/yr",
+   "pricing_url": "https://www.topazlabs.com/pricing",
+   "readme_excerpt": "  # v2.15 is out! 🥳 [Download Now ⬇️](https://github.com/upscayl/upscayl/releases/latest)  Special thanks to our sponsors:           Warp, the intelligent terminal for developers     Use images as AI context in your terminal!               Requestly - Free & Open-Source alternative to Postman     All-in-one platform to Test, Mock and Intercept APIs.      #                      -->             # 🆙 Upscayl #### Free and Open Source AI Image Upscaler Upscayl lets you enlarge and enhance low-resolution images using advanced AI algorithms. Enlarge images without losing quality. It's almost like magic! 🎩🪄 **https://upscayl.org**     # Contents - [👨‍💻 Installation](#-installation) - [🐧 Linux](#-linux) - [🍎 macOS](#-macos) - [🐌 Windows](#-windows) - [👨‍🏫 Documentation - Tutorials and Guides](#-documentation---tutorials-and-guides) - [⚖️ Demo Results (Before and After)](#%EF%B8%8F-results) - [🤫 Roadmap](#-roadmap) - [🛠 Developing Upscayl](#-development) - [🤓 FAQ](#-faq) - [🎁 Donate and support the project](#-donate) - [❤ Credits](#-credits) # 👨‍💻 Installation > [!IMPORTANT] > You'll need a Vulkan compatible GPU (Graphics Card) to upscale images. Many iGPUs (integrated graphics) do not work but, no harm in trying :) ## 🐧 Linux                               Upscayl should be available on the software listings of most Linux operating systems. Your distro's Store app might also support the [Flatpak](https://flatpak.org/setup) or Snap version. ### 💼 Portable Method 1. Go to [releases secti",
+   "url": "https://github.com/upscayl/upscayl",
+   "strongest_verdict": "cancel",
+   "stars_today": 157,
+   "stars_average_day": 34,
+   "forks_today": 3,
+   "forks_average_day_before": 6.1,
+   "commits_last_12_weeks": 0,
+   "commits_last_full_week": 0,
+   "issues_opened_last_days": 16,
+   "issue_window_days": 30,
+   "owner_public_repos": 8,
+   "owner_stars_all_repos": 54584,
+   "owner_other_top_repos": [
+    [
+     "custom-models",
+     545
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Design & images",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    90.6
+   ],
+   [
+    "JavaScript",
+    3.7
+   ],
+   [
+    "CSS",
+    2.7
+   ],
+   [
+    "Python",
+    2.4
+   ],
+   [
+    "Shell",
+    0.6
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Strata",
+  "intro": "An app that runs big open AI models on your own computer in one click, and it works on Windows, Linux and Mac.",
+  "kind": "try",
+  "body": "ChatGPT Plus costs $20 a month. Strata does chat and code on your own computer, and it makes images too. The README says you don't need an account.\n\nThe catch is hardware. Every model pack needs a graphics card or a Mac with enough memory, and the more you have the faster it runs.\n\nIt got 2,847 stars today. On a normal day it gets around 748. It's only a couple of months old though, and when it breaks there's nobody to call.",
+  "verdict": "If you already have a decent graphics card or a good Mac, try Strata next to ChatGPT Plus.",
+  "other_side": "Keep paying if your computer doesn't have much memory or you just want something that works.",
+  "facts": {
+   "repo": "Niko1221/Strata",
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "language": "C++",
+   "stars": 55378,
+   "starsSince": 2847,
+   "created": "2026-09-24",
+   "last_commit": "2026-12-05",
+   "license": "MIT",
+   "contributors": 437,
+   "commits": 10848,
+   "days_old": 74,
+   "days_since_commit": 2,
+   "issues_ever": 1000,
+   "stars_per_issue": 55,
+   "replaces": "ChatGPT Plus",
+   "plan": "Plus",
+   "price": "$20",
+   "per": "month",
+   "price_quote": "Plus Best for advanced work and productivity $20 / month",
+   "pricing_url": "https://openai.com/chatgpt/pricing",
+   "readme_excerpt": "             Run powerful AI on your own computer.   Chat, code and work with images, locally.     Models  ·   Install   ·  Hardware  ·  Tools  ·  Help  ·  Support                           English  ·  简体中文  ·  日本語  ·  Deutsch  ·  Français  ·  Español  ·  Português  ·  Polski    **Free, open source, and yours to run.** Use Strata on your desktop or with your favorite coding tools. No account needed. ## Models We recommend **ISTA-DASLab first**, then **Unsloth** and other providers, where a compatible model fits.      &nbsp; Qwen4-35B-A3B   | Pack | Size | Made for | | --- | --- | --- | | **Strata Compact** | 11.49 GB | 12 GiB graphics card | | **Strata Balanced** | 22.64 GB | 24 GiB graphics card | | **Strata Ultra** | 28.08 GB | 32 GiB graphics card | **Unsloth:** UD-Q4_K_XL, UD-IQ4_XS, UD-IQ3_XXS. Every pack starts on a 6 GiB graphics card or a Mac with 16 GiB, and runs faster with more memory. [Strata packs on Hugging Face](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)        &nbsp; Qwen3.8-Flash-Next   | Provider | Choices | | --- | --- | | **ISTA-DASLab · recommended** | Q2\\_0, IQ2\\_XS, IQ3\\_XXS, IQ3\\_S. [Coder: IQ1\\_M](docs/MODELS.md#coder) for coding. | | **Unsloth** | UD-IQ4\\_XS, UD-Q4\\_K\\_XL, UD-Q5\\_K\\_XL, UD-Q6\\_K\\_XL, Q8\\_0 | | **Gyro · agentionai** | [Gyro-S, Gyro-M](https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF). Lower memory use but slower. | | **Other options** | [Swift 1.5](docs/MODELS.md#swift-15), [NVFP4](docs/NVFP4.md), [OrcaRo",
+   "url": "https://github.com/Niko1221/Strata",
+   "strongest_verdict": "try",
+   "stars_today": 2847,
+   "stars_average_day": 748,
+   "forks_today": 192,
+   "forks_average_day_before": 69.2,
+   "commits_last_12_weeks": 10815,
+   "commits_last_full_week": 1734,
+   "issues_opened_last_days": 160,
+   "issue_window_days": 2
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "C++",
+    44.1
+   ],
+   [
+    "Python",
+    26.0
+   ],
+   [
+    "Cuda",
+    14.1
+   ],
+   [
+    "JavaScript",
+    7.5
+   ],
+   [
+    "Metal",
+    2.4
+   ],
+   [
+    "TypeScript",
+    2.4
+   ]
+  ],
+  "image": {
+   "src": "img/niko1221__strata.jpg",
+   "from": "https://raw.githubusercontent.com/Niko1221/Strata/HEAD/docs/media/app-chat.png",
+   "w": 1400,
+   "h": 835
+  }
+ },
+ {
+  "title": "Locally Uncensored",
+  "intro": "A free desktop app that runs AI models on your own computer, for people who want ChatGPT-style tools and don't want to use the cloud.",
+  "kind": "try",
+  "body": "ChatGPT Plus is $20 a month. This one runs the models on your own desktop, and the README says there's no Docker or terminal needed. Your machine does all the work though, and the description only mentions Windows and Linux. It got 81 stars today. On a normal day it gets about 20, and the last commit was also today. If you don't want to look after a setup with nobody to call when it breaks, stay on Plus.",
+  "verdict": "Worth trying next to ChatGPT Plus if your computer can run local models.",
+  "other_side": "Keep paying if you don't want the heavy work running on your own computer.",
+  "facts": {
+   "repo": "PurpleDoubleD/locally-uncensored",
+   "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "language": "TypeScript",
+   "stars": 5173,
+   "starsSince": 81,
+   "created": "2026-03-24",
+   "last_commit": "2026-12-07",
+   "license": "AGPL-3.0",
+   "contributors": 11,
+   "commits": 4216,
+   "days_old": 258,
+   "days_since_commit": 0,
+   "issues_ever": 163,
+   "stars_per_issue": 32,
+   "replaces": "ChatGPT Plus",
+   "plan": "Plus",
+   "price": "$20",
+   "per": "month",
+   "price_quote": "Plus Do more with advanced intelligence $20 / month",
+   "pricing_url": "https://openai.com/chatgpt/pricing",
+   "readme_excerpt": "    # Locally Uncensored **The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go.** Free and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under [Download](#download). [ ](https://www.gnu.org/licenses/agpl-3.0) [ ](https://github.com/PurpleDoubleD/locally-uncensored/stargazers) [ ](https://github.com/PurpleDoubleD/locally-uncensored/commits) [ ](https://scorecard.dev/viewer/?uri=github.com/PurpleDoubleD/locally-uncensored) [ ](https://github.com/PurpleDoubleD/locally-uncensored/actions/workflows/codeql.yml) [ ](https://github.com/PurpleDoubleD/locally-uncensored/discussions) [ ](https://locallyuncensored.com/discord) [ ](https://locallyuncensored.com)   [Download](#download) · [Three steps](#three-steps) · [What is in the box](#what-is-in-the-box) · [How it compares](#how-it-compares) · [Models](#models-that-run-well) · [FAQ](#faq) | Chat that draws your images | Images and video in the same window | |:---:|:---:| |   |   | | **The coding agent shows the diff first** | **Agent mode does the legwork** | |   |   |   --- ## In short - **What it is:** one desktop app for AI on your own machine: chat, a coding agent, images and video. Free and open source (AGPL-3.0), no account needed for local use. - **Who it is for:** anyone who wants local AI without a terminal, Docker or config files, from first try to daily use. - **Dow",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "strongest_verdict": "try",
+   "stars_today": 81,
+   "stars_average_day": 20,
+   "forks_today": 6,
+   "forks_average_day_before": 9.0,
+   "commits_last_12_weeks": 1738,
+   "commits_last_full_week": 39,
+   "issues_opened_last_days": 40,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    74.4
+   ],
+   [
+    "Rust",
+    19.4
+   ],
+   [
+    "JavaScript",
+    2.9
+   ],
+   [
+    "Python",
+    0.9
+   ],
+   [
+    "Shell",
+    0.8
+   ],
+   [
+    "CSS",
+    0.7
+   ]
+  ],
+  "image": {
+   "src": "img/purpledoubled__locally-uncensored.jpg",
+   "from": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/HEAD/docs/demo.gif",
+   "w": 1400,
+   "h": 875
+  }
+ },
+ {
+  "title": "PhotoCraft",
+  "intro": "An open-source photo editor for the desktop that's made to work like Photoshop, for people who edit images in layers.",
+  "kind": "try",
+  "body": "PhotoCraft opens and saves real PSD files, at least that's what the README says. The menus and shortcuts are where people coming from Photoshop expect them. It's free, but you install it and keep it updated yourself, and when a file breaks there's nobody to call. Adobe's Photography plan costs $19.99 a month on the annual plan billed monthly, and that money also gets you Lightroom, which PhotoCraft doesn't replace. The repo is only 68 days old. Already 665 people have worked on it.",
+  "verdict": "Open your real PSDs in PhotoCraft with Photoshop still installed, and only cancel after that.",
+  "other_side": "Keep paying if you also use Lightroom, or if your files have to open right every single time.",
+  "facts": {
+   "repo": "storytold/photocraft",
+   "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+   "language": "Rust",
+   "stars": 83447,
+   "starsSince": 207,
+   "created": "2026-09-30",
+   "last_commit": "2026-12-07",
+   "license": "Apache-2.0",
+   "contributors": 665,
+   "commits": 21681,
+   "days_old": 68,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 83,
+   "replaces": "Adobe Photoshop",
+   "plan": "Photography",
+   "price": "$19.99",
+   "per": "month",
+   "price_quote": "Lightroom, Lightroom Classic, and Photoshop on desktop and mobile. US$19.99/mo Annual, billed monthly",
+   "pricing_url": "https://www.adobe.com/products/photoshop/plans.html",
+   "readme_excerpt": "                       PhotoCraft     Image editing; an open-source, clean-room reimplementation of Adobe Photoshop, rebuilt in pure Rust.   Layers, masks, adjustment layers, layer styles, type, vectors, brushes and real PSD files,  in a native app written entirely in Rust. Open source, offline, and yours.                                     PhotoCraft on getartcraft.com   ·  ArtCraft  ·  All Crafting Apps             A caption card with a drop shadow, live type, and Vibrance and Curves adjustment layers, with the Curves editor open.   The Great Wave off Kanagawa , Katsushika Hokusai, c. 1831    > [!NOTE] > **ArtCraft is a community of artists from all walks of life.** Digital, generative, music, > games &mdash; if you make things, you're one of us. **[Come say hi on Discord](https://discord.gg/artcraft).**    Features  ·  Everything in the box  ·  PSD  ·  Agents  ·  Under the hood  ·  Get started  ·  Downloads  ·  Crafting Apps  ·  Discord             🎛️ Familiar by design  The menus, shortcuts, panels and tools are where your hands expect them, from ⌘J to ⇧⌘D. If you know Photoshop, you already know PhotoCraft.      ⚡ Native and fast  A GPU compositor on wgpu (Metal, Vulkan, DX12, WebGPU), copy-on-write tiles and multithreaded filters. No Electron, no web view, no waiting.      🗂️ Real PSD files  Open, edit and save layered Photoshop documents. Re-saving keeps the render of 307 of the 309 psd-tools test files.      🤖 Agent-ready  Every action is a command, so you can drive ",
+   "url": "https://github.com/storytold/photocraft",
+   "strongest_verdict": "try",
+   "stars_today": 207,
+   "stars_average_day": 1227,
+   "forks_today": 18,
+   "forks_average_day_before": 35.5,
+   "commits_last_12_weeks": 27229,
+   "commits_last_full_week": 4341,
+   "issues_opened_last_days": 49,
+   "issue_window_days": 1,
+   "owner_public_repos": 78,
+   "owner_stars_all_repos": 328602,
+   "owner_other_top_repos": [
+    [
+     "craft-anything",
+     49823
+    ],
+    [
+     "artcraft",
+     43218
+    ],
+    [
+     "pdfcraft",
+     22695
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Design & images",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    98.7
+   ],
+   [
+    "Python",
+    0.7
+   ],
+   [
+    "Shell",
+    0.3
+   ],
+   [
+    "WGSL",
+    0.2
+   ],
+   [
+    "PowerShell",
+    0.1
+   ]
+  ],
+  "image": {
+   "src": "img/storytold__photocraft.jpg",
+   "from": "https://raw.githubusercontent.com/storytold/photocraft/HEAD/docs/images/photocraft-demo.jpg",
+   "w": 1400,
+   "h": 875
+  }
+ },
+ {
+  "title": "Flectar Mail",
+  "intro": "A fast native email app written in Rust, with calendars and contacts built in, for people who are tired of how slow web mail is.",
+  "kind": "try",
+  "body": "Superhuman Pro costs €12 per member a month if you pay for the year. Flectar Mail is a native app that keeps your mailbox and calendar on your own computer, and the README says it works with Gmail and Outlook accounts. You install it and run it yourself. It got 268 stars today. A normal day is around 27. It's still young and there's nobody to call when it breaks.",
+  "verdict": "Use Flectar Mail next to Superhuman for a few weeks before you cancel the subscription.",
+  "other_side": "Keep paying if you want a client that's been around for years and has a company behind it.",
+  "facts": {
+   "repo": "flectar/mail",
+   "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+   "language": "Rust",
+   "stars": 2523,
+   "starsSince": 268,
+   "created": "2026-09-03",
+   "last_commit": "2026-12-07",
+   "license": "AGPL-3.0",
+   "contributors": 30,
+   "commits": 2783,
+   "days_old": 95,
+   "days_since_commit": 0,
+   "issues_ever": 215,
+   "stars_per_issue": 12,
+   "replaces": "Superhuman",
+   "plan": "Pro",
+   "price": "€12",
+   "per": "user per month",
+   "price_quote": "€12 per member / month, billed annually",
+   "pricing_url": "https://superhuman.com/plans",
+   "readme_excerpt": "      Flectar Mail      English  ·  Español  ·  Deutsch  ·  Français  ·  Português (Brasil)  ·  Русский  ·  हिन्दी  ·  العربية  ·  简体中文       Email, made fast again   Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.       Website  ·  Report an issue  ·  Contribute                                              Flectar Mail is a lightweight, native home for your email, calendars, and contacts. It is engineered to open instantly, stay responsive, and use a fraction of the memory of a typical web-based mail client. ## ❓ Why Flectar Mail? | Benefit | Details | | --- | --- | | **Fast from the first click** | A native interface and local-first data path get you to your inbox without waiting on a browser runtime. | | **About 20 MB of private memory at idle** | About 105 MB counting its code and libraries, and a twelfth of Thunderbird's private memory with the same mailbox. See [Performance](#-performance). | | **Everything in one place** | Move between mail, calendars, and contacts without stitching together separate apps. | | **Offline by design** | Your mailbox and calendar are stored locally, so your synced data stays useful without a connection. | | **Works with your accounts** | Gmail, Outlook and Microsoft 365, or standards-based IMAP, POP3, SMTP, JMAP, CalDAV, and CardDAV services. | | **Privacy-conscious defaults** | Remote images are blocked until you allow them, so tracking pixels can't ",
+   "url": "https://github.com/flectar/mail",
+   "strongest_verdict": "try",
+   "stars_today": 268,
+   "stars_average_day": 27,
+   "forks_today": 7,
+   "forks_average_day_before": 1.8,
+   "commits_last_12_weeks": 1860,
+   "commits_last_full_week": 151,
+   "issues_opened_last_days": 118,
+   "issue_window_days": 30,
+   "price_team_of_10": 120.0
+  },
+  "tags": {
+   "domain": "Email & calendar",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    82.8
+   ],
+   [
+    "Slint",
+    12.5
+   ],
+   [
+    "Python",
+    2.5
+   ],
+   [
+    "Shell",
+    0.8
+   ],
+   [
+    "Java",
+    0.5
+   ],
+   [
+    "ArkTS",
+    0.3
+   ]
+  ],
+  "image": {
+   "src": "img/flectar__mail.jpg",
+   "from": "https://raw.githubusercontent.com/flectar/mail/HEAD/resources/screenshots/desktop-light.png",
+   "w": 1400,
+   "h": 848
+  }
+ }
+]
