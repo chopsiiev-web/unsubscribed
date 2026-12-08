@@ -121,13 +121,13 @@ nav.top a{text-decoration:none;padding:6px 0}nav.top a span{color:var(--mute);fo
 footer.site{margin-top:32px}.about caption{caption-side:bottom;text-align:left;font-size:13px;color:var(--mute);padding-top:6px}.about .cta,.about .again{display:inline-block;font:600 13px 'IBM Plex Mono',monospace;padding:8px 14px;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer;text-decoration:none}
 .consent[hidden]{display:none}.consent p{margin:0;flex:1 1 260px}.consent button{font:600 13px 'IBM Plex Mono',monospace;padding:8px 14px;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}.consent button.no{background:transparent;color:var(--ink)}
 .about{max-width:680px}.about section{margin:0 0 30px}.about h2{font:600 24px/1.2 Fraunces,serif;margin:0 0 8px}.about p{margin:0 0 8px;font-size:16px;line-height:1.55}.about a{color:var(--ink)}
-@media (max-width:560px){.cmpt td.x{display:none}}
 .cmpt caption{text-align:left;color:var(--mute);font-size:12px;padding-bottom:6px}.cmpt td.n{font-variant-numeric:tabular-nums}
 .cmp{margin:8px 0 28px;font:400 12px/1.35 'IBM Plex Mono',monospace;color:var(--mute);font-variant-numeric:tabular-nums}
 .cmp figcaption{color:var(--ink);font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:11px;margin-bottom:10px}
 .cmp dl{display:grid;grid-template-columns:minmax(110px,max-content) 1fr;gap:6px 14px;margin:0;align-items:center}
 .cmp dt{color:var(--ink)}.cmp dt b{font-weight:600;margin-left:6px}.cmp dd{margin:0;min-width:0}.cmp .ticks{margin-top:0}
 .cmp svg{display:block;width:100%;height:28px}.cmp rect{fill:var(--ink);opacity:.55;shape-rendering:crispEdges}
+@media (max-width:560px){.cmpt td.x{display:none}.cmp dl{grid-template-columns:1fr;gap:2px 0}.cmp dd{margin-bottom:10px}.cmp dt:empty{display:none}}
 .rules{border-collapse:collapse;width:100%;margin:8px 0 14px;font:400 13px/1.4 'IBM Plex Mono',monospace}
 .rules th{text-align:left;font-weight:600;color:var(--mute);padding:6px 10px 6px 0;border-bottom:1px solid var(--rule)}
 .rules td{padding:12px 10px 12px 0;border-bottom:1px dashed var(--rule);vertical-align:middle}
