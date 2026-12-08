@@ -1,0 +1,165 @@
+[
+ {
+  "title": "Joplin",
+  "intro": "Free open source app for notes and to-dos that keeps everything on your own devices.",
+  "kind": "cancel",
+  "body": "Evernote Starter is $99 a year. Joplin keeps your notes as Markdown on your phone and your computer, and the README says it imports Evernote exports and keeps the images and metadata. The catch is that you set up sync yourself, with something like Nextcloud or Dropbox, and if it breaks there's nobody to call. 838 people have worked on it and the last commit was today.",
+  "verdict": "If you mostly write notes and search them, and you don't mind setting up sync once, you can cancel Evernote.",
+  "other_side": "Keep paying if you want one company to deal with sync and support for you.",
+  "facts": {
+   "repo": "laurent22/joplin",
+   "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
+   "language": "TypeScript",
+   "stars": 57520,
+   "starsSince": 22,
+   "created": "2017-01-16",
+   "last_commit": "2026-12-08",
+   "license": "NOASSERTION",
+   "contributors": 838,
+   "commits": 16345,
+   "days_old": 3613,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 58,
+   "replaces": "Evernote",
+   "plan": "Starter",
+   "price": "$8.25",
+   "per": "month",
+   "price_quote": "Starter $8.25/ month Pay $99.00 / year",
+   "pricing_url": "https://evernote.com/compare-plans",
+   "readme_excerpt": "  [ ](https://www.paypal.com/donate/?hosted_button_id=WQCERTSSLCC7U) [ ](https://github.com/sponsors/laurent22/) [ ](https://www.patreon.com/joplin) [ ](https://joplinapp.org/donate/#donations)     **Joplin** is a free, open source note taking and to-do application, which can handle a large number of notes organised into notebooks. The notes are searchable, can be copied, tagged and modified either from the applications directly or from your own text editor. The notes are in [Markdown format](https://github.com/laurent22/joplin/blob/dev/readme/apps/markdown.md). Notes exported from Evernote [can be imported](https://github.com/laurent22/joplin/blob/dev/readme/apps/import_export.md) into Joplin, including the formatted content (which is converted to Markdown), resources (images, attachments, etc.) and complete metadata (geolocation, updated time, created time, etc.). Plain Markdown files can also be imported. Joplin is \"offline first\", which means you always have all your data on your phone or computer. This ensures that your notes are always accessible, whether you have an internet connection or not. The notes can be securely [synchronised](https://github.com/laurent22/joplin/blob/dev/readme/apps/sync/index.md) using [end-to-end encryption](https://github.com/laurent22/joplin/blob/dev/readme/apps/sync/e2ee.md) with various cloud services including Nextcloud, Dropbox, OneDrive and [Joplin Cloud](https://joplinapp.org/plans/). Full text search is available on all platforms to q",
+   "url": "https://github.com/laurent22/joplin",
+   "strongest_verdict": "cancel",
+   "stars_today": 22,
+   "stars_average_day": 16,
+   "forks_today": 3,
+   "forks_average_day_before": 4.8,
+   "commits_last_12_weeks": 556,
+   "commits_last_full_week": 36,
+   "issues_opened_last_days": 62,
+   "issue_window_days": 30,
+   "owner_public_repos": 56,
+   "owner_stars_all_repos": 64134,
+   "owner_other_top_repos": [
+    [
+     "rsync-time-backup",
+     3613
+    ],
+    [
+     "massren",
+     1401
+    ],
+    [
+     "joplin-android",
+     594
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Notes & knowledge",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Mobile app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    78.0
+   ],
+   [
+    "JavaScript",
+    13.2
+   ],
+   [
+    "Rust",
+    3.6
+   ],
+   [
+    "HTML",
+    1.5
+   ],
+   [
+    "CSS",
+    0.9
+   ],
+   [
+    "Java",
+    0.8
+   ]
+  ],
+  "image": {
+   "src": "img/laurent22__joplin.jpg",
+   "from": "https://raw.githubusercontent.com/laurent22/joplin/dev/Assets/WebsiteAssets/images/home-top-img.png",
+   "w": 1400,
+   "h": 852
+  }
+ },
+ {
+  "title": "Freebuff",
+  "intro": "An AI coding agent you can use for free, if you want help with your code and don't want to pay for a plan.",
+  "kind": "try",
+  "body": "Cursor Plus is $8 a month. Freebuff runs coding agents on your desktop or in a terminal, and the README says it's free with no subscription and no API key. The catch is ads, the README says that's what pays for the free usage. You don't host anything yourself, so you depend on their service and on whatever models they pick. The project is 882 days old. 36 people have worked on it so far.",
+  "verdict": "Use Freebuff next to Cursor for a week before you cancel anything. If the ads don't bother you, it could do the job you're paying Cursor for.",
+  "other_side": "Keep paying if $8 is worth it to you to never see an ad while you code.",
+  "facts": {
+   "repo": "CodebuffAI/freebuff",
+   "description": "The free coding agent",
+   "language": "TypeScript",
+   "stars": 14552,
+   "starsSince": 27,
+   "created": "2024-07-09",
+   "last_commit": "2026-12-08",
+   "license": "Apache-2.0",
+   "contributors": 36,
+   "commits": 13785,
+   "days_old": 882,
+   "days_since_commit": 0,
+   "issues_ever": 794,
+   "stars_per_issue": 18,
+   "replaces": "Cursor",
+   "plan": "Plus",
+   "price": "$8",
+   "per": "month",
+   "price_quote": "Plus $8/month",
+   "pricing_url": "https://cursor.com/pricing",
+   "readme_excerpt": "# Freebuff English | [简体中文](./README.zh-CN.md) **The largest free AI coding agent, used by over a million developers.** Free unlimited usage of powerful coding models funded by ads — no subscription, credit card, or API key required. [Freebuff](https://freebuff.com) brings specialized coding agents and frontier-level models (including DeepSeek V4.1 Flash, performing at Claude Opus 5 level on benchmarks) to your desktop, browser, terminal, and phone. Built by the team behind [Codebuff](https://codebuff.com) and backed by Y Combinator. ## Choose your Freebuff | Product | What it does | Get started | | --- | --- | --- | | **Freebuff Desktop** | Run parallel coding agents locally on macOS, Windows, and Linux | [Download Freebuff Desktop](https://freebuff.com) | | **Freebuff Browser Workspace** | Code, build and deploy apps, and chat with AI in your browser | [Open in browser](https://freebuff.com/app) | | **Freebuff CLI** | Code from any terminal beside your editor | [Install the CLI](https://freebuff.com/cli) | | **Freebuff Website & App Builder** | Build and host full-stack apps and websites for free | [Build an app](https://freebuff.com/app-builder) | | **Freebuff Chat** | Research, plan, and think with free AI chat | [Start a chat](https://freebuff.com/chat) | The Freebuff apps for iOS and Android let you follow and continue your chats from your phone, including chats running on your computer while Freebuff Desktop is open: [get the mobile app](https://freebuff.com/mobile). #",
+   "url": "https://github.com/CodebuffAI/freebuff",
+   "strongest_verdict": "cancel",
+   "stars_today": 27,
+   "stars_average_day": 16,
+   "forks_today": 2,
+   "forks_average_day_before": 3.3,
+   "commits_last_12_weeks": 3987,
+   "commits_last_full_week": 127,
+   "issues_opened_last_days": 108,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    99.1
+   ],
+   [
+    "JavaScript",
+    0.7
+   ],
+   [
+    "Shell",
+    0.2
+   ]
+  ],
+  "image": null
+ }
+]
