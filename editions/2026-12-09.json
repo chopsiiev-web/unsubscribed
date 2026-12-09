@@ -1,0 +1,459 @@
+[
+ {
+  "title": "Logto",
+  "intro": "Open-source code that handles login and user permissions, for developers who build SaaS or AI apps.",
+  "kind": "cancel",
+  "body": "Auth0 Essentials is $35 a month for up to 500 monthly active users.\n\nLogto does the same job and it's built on OIDC and OAuth 2.1. According to the README, enterprise SSO works without extra setup. It has 133 contributors and someone committed to it today.\n\nYou'd host it and keep it running yourself. If you don't want that, the README mentions a managed version called Logto Cloud.",
+  "verdict": "If you already run your own servers and want to control your own auth, you can cancel Auth0.",
+  "other_side": "Keep paying if you want someone else on the hook when users can't log in.",
+  "facts": {
+   "repo": "logto-io/logto",
+   "description": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
+   "language": "TypeScript",
+   "stars": 15041,
+   "starsSince": 2,
+   "created": "2021-06-19",
+   "last_commit": "2026-12-09",
+   "license": "MPL-2.0",
+   "contributors": 133,
+   "commits": 9519,
+   "days_old": 1999,
+   "days_since_commit": 0,
+   "issues_ever": 930,
+   "stars_per_issue": 16,
+   "replaces": "Auth0",
+   "plan": "Essentials",
+   "price": "$35",
+   "per": "month",
+   "price_quote": "Essentials $35/ month For projects with higher production demands. Up to 500 monthly active users",
+   "pricing_url": "https://auth0.com/pricing",
+   "readme_excerpt": "                  [ ](https://discord.gg/vRvwuwgpVX) [ ](https://github.com/logto-io/logto/actions?query=branch%3Amaster) [ ](https://github.com/logto-io/logto/releases) [ ](https://app.codecov.io/gh/logto-io/logto) [ ](https://cloud.logto.io/?sign_up=true&utm_source=github&utm_medium=repo_logto) [ ](https://gitpod.io/#https://github.com/logto-io/demo) [ ](https://render.com/deploy?repo=https://github.com/logto-io/logto) # Logto **Logto is the modern, open-source auth infrastructure for SaaS and AI apps.** It takes the pain out of OIDC and OAuth 2.1 and makes it easy to build secure, production-ready auth with multi-tenancy, enterprise SSO, and RBAC.    website  •  cloud  •  docs  •  api  •  blog  •  auth wiki  •  newsletter      ## Why Logto? Built for teams scaling SaaS, AI, and agent-based platforms without the usual auth headaches. With Logto, you get: - **Multi-tenancy, enterprise SSO, and RBAC**: ready to use, no workarounds. - **Pre-built sign-in flows**, customizable UIs, and SDKs for 30+ frameworks. - **Full support for OIDC, OAuth 2.1, and SAML** without the protocol pain. - **Works out-of-the-box for Model Context Protocol and agent-based AI architectures**. [🗺️ See all features →](https://docs.logto.io/?ref=readme) ## Get started Pick your path: - [**Logto Cloud**](https://cloud.logto.io/?sign_up=true&ref=readme): The fastest way to try Logto. Fully managed, zero setup. - [**Launch Logto in GitPod**](https://gitpod.io/#https://github.com/logto-io/demo): Start Logt",
+   "url": "https://github.com/logto-io/logto",
+   "strongest_verdict": "cancel",
+   "stars_today": 2,
+   "stars_average_day": 8,
+   "forks_today": 1,
+   "forks_average_day_before": 1.6,
+   "commits_last_12_weeks": 442,
+   "commits_last_full_week": 41,
+   "issues_opened_last_days": 18,
+   "issue_window_days": 30,
+   "owner_public_repos": 35,
+   "owner_stars_all_repos": 15586,
+   "owner_other_top_repos": [
+    [
+     "auth-wiki",
+     212
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Security & privacy",
+   "audience": "Company",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    97.4
+   ],
+   [
+    "SCSS",
+    1.9
+   ],
+   [
+    "HTML",
+    0.3
+   ],
+   [
+    "JavaScript",
+    0.3
+   ]
+  ],
+  "image": {
+   "src": "img/logto-io__logto.jpg",
+   "from": "https://raw.githubusercontent.com/logto-io/logto/HEAD/assets/showcase-logto-auth-sdks.gif",
+   "w": 1400,
+   "h": 789
+  }
+ },
+ {
+  "title": "Loki",
+  "intro": "Grafana's log storage you host yourself, for teams that already label everything the Prometheus way.",
+  "kind": "try",
+  "body": "Datadog's Infrastructure Pro starts at $15 per host a month.\n\nWith Loki you run everything yourself. The README says it only indexes the labels and skips the full text of the logs, and that this is what keeps it cheaper to run. Alloy collects the logs and Grafana shows them. When it breaks there's nobody to call.\n\nThe last commit was today and 1,395 people have contributed to it. It got 29 stars today. On a normal day it's about 9.",
+  "verdict": "If you already run Prometheus or Kubernetes, try Loki alongside Datadog for a while. Cancel Datadog once your team is happy running the stack themselves.",
+  "other_side": "Keep paying if you need full text search on your logs, or if you'd rather not run your own servers.",
+  "facts": {
+   "repo": "grafana/loki",
+   "description": "Like Prometheus, but for logs.",
+   "language": "Go",
+   "stars": 29602,
+   "starsSince": 29,
+   "created": "2018-04-16",
+   "last_commit": "2026-12-09",
+   "license": "AGPL-3.0",
+   "contributors": 1395,
+   "commits": 14495,
+   "days_old": 3159,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 30,
+   "replaces": "Datadog Log Management",
+   "plan": "Infrastructure Pro",
+   "price": "$15",
+   "per": "month",
+   "price_quote": "Pro STARTING AT $ 15 Per host, per month* Centralize your monitoring of systems, services, and serverless functions",
+   "pricing_url": "https://www.datadoghq.com/pricing/",
+   "readme_excerpt": "                [ ](https://bugs.chromium.org/p/oss-fuzz/issues/list?sort=-opened&can=1&q=proj:loki) # Loki: like Prometheus, but for logs. Loki is a horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by [Prometheus](https://prometheus.io/). It is designed to be very cost effective and easy to operate. It does not index the contents of the logs, but rather a set of labels for each log stream. Compared to other log aggregation systems, Loki: - does not do full text indexing on logs. By storing compressed, unstructured logs and only indexing metadata, Loki is simpler to operate and cheaper to run. - indexes and groups log streams using the same labels you’re already using with Prometheus, enabling you to seamlessly switch between metrics and logs using the same labels that you’re already using with Prometheus. - is an especially good fit for storing [Kubernetes](https://kubernetes.io/) Pod logs. Metadata such as Pod labels is automatically scraped and indexed. - has native support in Grafana (needs Grafana v6.0). A Loki-based logging stack consists of 3 components: - [Alloy](https://github.com/grafana/alloy) is agent, responsible for gathering logs and sending them to Loki. - [Loki](https://github.com/grafana/loki) is the main service, responsible for storing logs and processing queries. - [Grafana](https://github.com/grafana/grafana) for querying and displaying the logs. **Note that Alloy replaced Promtail in the stack, because Promtail is co",
+   "url": "https://github.com/grafana/loki",
+   "strongest_verdict": "cancel",
+   "stars_today": 29,
+   "stars_average_day": 9,
+   "forks_today": 4,
+   "forks_average_day_before": 3.6,
+   "commits_last_12_weeks": 1415,
+   "commits_last_full_week": 119,
+   "issues_opened_last_days": 21,
+   "issue_window_days": 23,
+   "owner_public_repos": 440,
+   "owner_stars_all_repos": 206117,
+   "owner_other_top_repos": [
+    [
+     "grafana",
+     78563
+    ],
+    [
+     "k6",
+     32505
+    ],
+    [
+     "pyroscope",
+     11751
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Hosting & DevOps",
+   "audience": "Company",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Go",
+    97.7
+   ],
+   [
+    "Jsonnet",
+    1.1
+   ],
+   [
+    "Go Template",
+    0.4
+   ],
+   [
+    "Ruby",
+    0.3
+   ],
+   [
+    "Makefile",
+    0.2
+   ],
+   [
+    "Shell",
+    0.1
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Superset",
+  "intro": "An open-source web app for making charts and dashboards from the data in your own databases.",
+  "kind": "cancel",
+  "body": "Tableau Standard starts at $15 per user a month, billed yearly. Superset is an Apache project and it's still active, someone committed to it today. You host it yourself and there's nobody to call for support. For security and scaling the README sends you to a whole admin guide.",
+  "verdict": "If your team can run its own server and the data already sits in databases you control, you can cancel Tableau.",
+  "other_side": "Keep paying if nobody on your team wants to look after the server.",
+  "facts": {
+   "repo": "apache/superset",
+   "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+   "language": "Python",
+   "stars": 75859,
+   "starsSince": 25,
+   "created": "2015-07-21",
+   "last_commit": "2026-12-09",
+   "license": "Apache-2.0",
+   "contributors": 1924,
+   "commits": 25107,
+   "days_old": 4159,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 76,
+   "replaces": "Tableau",
+   "plan": "Tableau Standard",
+   "price": "$15",
+   "per": "user per month",
+   "price_quote": "Starting at: $15 USD/User/Month (Billed annually)",
+   "pricing_url": "https://www.tableau.com/pricing",
+   "readme_excerpt": "  # Superset [ ](https://opensource.org/license/apache-2-0) [ ](https://github.com/apache/superset/releases/latest) [ ](https://github.com/apache/superset/actions) [ ](https://badge.fury.io/py/apache_superset) [ ](https://pypi.python.org/pypi/apache_superset) [ ](https://github.com/apache/superset/stargazers) [ ](https://github.com/apache/superset/graphs/contributors) [ ](https://github.com/apache/superset/commits/master) [ ](https://github.com/apache/superset/issues) [ ](https://github.com/apache/superset/pulls) [ ](https://bit.ly/join-superset-slack) [ ](https://superset.apache.org) [ ](https://superset-storybook.netlify.app) [ ](https://superset-bundle-analyzer.netlify.app)         A modern, enterprise-ready business intelligence web application. ### Documentation - **[User Guide](https://superset.apache.org/user-docs/)** — For analysts and business users. Explore data, build charts, create dashboards, and connect databases. - **[Administrator Guide](https://superset.apache.org/admin-docs/)** — Install, configure, and operate Superset. Covers security, scaling, and database drivers. - **[Developer Guide](https://superset.apache.org/developer-docs/)** — Contribute to Superset or build on its REST API and extension framework. [**Why Superset?**](#why-superset) | [**Supported Databases**](#supported-databases) | [**Release Notes**](https://github.com/apache/superset/releases) | [**Get Involved**](#get-involved) | [**Resources**](#resources) | [**Organizations Using Superset**",
+   "url": "https://github.com/apache/superset",
+   "strongest_verdict": "cancel",
+   "stars_today": 25,
+   "stars_average_day": 18,
+   "forks_today": 3,
+   "forks_average_day_before": 6.9,
+   "commits_last_12_weeks": 3111,
+   "commits_last_full_week": 454,
+   "issues_opened_last_days": 48,
+   "issue_window_days": 10,
+   "owner_public_repos": 3170,
+   "owner_stars_all_repos": 1083703,
+   "owner_other_top_repos": [
+    [
+     "echarts",
+     67912
+    ],
+    [
+     "airflow",
+     47881
+    ],
+    [
+     "spark",
+     44771
+    ]
+   ],
+   "price_team_of_10": 150.0
+  },
+  "tags": {
+   "domain": "Analytics & data",
+   "audience": "Company",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    57.9
+   ],
+   [
+    "TypeScript",
+    39.7
+   ],
+   [
+    "HTML",
+    1.6
+   ],
+   [
+    "JavaScript",
+    0.3
+   ],
+   [
+    "Jupyter Notebook",
+    0.3
+   ],
+   [
+    "Shell",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/apache__superset.jpg",
+   "from": "https://superset.apache.org/img/screenshots/gallery.jpg",
+   "w": 1400,
+   "h": 968
+  }
+ },
+ {
+  "title": "Harbor",
+  "intro": "An open-source container registry you host yourself, for teams that want to stop keeping their images on Docker Hub.",
+  "kind": "cancel",
+  "body": "Docker Pro costs $9 per user a month. Harbor is a registry you run on your own servers, and the README says it can scan and sign images as well. It's an active project with 505 contributors, and someone pushed a commit today. Because it's self-hosted, you need your own server and you keep it running yourself. The README says main can be broken, so install from the releases.",
+  "verdict": "If your team already runs its own infrastructure and mostly needs a private registry, you can cancel Docker Pro.",
+  "other_side": "Keep paying if nobody on your team wants to look after another server.",
+  "facts": {
+   "repo": "goharbor/harbor",
+   "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+   "language": "Go",
+   "stars": 30134,
+   "starsSince": 24,
+   "created": "2016-01-28",
+   "last_commit": "2026-12-09",
+   "license": "Apache-2.0",
+   "contributors": 505,
+   "commits": 12969,
+   "days_old": 3968,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 30,
+   "replaces": "Docker Hub (Docker Pro/Team)",
+   "plan": "Pro",
+   "price": "$9",
+   "per": "user per month",
+   "price_quote": "Pro$9 per user/mo",
+   "pricing_url": "https://www.docker.com/pricing/",
+   "readme_excerpt": "# Harbor [ ](https://github.com/goharbor/harbor/actions/workflows/CI.yml) [ ](https://goreportcard.com/report/github.com/goharbor/harbor) [ ](https://codecov.io/gh/goharbor/harbor) [ ](https://bestpractices.coreinfrastructure.org/projects/2095) [ ](https://www.codacy.com/gh/goharbor/harbor/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=goharbor/harbor&amp;utm_campaign=Badge_Grade)     [ ](https://app.fossa.com/projects/git%2Bgithub.com%2Fgoharbor%2Fharbor?ref=badge_shield) [ ](https://artifacthub.io/packages/helm/harbor/harbor) [ ](https://scorecard.dev/viewer/?uri=github.com/goharbor/harbor)   | Community Meeting| |------------------| |The Harbor Project holds bi-weekly community calls in two different timezones. To join the community calls or to watch previous meeting notes and recordings, please visit the [meeting schedule](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md).|    **Note**: The `main` branch may be in an *unstable or even broken state* during development. Please use [releases](https://github.com/goharbor/harbor/releases) instead of the `main` branch in order to get a stable set of binaries.   Harbor is an open source trusted cloud native registry project that stores, signs, and scans content. Harbor extends the open source Docker Distribution by adding the functionalities usually required by users such as security, identity and management. Having a registry closer to the build and run environment can improve the i",
+   "url": "https://github.com/goharbor/harbor",
+   "strongest_verdict": "cancel",
+   "stars_today": 24,
+   "stars_average_day": 8,
+   "forks_today": 9,
+   "forks_average_day_before": 3.8,
+   "commits_last_12_weeks": 194,
+   "commits_last_full_week": 1,
+   "issues_opened_last_days": 72,
+   "issue_window_days": 30,
+   "owner_public_repos": 24,
+   "owner_stars_all_repos": 32899,
+   "owner_other_top_repos": [
+    [
+     "harbor-helm",
+     1544
+    ],
+    [
+     "harbor-operator",
+     374
+    ],
+    [
+     "harbor-cli",
+     169
+    ]
+   ],
+   "price_team_of_10": 90.0
+  },
+  "tags": {
+   "domain": "Hosting & DevOps",
+   "audience": "Company",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Go",
+    53.8
+   ],
+   [
+    "TypeScript",
+    20.9
+   ],
+   [
+    "HTML",
+    7.6
+   ],
+   [
+    "Python",
+    5.3
+   ],
+   [
+    "RobotFramework",
+    4.8
+   ],
+   [
+    "Jinja",
+    3.9
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Zulip",
+  "intro": "Open-source team chat that sorts conversations into topic threads, for teams that want to run the chat server themselves.",
+  "kind": "cancel",
+  "body": "Slack Pro is $7.25 per user a month if you pay for the year. Zulip does the same job and you can host it yourself. The README says its topic threads work for live chat and for async. The catch is that you run the server and keep it updated, and if it breaks there's nobody to call. 1,376 people have contributed to it and the last commit was today.",
+  "verdict": "If your team can run a server and keep it patched, you can cancel Slack.",
+  "other_side": "Keep paying if nobody on your team wants to look after a chat server.",
+  "facts": {
+   "repo": "zulip/zulip",
+   "description": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
+   "language": "Python",
+   "stars": 26402,
+   "starsSince": 12,
+   "created": "2015-09-25",
+   "last_commit": "2026-12-09",
+   "license": "Apache-2.0",
+   "contributors": 1376,
+   "commits": 72580,
+   "days_old": 4093,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 26,
+   "replaces": "Slack",
+   "plan": "Pro",
+   "price": "$7.25",
+   "per": "user per month",
+   "price_quote": "$7.25 USD per user / month, when paying annually",
+   "pricing_url": "https://slack.com/pricing",
+   "readme_excerpt": "# Zulip overview [Zulip](https://zulip.com) is an open-source organized team chat app with unique [topic-based threading][why-zulip] that combines the best of email and chat to make remote work productive and delightful. Fortune 500 companies, [leading open source projects][rust-case-study], and thousands of other organizations use Zulip every day. Zulip is the only [modern team chat app][features] that is designed for both live and asynchronous conversations. Zulip is built by a distributed community of developers from all around the world, with 99+ people who have each contributed 100+ commits. With over 1,500 contributors merging over 500 commits a month, Zulip is the largest and fastest growing open source team chat project. Come find us on the [development community chat](https://zulip.com/development-community/)! [ ](https://github.com/zulip/zulip/actions/workflows/zulip-ci.yml?query=branch%3Amain) [ ](https://codecov.io/gh/zulip/zulip) [ ][mypy-coverage] [ ](https://github.com/astral-sh/ruff) [ ](https://github.com/prettier/prettier) [ ](https://github.com/zulip/zulip/releases/latest) [ ](https://zulip.readthedocs.io/en/latest/) [ ](https://chat.zulip.org) [ ](https://bsky.app/profile/zulip.bsky.social) [ ](https://github.com/sponsors/zulip) [mypy-coverage]: https://blog.zulip.org/2016/10/13/static-types-in-python-oh-mypy/ [why-zulip]: https://zulip.com/why-zulip/ [rust-case-study]: https://zulip.com/case-studies/rust/ [features]: https://zulip.com/features/ ## Getting",
+   "url": "https://github.com/zulip/zulip",
+   "strongest_verdict": "cancel",
+   "stars_today": 12,
+   "stars_average_day": 6,
+   "forks_today": 4,
+   "forks_average_day_before": 10.0,
+   "commits_last_12_weeks": 1049,
+   "commits_last_full_week": 84,
+   "issues_opened_last_days": 50,
+   "issue_window_days": 30,
+   "owner_public_repos": 44,
+   "owner_stars_all_repos": 33394,
+   "owner_other_top_repos": [
+    [
+     "zulip-mobile",
+     1347
+    ],
+    [
+     "zulip-desktop",
+     997
+    ],
+    [
+     "zulip-terminal",
+     890
+    ]
+   ],
+   "price_team_of_10": 72.5
+  },
+  "tags": {
+   "domain": "Team chat",
+   "audience": "Company",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    56.8
+   ],
+   [
+    "TypeScript",
+    18.4
+   ],
+   [
+    "JavaScript",
+    10.8
+   ],
+   [
+    "CSS",
+    4.1
+   ],
+   [
+    "HTML",
+    3.4
+   ],
+   [
+    "MDX",
+    2.9
+   ]
+  ],
+  "image": null
+ }
+]
