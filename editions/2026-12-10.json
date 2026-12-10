@@ -1,0 +1,344 @@
+[
+ {
+  "title": "LangBot",
+  "intro": "Open-source platform for building AI chat bots that run inside messaging apps, for whoever has to set them up and keep them going.",
+  "kind": "cancel",
+  "body": "Botpress Plus is $150 a month if you pay for the year. LangBot connects a language model to chat apps like Slack, Discord and WeChat, and the README says it does RAG and tool calling too. You host it yourself and bring your own model. Workflows are still marked beta.\n\nIt got 265 stars today, a lot more than on a normal day. The last commit was today too. When it breaks, there's nobody to call.",
+  "verdict": "If your bots mostly answer people in chat apps and you can keep a server running, cancel Botpress.",
+  "other_side": "Keep paying if nobody on the team wants to keep it running and fix it when it breaks.",
+  "facts": {
+   "repo": "langbot-app/LangBot",
+   "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "language": "Python",
+   "stars": 21059,
+   "starsSince": 265,
+   "created": "2022-12-07",
+   "last_commit": "2026-12-10",
+   "license": "Apache-2.0",
+   "contributors": 137,
+   "commits": 6461,
+   "days_old": 1464,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 21,
+   "replaces": "Botpress",
+   "plan": "Plus",
+   "price": "$150",
+   "per": "month",
+   "price_quote": "$150/mo billed annually",
+   "pricing_url": "https://botpress.com/pricing",
+   "readme_excerpt": "               Production-grade platform for building agentic IM bots.   Quickly build, debug, and ship AI bots to Slack, Discord, Telegram, WeChat, and more.  English / [简体中文](README_CN.md) / [繁體中文](README_TW.md) / [日本語](README_JP.md) / [Español](README_ES.md) / [Français](README_FR.md) / [한국어](README_KO.md) / [Русский](README_RU.md) / [Tiếng Việt](README_VI.md) [ ](https://discord.gg/wdNEHETs87) [ ](https://deepwiki.com/langbot-app/LangBot) [ ](https://github.com/langbot-app/LangBot/releases/latest)   [ ](https://github.com/langbot-app/LangBot/stargazers)  Website  ｜  Features  ｜  Docs  ｜  API  ｜  Cloud  ｜  Plugin Market  ｜  Roadmap      --- ## What is LangBot? LangBot is an **open-source, production-grade platform** for building AI-powered instant messaging bots. It connects Large Language Models (LLMs) to any chat platform, enabling you to create intelligent agents that can converse, execute tasks, and integrate with your existing workflows.       ### Key Capabilities - **AI Conversations & Agents** — Multi-turn dialogues, tool calling, multi-modal support, streaming output. Built-in RAG (knowledge base) with deep integration to [Dify](https://dify.ai), [Coze](https://coze.com), [n8n](https://n8n.io), [Langflow](https://langflow.org), [Deerflow](https://deerflow.tech), [Weknora](https://weknora.weixin.qq.com). - **Workflows (Beta)** — Arrange fixed steps on a visual canvas: start from a message, command, schedule, platform event or webhook, then classify, call a model, Ag",
+   "url": "https://github.com/langbot-app/LangBot",
+   "strongest_verdict": "cancel",
+   "stars_today": 265,
+   "stars_average_day": 14,
+   "forks_today": 42,
+   "forks_average_day_before": 8.7,
+   "commits_last_12_weeks": 1207,
+   "commits_last_full_week": 291,
+   "issues_opened_last_days": 75,
+   "issue_window_days": 30,
+   "owner_public_repos": 26,
+   "owner_stars_all_repos": 21253,
+   "owner_other_top_repos": [
+    [
+     "langbot-docs",
+     104
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Company",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    75.4
+   ],
+   [
+    "TypeScript",
+    21.6
+   ],
+   [
+    "JavaScript",
+    2.1
+   ],
+   [
+    "HTML",
+    0.7
+   ]
+  ],
+  "image": {
+   "src": "img/langbot-app__langbot.jpg",
+   "from": "https://raw.githubusercontent.com/langbot-app/LangBot/HEAD/res/langbot-overview.png",
+   "w": 1400,
+   "h": 875
+  }
+ },
+ {
+  "title": "Inbox Zero",
+  "intro": "It's an open source email app that works with your Gmail or Outlook account and has an AI assistant inside.",
+  "kind": "try",
+  "body": "Inbox Zero's README calls its email app an open source alternative to Superhuman. Superhuman Pro costs $12 per member a month, billed annually. For a team of ten that's $120 a month. Inbox Zero is self-hosted, so you run the server yourself and when it breaks you fix it. A hundred people have worked on it and the last commit was today.",
+  "verdict": "Use Inbox Zero alongside Superhuman for a few weeks. If it does the job and you don't mind running your own server, cancel Superhuman.",
+  "other_side": "Keep paying if your email can't ever go down and you don't want to host anything yourself.",
+  "facts": {
+   "repo": "elie222/inbox-zero",
+   "description": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
+   "language": "TypeScript",
+   "stars": 13288,
+   "starsSince": 15,
+   "created": "2023-07-12",
+   "last_commit": "2026-12-10",
+   "license": "NOASSERTION",
+   "contributors": 100,
+   "commits": 12052,
+   "days_old": 1247,
+   "days_since_commit": 0,
+   "issues_ever": 284,
+   "stars_per_issue": 47,
+   "replaces": "Superhuman",
+   "plan": "Pro",
+   "price": "$12",
+   "per": "user per month",
+   "price_quote": "$12 per member / month, billed annually",
+   "pricing_url": "https://superhuman.com/plans",
+   "readme_excerpt": "[ ](https://www.getinboxzero.com)      Inbox Zero - your 24/7 AI email assistant and email app      Organizes your inbox, pre-drafts replies, manages your calendar, and organizes attachments. Chat with it from Slack or Telegram to manage your inbox on the go. Open source alternative to Fyxer, but more customizable and secure. We also offer an email app, an open source alternative to Superhuman.    Website  ·  Discord  ·  Issues                [ ](https://vercel.com/oss)   ## Mission To help you spend less time in your inbox, so you can focus on what matters most. ## Features Inbox Zero has two parts: an AI email assistant that works in the background on your Gmail or Outlook account, and an email client. Each works on its own. ### AI email assistant - **AI Personal Assistant:** Organizes your inbox and pre-drafts replies in your tone and style. - **AI Rules for email:** Explain in plain English how your AI should handle your inbox. - **Reply Zero:** Track emails to reply to and those awaiting responses. - **Bulk Unsubscriber:** One-click unsubscribe and archive emails you never read. - **Bulk Archiver:** Clean up your inbox by bulk archiving old emails. - **Cold Email Blocker:** Auto‑block cold emails. - **Email Analytics:** Track your activity and trends over time. - **Meeting Briefs:** Get personalized briefings before every meeting, pulling context from your email and calendar. - **Smart Filing:** Automatically save email attachments to Google Drive or OneDrive. - **Slack ",
+   "url": "https://github.com/elie222/inbox-zero",
+   "strongest_verdict": "cancel",
+   "stars_today": 15,
+   "stars_average_day": 11,
+   "forks_today": 1,
+   "forks_average_day_before": 2.9,
+   "commits_last_12_weeks": 1634,
+   "commits_last_full_week": 24,
+   "issues_opened_last_days": 14,
+   "issue_window_days": 30,
+   "owner_public_repos": 46,
+   "owner_stars_all_repos": 26104,
+   "owner_other_top_repos": [
+    [
+     "rakazo",
+     11558
+    ],
+    [
+     "learn-from-open-source",
+     702
+    ],
+    [
+     "botdirectory.ai",
+     374
+    ]
+   ],
+   "price_team_of_10": 120.0
+  },
+  "tags": {
+   "domain": "Email & calendar",
+   "audience": "Just me",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    98.4
+   ],
+   [
+    "JavaScript",
+    0.9
+   ],
+   [
+    "Shell",
+    0.3
+   ],
+   [
+    "PLpgSQL",
+    0.2
+   ],
+   [
+    "Bluespec",
+    0.1
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "GenOffice",
+  "intro": "It's a free office suite you install on your computer, it has an AI agent built in, and it works with normal Office files.",
+  "kind": "try",
+  "body": "GenOffice opens and saves normal Office files. The README says the AI agent's edits come in as tracked changes. You can go through them before you accept anything. The app is free and you bring your own key for the AI. ODF files open fine, but they only save back as OOXML. It has 95 contributors and the last commit was today.\n\nMicrosoft 365 Personal is $6.99 for the first month right now. Normally it's $9.99.",
+  "verdict": "If you already pay for an AI key and most of your work is in .docx files, try it next to Microsoft 365.",
+  "other_side": "Keep paying if you want the AI in the same bill and need your files saved in their original format.",
+  "facts": {
+   "repo": "genspark-ai/genoffice",
+   "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
+   "language": "TypeScript",
+   "stars": 13860,
+   "starsSince": 260,
+   "created": "2026-07-31",
+   "last_commit": "2026-12-10",
+   "license": "Apache-2.0",
+   "contributors": 95,
+   "commits": 1635,
+   "days_old": 132,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 14,
+   "replaces": "Microsoft 365",
+   "plan": "Microsoft 365 Personal",
+   "price": "$6.99",
+   "per": "month",
+   "price_quote": "$9.99 $6.99/first month",
+   "pricing_url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+   "readme_excerpt": "                 GenOffice    The world's first full-featured open-source AI Office suite.   Word, Excel, PowerPoint and PDF files, edited by you and your AI, saved back in the real formats.                            English  ·  Español  ·  Português  ·  Deutsch  ·  Français  ·  简体中文  ·  繁體中文  ·  한국어  ·  日本語  ·  العربية  ·  Русский  ·  Italiano  ·  Nederlands  ·  Polski  ·  Čeština  ·  Bahasa Indonesia  ·  Bahasa Melayu  ·  ไทย  ·  हिन्दी  ·  עברית  ·  Tiếng Việt  ·  Türkçe  ·  Magyar        Download   ·   Skills   ·   CLI   ·   MCP   ·   Website   ·   Community   ·   X   ·   Privacy     GenOffice is a free, open-source alternative to Microsoft Office for macOS, Windows and Linux. It opens and saves native `.docx`, `.xlsx` and `.pptx` files, edits PDF, Markdown and HTML, and puts an AI agent next to every document — not a chat box bolted on the side, but an editor that reads the file, makes the change, and shows you exactly what it touched. ODF files (`.odt`, `.ods`, `.odp` and the `.ott`/`.ots`/`.otp` templates) open as editable OOXML copies, and so do legacy Word `.doc`/`.dot`, Excel 97 `.xls` and PowerPoint 97–2003 `.ppt` files and Hancom documents (`.hwp`, `.hwpx`); the imports are open-only — saving writes OOXML, never the source format. - **Real formats, byte-preserving.** Only what you edit is rewritten. Everything else in the file survives byte-for-byte, so documents keep working in Word, Excel and PowerPoint. - **AI you can review.** Edits land as tracked changes an",
+   "url": "https://github.com/genspark-ai/genoffice",
+   "strongest_verdict": "try",
+   "stars_today": 260,
+   "stars_average_day": 105,
+   "forks_today": 8,
+   "forks_average_day_before": 6.8,
+   "commits_last_12_weeks": 1439,
+   "commits_last_full_week": 42,
+   "issues_opened_last_days": 147,
+   "issue_window_days": 27
+  },
+  "tags": {
+   "domain": "Docs & office",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Command line"
+   ],
+   "needs_paid_keys": true
+  },
+  "langs": [
+   [
+    "TypeScript",
+    95.1
+   ],
+   [
+    "CSS",
+    2.0
+   ],
+   [
+    "Rust",
+    1.9
+   ],
+   [
+    "JavaScript",
+    0.7
+   ],
+   [
+    "Python",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/genspark-ai__genoffice.jpg",
+   "from": "https://raw.githubusercontent.com/genspark-ai/genoffice/HEAD/docs/assets/readme/docs-report.webp",
+   "w": 1400,
+   "h": 892
+  }
+ },
+ {
+  "title": "Voicebox",
+  "intro": "An open-source voice studio that clones voices and turns text into speech, and it all runs on your own computer.",
+  "kind": "cancel",
+  "body": "ElevenLabs Starter costs $6 a month. Voicebox does voice cloning and speech generation on your own machine, and the README says any OpenAI TTS client works with it if you just change the base URL. Your hardware does all the work and you run it yourself, so when it breaks there's nobody to call. The OmniVoice engine uses non-commercial weights. The repo has 124 contributors and the last commit was today.",
+  "verdict": "If you've got a decent machine and don't mind running the app yourself, you can cancel ElevenLabs Starter.",
+  "other_side": "Keep paying if you'd rather get voices from the cloud and not touch your own hardware.",
+  "facts": {
+   "repo": "jamiepine/voicebox",
+   "description": "The open-source AI voice studio. Clone, dictate, create.",
+   "language": "Python",
+   "stars": 62462,
+   "starsSince": 276,
+   "created": "2026-01-25",
+   "last_commit": "2026-12-10",
+   "license": "MIT",
+   "contributors": 124,
+   "commits": 1179,
+   "days_old": 319,
+   "days_since_commit": 0,
+   "issues_ever": 805,
+   "stars_per_issue": 78,
+   "replaces": "ElevenLabs",
+   "plan": "Starter",
+   "price": "$6",
+   "per": "month",
+   "price_quote": "Then $6 per month",
+   "pricing_url": "https://elevenlabs.io/pricing",
+   "readme_excerpt": "       Voicebox     The open-source AI voice studio.   Clone any voice. Generate speech. Dictate into any app. Talk to agents in voices you own.  The full voice I/O stack, running locally on your machine.                                                      voicebox.sh  •  Docs  •  Download  •  Features  •  API  •  Troubleshooting  •  Discord                   Click the image above to watch the demo video on  voicebox.sh                     ## What's new in 0.7 - **Voice design** — describe a voice in words (\"a warm, gravelly older man with a slow Scottish lilt\") and get a profile back, via the new Qwen VoiceDesign engine - **OmniVoice** — an opt-in ninth engine with zero-shot cloning and attribute-based voice design across 23 languages (non-commercial weights) - **OpenAI-compatible API** — `POST /v1/audio/speech` and `GET /v1/models`, so any OpenAI TTS client works by changing only the base URL - **Bring your own LLM** — send dictation refinement and personalities to any OpenAI-compatible chat endpoint instead of the bundled Qwen3 - **Native Linux GPU backends** — the CUDA and ROCm backends download as native Linux binaries - **Audiobook export** — export stories as chaptered M4B audiobooks or MP3, and single generations as MP3 0.7 also tightens the local API against DNS rebinding and cross-site requests; if you reach Voicebox through a reverse proxy, a LAN hostname, or a Docker port mapping, read the Security section of the [0.7.0 changelog](CHANGELOG.md) before upgrading. ",
+   "url": "https://github.com/jamiepine/voicebox",
+   "strongest_verdict": "cancel",
+   "stars_today": 276,
+   "stars_average_day": 196,
+   "forks_today": 15,
+   "forks_average_day_before": 13.4,
+   "commits_last_12_weeks": 369,
+   "commits_last_full_week": 201,
+   "issues_opened_last_days": 49,
+   "issue_window_days": 30,
+   "owner_public_repos": 26,
+   "owner_stars_all_repos": 63133,
+   "owner_other_top_repos": [
+    [
+     "prismix",
+     299
+    ],
+    [
+     "cache-monkey",
+     242
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Voice & speech",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    54.7
+   ],
+   [
+    "TypeScript",
+    36.4
+   ],
+   [
+    "Rust",
+    7.1
+   ],
+   [
+    "Shell",
+    0.7
+   ],
+   [
+    "Just",
+    0.6
+   ],
+   [
+    "JavaScript",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/jamiepine__voicebox.jpg",
+   "from": "https://raw.githubusercontent.com/jamiepine/voicebox/HEAD/.github/assets/app-screenshot-1.webp",
+   "w": 1400,
+   "h": 838
+  }
+ }
+]
