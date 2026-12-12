@@ -1,0 +1,20 @@
+# Open-source alternatives to ElevenLabs
+
+VoiceStudio is our top open-source alternative to ElevenLabs. Verdict: Ready to switch. 126,226 stars, last commit 12 December 2026.
+
+ElevenLabs costs $6 a month on its own pricing page, read 10 December 2026. We've reviewed 2 repos that replace it.
+
+| Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
+|---|---|---|---|--:|--:|---|---|
+| [ElevenLabs](https://elevenlabs.io/pricing) | $6 a month | — | — | — | — | — | — |
+| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | No licence fee | AGPL-3.0 | Desktop app, Your own server | 126,226 | 182 | 12 December 2026 | Ready to switch |
+| [Voicebox](https://github.com/jamiepine/voicebox) | No licence fee | MIT | Desktop app, Your own server | 62,667 | 125 | 12 December 2026 | Ready to switch |
+
+Price from ElevenLabs's own pricing page. Repo numbers from GitHub, refreshed 12 December 2026.
+
+## Our reviews
+
+- [VoiceStudio review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-06.html#debpalash-voicestudio)
+- [Voicebox review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-10.html#jamiepine-voicebox)
+
+Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/elevenlabs.html
