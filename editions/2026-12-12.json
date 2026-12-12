@@ -1,0 +1,430 @@
+[
+ {
+  "title": "Freqtrade",
+  "intro": "Free open source crypto trading bot for people who want to run their own strategies.",
+  "kind": "try",
+  "body": "3Commas Starter is $15 a month. Freqtrade runs on your own machine instead. It does backtesting, and you control it from Telegram or a web UI. The README says pretty clearly that you should know Python and how to code. Nobody runs it for you and nobody fixes it when it breaks. The project is well kept, with 412 contributors, and someone committed this week. It got 46 stars today. Usually it's about 17.",
+  "verdict": "If you can read some Python, run it in dry-run next to 3Commas first. The README tells you to start in dry-run anyway.",
+  "other_side": "Keep paying if you want your bots to run without you ever touching the code.",
+  "facts": {
+   "repo": "freqtrade/freqtrade",
+   "description": "Free, open source crypto trading bot",
+   "language": "Python",
+   "stars": 57856,
+   "starsSince": 46,
+   "created": "2017-05-17",
+   "last_commit": "2026-12-10",
+   "license": "GPL-3.0",
+   "contributors": 412,
+   "commits": 33542,
+   "days_old": 3496,
+   "days_since_commit": 2,
+   "issues_ever": 1000,
+   "stars_per_issue": 58,
+   "replaces": "3Commas",
+   "plan": "Starter",
+   "price": "$15",
+   "per": "month",
+   "price_quote": "Starter Core bots for spot trading at 1 exchange $15$20/ month Save $60 annually, or 3 months free",
+   "pricing_url": "https://3commas.io/pricing",
+   "readme_excerpt": "#   [ ](https://github.com/freqtrade/freqtrade/actions/workflows/ci.yml) [ ](https://doi.org/10.21105/joss.04864) [ ](https://codecov.io/gh/freqtrade/freqtrade) [ ](https://www.freqtrade.io) [ ](https://discord.gg/p7nuUNVfP7) Freqtrade is a free and open source crypto trading bot written in Python. It is designed to support all major exchanges and be controlled via Telegram or webUI. It contains backtesting, plotting and money management tools as well as strategy optimization by machine learning.   ## Disclaimer This software is for educational purposes only. Do not risk money which you are afraid to lose. USE THE SOFTWARE AT YOUR OWN RISK. THE AUTHORS AND ALL AFFILIATES ASSUME NO RESPONSIBILITY FOR YOUR TRADING RESULTS. Always start by running a trading bot in Dry-Run and do not engage money before you understand how it works and what profit/loss you should expect. We strongly recommend you to have coding and Python knowledge. Do not hesitate to read the source code and understand the mechanism of this bot. ## Supported Exchange marketplaces Please read the [exchange-specific notes](https://www.freqtrade.io/en/stable/exchanges/) to learn about special configurations that maybe needed for each exchange. ### Supported Spot Exchanges - [X] [Binance](https://www.binance.com/) - [X] [BingX](https://bingx.com/invite/0EM9RX) - [X] [Bitget](https://www.bitget.com/) - [X] [Bybit EU](https://bybit.eu/) - [X] [Bybit](https://bybit.com/) - [X] [Gate EU](https://www.gate.com/en-eu) - [X]",
+   "url": "https://github.com/freqtrade/freqtrade",
+   "strongest_verdict": "cancel",
+   "stars_today": 46,
+   "stars_average_day": 17,
+   "forks_today": 2,
+   "forks_average_day_before": 8.4,
+   "commits_last_12_weeks": 670,
+   "commits_last_full_week": 35,
+   "issues_opened_last_days": 6,
+   "issue_window_days": 30,
+   "owner_public_repos": 10,
+   "owner_stars_all_repos": 66085,
+   "owner_other_top_repos": [
+    [
+     "freqtrade-strategies",
+     5718
+    ],
+    [
+     "frequi",
+     1139
+    ],
+    [
+     "technical",
+     1050
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Personal finance",
+   "audience": "Just me",
+   "runs": [
+    "Your own server",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    98.5
+   ],
+   [
+    "Jinja",
+    0.7
+   ],
+   [
+    "PowerShell",
+    0.3
+   ],
+   [
+    "Jupyter Notebook",
+    0.3
+   ],
+   [
+    "Shell",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/freqtrade__freqtrade.jpg",
+   "from": "https://raw.githubusercontent.com/freqtrade/freqtrade/develop/docs/assets/freqtrade-screenshot.png",
+   "w": 1400,
+   "h": 1095
+  }
+ },
+ {
+  "title": "DBDelve",
+  "intro": "A native desktop database client written in Rust for developers who work with several database engines.",
+  "kind": "try",
+  "body": "DBDelve is a free database client under GPL. The paid one to compare it with is DataGrip, which costs $10.90 a month for an individual commercial licence. The README says DBDelve starts instantly and can scroll a million rows where other clients crash. On features it's still behind the paid clients, and the README says it'll get there with time. On a Mac the app isn't notarized, so the installer removes the quarantine flag itself. Twenty-nine people have worked on it and the last commit was yesterday.",
+  "verdict": "If DataGrip's slow startup and memory use bug you, try DBDelve next to it for a while. Once it handles your daily queries, drop DataGrip.",
+  "other_side": "Keep paying if you use DataGrip every day and missing features would get in your way.",
+  "facts": {
+   "repo": "ShayanAbbas1/dbdelve",
+   "description": "Fast and lightweight DB Client made in Rust and GPUI.",
+   "language": "Rust",
+   "stars": 2464,
+   "starsSince": 49,
+   "created": "2026-08-17",
+   "last_commit": "2026-12-11",
+   "license": "GPL-3.0",
+   "contributors": 29,
+   "commits": 497,
+   "days_old": 117,
+   "days_since_commit": 1,
+   "issues_ever": 121,
+   "stars_per_issue": 20,
+   "replaces": "JetBrains DataGrip",
+   "plan": "DataGrip Commercial (Individuals)",
+   "price": "$10.90",
+   "per": "month",
+   "price_quote": "$10.90 per month Freeze your price for 2–3 years",
+   "pricing_url": "https://www.jetbrains.com/datagrip/buy/",
+   "readme_excerpt": "#   DBDelve A fast, native, cross-platform, multi-engine database client. Written in Rust with GPUI, no Electron and no JVM: instant startup, friendly on your memory, and smooth scrolling through large tables where other clients crash or introduce limits. ## Community Ideas and discussion on [Discord](https://discord.gg/7PegWzwqCm).     Scrolling a million rows: https://github.com/user-attachments/assets/6e15d566-a110-46c6-a236-52af7d877d4c Launching, with the last results already there: https://github.com/user-attachments/assets/9e55da56-8577-43e0-812a-c77eb5d0e701 ## Why I wanted something which is performant, modern and consumes little ram. The existing DB clients are either filled with bloat (Electron and JVM) or paid. This is an alternative to them. No feature is ever going behind a paywall and with time we will have complete parity on features with those too. ## Install **macOS** (Apple Silicon, macOS 12 or later): ```sh brew install --cask ShayanAbbas1/dbdelve/dbdelve ``` The app isn't notarized, so the cask clears the quarantine flag macOS would otherwise refuse it over. Without Homebrew: ```sh curl -fsSL https://raw.githubusercontent.com/ShayanAbbas1/dbdelve/main/install.sh | sh ``` **Linux** (x86_64 or aarch64): the same one-liner installs it under `~/.local` with no root, or `yay -S dbdelve-bin` from the AUR, or the tarball or AppImage from [the latest release][releases]. **Windows** (x86_64): run the installer from [the latest release][releases], or unzip the zip ",
+   "url": "https://github.com/ShayanAbbas1/dbdelve",
+   "strongest_verdict": "try",
+   "stars_today": 49,
+   "stars_average_day": 21,
+   "forks_today": 1,
+   "forks_average_day_before": 2.4,
+   "commits_last_12_weeks": 370,
+   "commits_last_full_week": 5,
+   "issues_opened_last_days": 54,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "Developer tools",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    98.4
+   ],
+   [
+    "Shell",
+    0.4
+   ],
+   [
+    "PowerShell",
+    0.3
+   ],
+   [
+    "TSQL",
+    0.2
+   ],
+   [
+    "PLpgSQL",
+    0.2
+   ],
+   [
+    "HTML",
+    0.1
+   ]
+  ],
+  "image": {
+   "src": "img/shayanabbas1__dbdelve.jpg",
+   "from": "https://raw.githubusercontent.com/ShayanAbbas1/dbdelve/HEAD/assets/screenshots/query-dark.png",
+   "w": 1400,
+   "h": 873
+  }
+ },
+ {
+  "title": "Dossier",
+  "intro": "A self-hosted job search app that writes tailored resumes and cover letters for people sending lots of applications.",
+  "kind": "try",
+  "body": "Teal+ costs $29 every 30 days. Dossier reads a job posting and drafts a resume and cover letter for it. The README says it only uses facts from your profile.\n\nYou still need to bring your own AI model. With a local one through Ollama your data stays on your computer. A hosted API costs money, and they get your history.\n\nThree people have worked on it. The last commit was six days ago, and if it breaks there's nobody to call.",
+  "verdict": "Run Dossier next to Teal+ for your next few applications before you cancel.",
+  "other_side": "Keep paying if you don't want to run your own server or choose which AI model to use.",
+  "facts": {
+   "repo": "AienTech/dossier",
+   "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+   "language": "TypeScript",
+   "stars": 5897,
+   "starsSince": 56,
+   "created": "2026-10-03",
+   "last_commit": "2026-12-06",
+   "license": "AGPL-3.0",
+   "contributors": 3,
+   "commits": 42,
+   "days_old": 70,
+   "days_since_commit": 6,
+   "issues_ever": 110,
+   "stars_per_issue": 54,
+   "replaces": "Teal (Teal+)",
+   "plan": "Teal+ (every 30 days)",
+   "price": "$29",
+   "per": "month",
+   "price_quote": "$29 Every 30 days ($0.96 a day)",
+   "pricing_url": "https://www.tealhq.com/pricing",
+   "readme_excerpt": "       Dossier    Your job search, on your own server: one profile, a tailored resume and cover letter for every job, and every application tracked from draft to offer.                               Dossier keeps your career history in one profile and turns it into a clean resume. For every job you apply to, it reads the posting, shows how you match, and drafts a tailored resume and cover letter that only use facts from your profile. You refine them in a chat, download them as PDFs and track each application from draft to offer. It's for one person on a small server: one password, your data in your own PostgreSQL database (or a single SQLite file), and an AI model of your choice. That can be a local model through Ollama or LM Studio, so your profile and documents stay on your own hardware, or a hosted one (any OpenAI-compatible API, Anthropic or Mistral), which then receives what it writes from. [Privacy](https://github.com/AienTech/dossier/wiki/Privacy) says what goes where. **Get started:** [run it on your computer](#run-it-on-your-computer) in a few minutes, or [self-host it](#self-hosting) on a server. The [installation guide](https://github.com/AienTech/dossier/wiki) covers every way: Docker with or without Compose, Node.js, a plain Ubuntu server, CapRover, Coolify and Dokploy. **Or download the desktop app** for Windows or Linux from the [latest release](https://github.com/AienTech/dossier/releases/latest). It runs Dossier on your computer with nothing else to install, ",
+   "url": "https://github.com/AienTech/dossier",
+   "strongest_verdict": "try",
+   "stars_today": 56,
+   "stars_average_day": 84,
+   "forks_today": 2,
+   "forks_average_day_before": 5.2,
+   "commits_last_12_weeks": 39,
+   "commits_last_full_week": 0,
+   "issues_opened_last_days": 37,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "HR & payroll",
+   "audience": "Just me",
+   "runs": [
+    "Your own server",
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    97.1
+   ],
+   [
+    "CSS",
+    1.3
+   ],
+   [
+    "HTML",
+    0.9
+   ],
+   [
+    "JavaScript",
+    0.6
+   ],
+   [
+    "PLpgSQL",
+    0.1
+   ]
+  ],
+  "image": {
+   "src": "img/aientech__dossier.jpg",
+   "from": "https://raw.githubusercontent.com/AienTech/dossier/HEAD/.github/images/dashboard.png",
+   "w": 1400,
+   "h": 875
+  }
+ },
+ {
+  "title": "video-use",
+  "intro": "An open source skill for Claude Code and other coding agents that edits raw footage into a finished video.",
+  "kind": "keep",
+  "body": "Descript's Hobbyist plan is $16 a month per person. video-use comes from the browser-use team, and its README says it cuts filler words and burns in subtitles while you chat with Claude Code. You get a final.mp4 back. You still pay for your own ElevenLabs key, and you need an agent that can run shell commands. The repo has 123,286 stars. The last commit was 65 days ago. With Descript you don't have to set any of that up.",
+  "verdict": "Stick with Descript for now. Nobody has touched the repo in a while, and it still needs an agent and an API key before it runs.",
+  "other_side": "Switch if you already work in Claude Code and want to do your edits by chat.",
+  "facts": {
+   "repo": "browser-use/video-use",
+   "description": "Edit videos with coding agents",
+   "language": "Python",
+   "stars": 32252,
+   "starsSince": 56,
+   "created": "2026-04-12",
+   "last_commit": "2026-10-08",
+   "license": "MIT",
+   "contributors": 8,
+   "commits": 23,
+   "days_old": 244,
+   "days_since_commit": 65,
+   "issues_ever": 46,
+   "stars_per_issue": 701,
+   "replaces": "Descript",
+   "plan": "Hobbyist",
+   "price": "$16",
+   "per": "user per month",
+   "price_quote": "Hobbyist $ 16 $ 24 per person / month 1 person included",
+   "pricing_url": "https://www.descript.com/pricing",
+   "readme_excerpt": "      # video-use Introducing **video-use** — edit videos with Claude Code. 100% open source. Drop raw footage in a folder, chat with Claude Code, get `final.mp4` back. Works for any content — talking heads, montages, tutorials, travel, interviews — without presets or menus. Cloud-hosted video-use is coming. [Join the waitlist at video-use.com](https://video-use.com?utm_source=github). ## What it does - **Cuts out filler words** (`umm`, `uh`, false starts) and dead space between takes - **Auto color grades** every segment (warm cinematic, neutral punch, or any custom ffmpeg chain) - **30ms audio fades** at every cut so you never hear a pop - **Burns subtitles** in your style — 2-word UPPERCASE chunks by default, fully customizable - **Generates animation overlays** via [HyperFrames](https://github.com/heygen-com/hyperframes), [Remotion](https://www.remotion.dev/), [Manim](https://www.manim.community/), or PIL — spawned in parallel sub-agents, one per animation - **Self-evaluates the rendered output** at every cut boundary before showing you anything - **Persists session memory** in `project.md` so next week's session picks up where you left off ## Setup prompt Paste into Claude Code, Codex, Hermes, Openclaw, or any agent with shell access: ```text Set up https://github.com/browser-use/video-use for me. Read install.md first to install this repo, wire up ffmpeg, register the skill with whichever agent you're running under, and set up the ElevenLabs API key — ask me to paste it",
+   "url": "https://github.com/browser-use/video-use",
+   "strongest_verdict": "keep",
+   "stars_today": 56,
+   "stars_average_day": 132,
+   "forks_today": 4,
+   "forks_average_day_before": 7.3,
+   "commits_last_12_weeks": 2,
+   "commits_last_full_week": 0,
+   "issues_opened_last_days": 5,
+   "issue_window_days": 30,
+   "owner_public_repos": 64,
+   "owner_stars_all_repos": 233336,
+   "owner_other_top_repos": [
+    [
+     "browser-use",
+     123286
+    ],
+    [
+     "jev-ultrafast",
+     25010
+    ],
+    [
+     "browser-harness",
+     19457
+    ]
+   ],
+   "price_team_of_10": 160.0
+  },
+  "tags": {
+   "domain": "Video & audio",
+   "audience": "Just me",
+   "runs": [
+    "Command line"
+   ],
+   "needs_paid_keys": true
+  },
+  "langs": [
+   [
+    "Python",
+    80.8
+   ],
+   [
+    "HTML",
+    18.4
+   ],
+   [
+    "Shell",
+    0.8
+   ]
+  ],
+  "image": {
+   "src": "img/browser-use__video-use.jpg",
+   "from": "https://raw.githubusercontent.com/browser-use/video-use/HEAD/static/video-use-banner.png",
+   "w": 1400,
+   "h": 999
+  }
+ },
+ {
+  "title": "gstack",
+  "intro": "Slash commands that set up roles to review and test the code Claude Code or another coding agent just wrote.",
+  "kind": "try",
+  "body": "gstack adds review and QA roles to Claude Code or Codex CLI. It's MIT-licensed. The model calls still cost money, and gstack's own eval says one run of the review panel came to $1.60. CodeRabbit Essentials is $1 a credit, and how many credits a task takes changes from task to task. Someone pushed a commit to gstack today, so it's not abandoned. You do have to wire it into your agent and keep it working yourself, and with CodeRabbit you don't.",
+  "verdict": "If you already use Claude Code or Codex CLI, try gstack next to CodeRabbit.",
+  "other_side": "Keep paying if you want the reviews done for you and don't want to run a coding agent yourself.",
+  "facts": {
+   "repo": "garrytan/gstack",
+   "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+   "language": "TypeScript",
+   "stars": 143689,
+   "starsSince": 265,
+   "created": "2026-03-11",
+   "last_commit": "2026-12-12",
+   "license": "MIT",
+   "contributors": 18,
+   "commits": 1851,
+   "days_old": 276,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 144,
+   "replaces": "CodeRabbit",
+   "plan": "Essentials",
+   "price": "$1",
+   "per": "month",
+   "price_quote": "Each credit is $1. Credits used vary by task.",
+   "pricing_url": "https://www.coderabbit.ai/pricing",
+   "readme_excerpt": "# gstack **gstack: ship agent-written code you can trust.** Review that catches blocking bugs, a guard that catches destructive commands, and a PR that carries its own evidence. gstack tests itself in public against the same model running without it, and deletes the skills that lose. Inside Claude Code, Codex CLI (`$` mentions), and other coding agents, gstack gives you slash-command roles: `/office-hours` pushes back on your idea, `/review` catches production bugs in your diff, `/qa` tests in a real browser, and `/gstack-ship` runs the review panel, tests, and opens the PR. Start on any local diff with `/review`, or run `/gstack-ship` when ready to open a PR. Free and MIT-licensed, built by [Garry Tan](https://x.com/garrytan), President & CEO of [Y Combinator](https://www.ycombinator.com/), for daily use. **Read next:** [Every eval, wins and losses](https://github.com/garrytan/gstack-evals) · [How one person's agent crews merged 197 PRs in 14 days, and what that number hides](capy/README.md) · [Why gstack](docs/why-gstack.md) ## Measured - **`/gstack-ship` review panel caught 78.9% of planted bugs vs 42.2% for one plain read on Claude Opus 5.5 (Nov 23, 2026).** Across 30 real gstack PRs with planted bugs (3 trials each, 90 per arm), the `/gstack-ship` first-pass review panel caught 71 of 90 (78.9%) on Claude Opus 5.5 against 38 of 90 (42.2%) for one plain review prompt (+36.7 percentage points, 95.2% range +24.6 to +48.7), at $1.60 vs $0.66 per run (~2.4x cost). On GPT-6.2 S",
+   "url": "https://github.com/garrytan/gstack",
+   "strongest_verdict": "try",
+   "stars_today": 265,
+   "stars_average_day": 521,
+   "forks_today": 8,
+   "forks_average_day_before": 21.4,
+   "commits_last_12_weeks": 1302,
+   "commits_last_full_week": 155,
+   "issues_opened_last_days": 56,
+   "issue_window_days": 17,
+   "owner_public_repos": 9,
+   "owner_stars_all_repos": 178712,
+   "owner_other_top_repos": [
+    [
+     "gbrain",
+     34235
+    ],
+    [
+     "gbrain-evals",
+     520
+    ],
+    [
+     "g-harness-evals",
+     190
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Developer tools",
+   "audience": "Small team",
+   "runs": [
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    91.8
+   ],
+   [
+    "Shell",
+    4.3
+   ],
+   [
+    "Go Template",
+    2.6
+   ],
+   [
+    "JavaScript",
+    1.1
+   ]
+  ],
+  "image": {
+   "src": "img/garrytan__gstack.jpg",
+   "from": "https://raw.githubusercontent.com/garrytan/gstack/HEAD/docs/images/pr-receipt.png",
+   "w": 971,
+   "h": 1400
+  }
+ }
+]

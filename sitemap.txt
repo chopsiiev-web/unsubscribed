@@ -4,6 +4,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/
 https://chopsiiev-web.github.io/unsubscribed/about.html
 https://chopsiiev-web.github.io/unsubscribed/privacy.html
 https://chopsiiev-web.github.io/unsubscribed/contact.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/3commas.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-premiere-pro.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/apollo-io.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/auth0.html
@@ -13,6 +14,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/claude-code.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/coderabbit.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/cursor.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/datadog-log-management.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/descript.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/devin.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/docker-hub.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/docusign-esignature.html
@@ -39,6 +41,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/slack.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/supabase.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/superhuman.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/tableau.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/teal.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/teamviewer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/topaz-gigapixel.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/vapi.html
@@ -64,3 +67,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-07.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-08.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-09.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-10.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-12.html
