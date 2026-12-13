@@ -47,6 +47,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/topaz-gigapixel.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/vapi.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/wispr-flow.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/zapier.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/zendesk.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-16.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-17.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-18.html
@@ -68,3 +69,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-08.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-09.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-10.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-12.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-13.html

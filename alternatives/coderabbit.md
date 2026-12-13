@@ -1,17 +1,17 @@
 # Open-source alternatives to CodeRabbit
 
-Open Code Review is our top open-source alternative to CodeRabbit. Verdict: Ready to switch. 59,277 stars, last commit 12 December 2026.
+Open Code Review is our top open-source alternative to CodeRabbit. Verdict: Ready to switch. 59,337 stars, last commit 12 December 2026.
 
 CodeRabbit costs $1 a month on its own pricing page, read 12 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [CodeRabbit](https://www.coderabbit.ai/pricing) | $1 a month | — | — | — | — | — | — |
-| [Open Code Review](https://github.com/alibaba/open-code-review) | No licence fee · needs paid API keys | Apache-2.0 | Command line | 59,277 | 244 | 12 December 2026 | Ready to switch |
-| [gstack](https://github.com/garrytan/gstack) | No licence fee | MIT | Command line | 143,694 | 18 | 12 December 2026 | Test first |
-| [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) | No licence fee · needs paid API keys | MIT | Command line | 7,335 | 3 | 11 February 2026 | Not yet |
+| [Open Code Review](https://github.com/alibaba/open-code-review) | No licence fee · needs paid API keys | Apache-2.0 | Command line | 59,337 | 244 | 12 December 2026 | Ready to switch |
+| [gstack](https://github.com/garrytan/gstack) | No licence fee | MIT | Command line | 143,830 | 18 | 13 December 2026 | Test first |
+| [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) | No licence fee · needs paid API keys | MIT | Command line | 7,343 | 3 | 11 February 2026 | Not yet |
 
-Price from CodeRabbit's own pricing page. Repo numbers from GitHub, refreshed 12 December 2026.
+Price from CodeRabbit's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
 ## Our reviews
 

@@ -1,0 +1,157 @@
+[
+ {
+  "title": "Libredesk",
+  "intro": "An open-source help desk you run on your own server, for teams that answer customer email and chat.",
+  "kind": "cancel",
+  "body": "Zendesk Support Team is $19 per agent a month, paid yearly. A team of ten pays $190 a month for it.\n\nLibredesk puts email and live chat in one shared inbox and ships as a single binary. You host it yourself, so the server and the upkeep are yours, and if it breaks there's no one to call.\n\nIt got 169 stars today. On a normal day it gets about 4. The last commit was today too.",
+  "verdict": "It does the shared inbox job today, and a team that can run a server could drop Zendesk for it.",
+  "other_side": "Keep paying if you want someone else to fix it when it breaks.",
+  "facts": {
+   "repo": "abhinavxd/libredesk",
+   "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+   "language": "Go",
+   "stars": 3800,
+   "starsSince": 169,
+   "created": "2024-05-12",
+   "last_commit": "2026-12-13",
+   "license": "AGPL-3.0",
+   "contributors": 47,
+   "commits": 2951,
+   "days_old": 945,
+   "days_since_commit": 0,
+   "issues_ever": 315,
+   "stars_per_issue": 12,
+   "replaces": "Zendesk",
+   "plan": "Support Team",
+   "price": "$19",
+   "per": "user per month",
+   "price_quote": "Support Team For teams that have outgrown a shared inbox and need core support essentials. $19 agent/month paid yearly",
+   "pricing_url": "https://www.zendesk.com/pricing/",
+   "readme_excerpt": "                  Open source, self-hosted customer support software for email, live chat, and WhatsApp. Distributed as a single binary.   Visit [libredesk.io](https://libredesk.io) for more info. Check out the [**live demo**](https://demo.libredesk.io/). ## Features ### Inbox and channels - **Shared inbox:** Handle email, live chat, and WhatsApp conversations in one place. - **Live chat:** Add a real-time chat widget to your website. - **WhatsApp:** Connect a number through the Meta Cloud API. - **Inbox organization:** Use teams, tags, custom statuses, custom attributes, snoozing, and search. ### Help center and AI - **Help center:** Publish a searchable, multilingual knowledge base. - **AI assistant:** Answer live chat questions using your knowledge base and hand conversations to an agent when needed. - **Agent copilot:** Draft replies, summarize conversations, and find answers without leaving the inbox. ### Workflow and reporting - **Automations:** Tag, assign, and route conversations using rules you define. - **Macros:** Send saved replies and apply conversation actions in one step. - **Auto assignment:** Distribute incoming conversations by agent capacity or your own criteria. - **SLA management:** Set response targets and get notified about conversations at risk of breaching them. - **CSAT and analytics:** Collect customer ratings and track response times, resolution rates, and agent activity. ### Administration and integrations - **Permissions and SSO:** Create roles w",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "strongest_verdict": "cancel",
+   "stars_today": 169,
+   "stars_average_day": 4,
+   "forks_today": 9,
+   "forks_average_day_before": 2.5,
+   "commits_last_12_weeks": 389,
+   "commits_last_full_week": 18,
+   "issues_opened_last_days": 17,
+   "issue_window_days": 30,
+   "price_team_of_10": 190.0
+  },
+  "tags": {
+   "domain": "Customer support",
+   "audience": "Company",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Go",
+    45.4
+   ],
+   [
+    "Vue",
+    26.4
+   ],
+   [
+    "JavaScript",
+    24.2
+   ],
+   [
+    "HTML",
+    1.5
+   ],
+   [
+    "CSS",
+    1.1
+   ],
+   [
+    "PLpgSQL",
+    0.9
+   ]
+  ],
+  "image": {
+   "src": "img/abhinavxd__libredesk.jpg",
+   "from": "https://libredesk.io/hero-dark.png?v=1",
+   "w": 1400,
+   "h": 874
+  }
+ },
+ {
+  "title": "Wigolo",
+  "intro": "Web search and crawling that runs on your own machine and connects to AI coding agents over MCP.",
+  "kind": "try",
+  "body": "Wigolo lets a coding agent search and crawl the web over MCP, and it runs on your own machine. The README says there are no keys and no metered bill, so the only cost is keeping it running yourself. Firecrawl Hobby is $19 a month if you pay monthly. Wigolo still calls itself a public beta and there's nobody to call when it breaks. Thirty-three people have worked on it and the last commit was today.",
+  "verdict": "If your agent does a lot of web lookups, run it next to Firecrawl for a while, and if it holds up for your work you can drop the subscription.",
+  "other_side": "Keep paying if you want it hosted and someone else to keep it running.",
+  "facts": {
+   "repo": "KnockOutEZ/wigolo",
+   "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
+   "language": "TypeScript",
+   "stars": 5612,
+   "starsSince": 13,
+   "created": "2026-04-12",
+   "last_commit": "2026-12-13",
+   "license": "NOASSERTION",
+   "contributors": 33,
+   "commits": 3025,
+   "days_old": 245,
+   "days_since_commit": 0,
+   "issues_ever": 244,
+   "stars_per_issue": 23,
+   "replaces": "Firecrawl",
+   "plan": "Hobby",
+   "price": "$16",
+   "per": "month",
+   "price_quote": "Hobby: $19/month billed monthly, or $16/month billed annually, for 5,000 credits per month",
+   "pricing_url": "https://www.firecrawl.dev/pricing",
+   "readme_excerpt": "    Local-first web intelligence for AI agents — **no keys, no cloud, no metered bill.**  works with&nbsp;&nbsp;**Claude Code · Cursor · Codex · Gemini CLI · OpenCode · VS Code · Windsurf · Zed · Antigravity**     and beyond&nbsp;&nbsp;**LangChain · CrewAI · LlamaIndex · Vercel AI SDK · n8n & self-hosted agents · any MCP client · plain REST**  [ ](https://www.npmjs.com/package/wigolo) [ ](https://www.npmjs.com/package/wigolo) [ ](https://github.com/KnockOutEZ/wigolo/stargazers) [ ](https://github.com/KnockOutEZ/wigolo/actions/workflows/ci.yml) [ ](https://nodejs.org) [ ](https://modelcontextprotocol.io) [ ](#license) [ ](#beta--feedback) [ ](https://x.com/yourtowhid) [ ](https://discord.gg/BkUUgz2bNF)          sponsored by         &nbsp;&nbsp;&nbsp;       &nbsp;&nbsp;&nbsp;        [Quickstart](#quickstart) · [Tools](#tools) · [Why wigolo](#why-its-different) · [Discord](https://discord.gg/BkUUgz2bNF) · [Sponsors](#sponsors) · [Benchmark](#benchmark) · [Docs](docs/README.md) · [Examples](examples/README.md) · [Licensing](LICENSING.md) · [Feedback](#beta--feedback) · [FAQ](#faq) **Join the community on [Discord](https://discord.gg/BkUUgz2bNF)** — questions, help, and what's being built next. New features and updates ship steadily. Follow   @yourtowhid on X   for all of it and new ways to use wigolo, and reach out there for collaborations or feedback · also on  LinkedIn    --- wigolo gives an AI agent one surface for everything web-related: **search, fetch, crawl, extract, cache",
+   "url": "https://github.com/KnockOutEZ/wigolo",
+   "strongest_verdict": "cancel",
+   "stars_today": 13,
+   "stars_average_day": 23,
+   "forks_today": 0,
+   "forks_average_day_before": 1.0,
+   "commits_last_12_weeks": 614,
+   "commits_last_full_week": 160,
+   "issues_opened_last_days": 153,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Command line",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    95.4
+   ],
+   [
+    "Python",
+    2.7
+   ],
+   [
+    "JavaScript",
+    0.7
+   ],
+   [
+    "Shell",
+    0.6
+   ],
+   [
+    "CSS",
+    0.5
+   ]
+  ],
+  "image": null
+ }
+]
