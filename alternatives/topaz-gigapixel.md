@@ -11,6 +11,20 @@ Topaz Gigapixel costs $149 a year on its own pricing page, read 7 December 2026.
 
 Price from Topaz Gigapixel's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does Topaz Gigapixel cost?
+
+$149 a year for the Topaz Gigapixel plan, on Topaz Gigapixel's own pricing page, read 7 December 2026.
+
+### Is there a free open-source alternative to Topaz Gigapixel?
+
+Yes. Upscayl has the AGPL-3.0 licence: no licence fee and no paid API keys.
+
+### Can I host it myself?
+
+Not on a server. The repos we reviewed run as: desktop app.
+
 ## Our reviews
 
 - [Upscayl review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-07.html#upscayl-upscayl)

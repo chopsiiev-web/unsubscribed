@@ -11,6 +11,20 @@ DocuSign eSignature costs 9 € a month on its own pricing page, read 2 December
 
 Price from DocuSign eSignature's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does DocuSign eSignature cost?
+
+9 € a month for the Personal plan, on DocuSign eSignature's own pricing page, read 2 December 2026.
+
+### Is there a free open-source alternative to DocuSign eSignature?
+
+Yes. SignuDoc has the MIT licence: no licence fee and no paid API keys.
+
+### Can I host it myself?
+
+Yes: SignuDoc runs on your own server.
+
 ## Our reviews
 
 - [SignuDoc review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-02.html#nyllon-software-signudoc)

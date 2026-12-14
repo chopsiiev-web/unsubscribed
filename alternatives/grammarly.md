@@ -11,6 +11,20 @@ Grammarly costs $12 a month on its own pricing page, read 5 December 2026.
 
 Price from Grammarly's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does Grammarly cost?
+
+$12 a month for the Pro plan, on Grammarly's own pricing page, read 5 December 2026.
+
+### Is there a free open-source alternative to Grammarly?
+
+Yes. Harper has the Apache-2.0 licence: no licence fee and no paid API keys.
+
+### Can I host it myself?
+
+Not on a server. The repos we reviewed run as: browser extension, command line.
+
 ## Our reviews
 
 - [Harper review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-05.html#automattic-harper)

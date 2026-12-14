@@ -12,6 +12,20 @@ Adobe Premiere Pro costs $19.99 a month on its own pricing page, read 7 December
 
 Price from Adobe Premiere Pro's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does Adobe Premiere Pro cost?
+
+$19.99 a month for the Photography plan, on Adobe Premiere Pro's own pricing page, read 7 December 2026.
+
+### Is there a free open-source alternative to Adobe Premiere Pro?
+
+Yes. PhotoCraft has the Apache-2.0 licence: no licence fee and no paid API keys. Both repos we reviewed are free like this.
+
+### Can I host it myself?
+
+Not on a server. The repos we reviewed run as: desktop app.
+
 ## Our reviews
 
 - [PhotoCraft review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-07.html#storytold-photocraft)

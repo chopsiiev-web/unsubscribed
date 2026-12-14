@@ -11,6 +11,20 @@ Odoo costs $24 per user a month on its own pricing page, read 5 December 2026.
 
 Price from Odoo's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does Odoo cost?
+
+$24 per user a month for the Standard plan, on Odoo's own pricing page, read 5 December 2026.
+
+### Is there a free open-source alternative to Odoo?
+
+Yes. ERPNext has the GPL-3.0 licence: no licence fee and no paid API keys.
+
+### Can I host it myself?
+
+Yes: ERPNext runs on your own server.
+
 ## Our reviews
 
 - [ERPNext review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-05.html#frappe-erpnext)

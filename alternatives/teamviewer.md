@@ -11,6 +11,20 @@ TeamViewer costs 49,63 € a month on its own pricing page, read 27 November 202
 
 Price from TeamViewer's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does TeamViewer cost?
+
+49,63 € a month for the TeamViewer Premium plan, on TeamViewer's own pricing page, read 27 November 2026.
+
+### Is there a free open-source alternative to TeamViewer?
+
+Yes. RustDesk has the AGPL-3.0 licence: no licence fee and no paid API keys.
+
+### Can I host it myself?
+
+Yes: RustDesk runs on your own server.
+
 ## Our reviews
 
 - [RustDesk review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-27.html#rustdesk-rustdesk)

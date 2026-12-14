@@ -11,6 +11,20 @@ Portainer Business Edition costs $1,045 a year on its own pricing page, read 17 
 
 Price from Portainer Business Edition's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does Portainer Business Edition cost?
+
+$1,045 a year for the Starter plan, on Portainer Business Edition's own pricing page, read 17 November 2026.
+
+### Is there a free open-source alternative to Portainer Business Edition?
+
+Yes. Arcane has the BSD-3-Clause licence: no licence fee and no paid API keys.
+
+### Can I host it myself?
+
+Yes: Arcane runs on your own server.
+
 ## Our reviews
 
 - [Arcane review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-17.html#getarcaneapp-arcane)

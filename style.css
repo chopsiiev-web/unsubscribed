@@ -83,6 +83,9 @@ nav.top a{text-decoration:none;padding:6px 0}nav.top a span{color:var(--mute);fo
 @media (min-width:900px){.catalog{grid-template-columns:260px 1fr;align-items:start}.catalog aside{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}}
 #q{width:100%;font:400 15px Inter,sans-serif;padding:10px 12px;border:1px solid var(--ink);background:var(--card);color:var(--ink);margin-bottom:12px}
 #facets summary{font:600 13px 'IBM Plex Mono',monospace;letter-spacing:.04em;cursor:pointer;padding:6px 0}
+.faq{border-top:1.5px dashed var(--rule);border-bottom:1.5px dashed var(--rule);margin:28px 0;padding:4px 0}
+.faq summary{font:600 13px 'IBM Plex Mono',monospace;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;padding:10px 0}
+.faq dl{margin:4px 0 14px}.faq dt{font-weight:600;margin-top:12px}.faq dd{margin:2px 0 0;color:var(--mute)}
 .facet{border-top:1px dashed var(--rule);padding:10px 0 12px}
 .facet h2{font:600 11px 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
 .opts{display:flex;flex-wrap:wrap;gap:6px}

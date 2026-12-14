@@ -12,6 +12,20 @@ Google Workspace costs €6.80 per user a month on its own pricing page, read 30
 
 Price from Google Workspace's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does Google Workspace cost?
+
+€6.80 per user a month for the Starter plan, on Google Workspace's own pricing page, read 30 November 2026.
+
+### Is there a free open-source alternative to Google Workspace?
+
+Yes. Mailflare has the AGPL-3.0 licence: no licence fee and no paid API keys. It's the only one of the 2 we reviewed.
+
+### Can I host it myself?
+
+Yes: Stalwart, Mailflare run on your own server.
+
 ## Our reviews
 
 - [Stalwart review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-18.html#stalwartlabs-stalwart)

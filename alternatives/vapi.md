@@ -11,6 +11,20 @@ Vapi costs $29 a month on its own pricing page, read 17 November 2026.
 
 Price from Vapi's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does Vapi cost?
+
+$29 a month for the Core plan, on Vapi's own pricing page, read 17 November 2026.
+
+### Is there a free open-source alternative to Vapi?
+
+Not a clear one. Dograh needs paid API keys to work.
+
+### Can I host it myself?
+
+Yes: Dograh runs on your own server.
+
 ## Our reviews
 
 - [Dograh review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-17.html#dograh-hq-dograh)

@@ -13,6 +13,20 @@ CodeRabbit costs $1 a month on its own pricing page, read 12 December 2026. We'v
 
 Price from CodeRabbit's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does CodeRabbit cost?
+
+$1 a month for the Essentials plan, on CodeRabbit's own pricing page, read 12 December 2026.
+
+### Is there a free open-source alternative to CodeRabbit?
+
+Yes. gstack has the MIT licence: no licence fee and no paid API keys. It's the only one of the 3 we reviewed.
+
+### Can I host it myself?
+
+Not on a server. The repos we reviewed run as: command line.
+
 ## Our reviews
 
 - [Open Code Review review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-16.html#alibaba-open-code-review)

@@ -12,6 +12,20 @@ Wispr Flow costs $12 per user a month on its own pricing page, read 17 November 
 
 Price from Wispr Flow's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does Wispr Flow cost?
+
+$12 per user a month for the Pro plan, on Wispr Flow's own pricing page, read 17 November 2026.
+
+### Is there a free open-source alternative to Wispr Flow?
+
+Yes. Hex has the MIT licence: no licence fee and no paid API keys. It's the only one of the 2 we reviewed.
+
+### Can I host it myself?
+
+Not on a server. The repos we reviewed run as: desktop app.
+
 ## Our reviews
 
 - [Hex review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-17.html#anomalyco-hex)

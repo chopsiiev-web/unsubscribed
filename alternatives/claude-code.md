@@ -12,6 +12,20 @@ Claude Code (Claude Pro) costs $17 a month on its own pricing page, read 4 Decem
 
 Price from Claude Code (Claude Pro)'s own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does Claude Code (Claude Pro) cost?
+
+$17 a month for the Pro plan, on Claude Code (Claude Pro)'s own pricing page, read 4 December 2026.
+
+### Is there a free open-source alternative to Claude Code (Claude Pro)?
+
+Yes. OpenCode has the MIT licence: no licence fee and no paid API keys. Both repos we reviewed are free like this.
+
+### Can I host it myself?
+
+Not on a server. The repos we reviewed run as: command line, desktop app.
+
 ## Our reviews
 
 - [OpenCode review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-23.html#anomalyco-opencode)

@@ -11,6 +11,20 @@ Linear costs $10 per user a month on its own pricing page, read 3 December 2026.
 
 Price from Linear's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does Linear cost?
+
+$10 per user a month for the Basic plan, on Linear's own pricing page, read 3 December 2026.
+
+### Is there a free open-source alternative to Linear?
+
+Not a clear one. It's a Plan needs paid API keys to work.
+
+### Can I host it myself?
+
+Yes: It's a Plan runs on your own server.
+
 ## Our reviews
 
 - [It's a Plan review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-03.html#croffasia-itsaplan)

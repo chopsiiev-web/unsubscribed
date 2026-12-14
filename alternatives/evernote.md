@@ -12,6 +12,20 @@ Evernote costs $8.25 a month on its own pricing page, read 8 December 2026. We'v
 
 Price from Evernote's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does Evernote cost?
+
+$8.25 a month for the Starter plan, on Evernote's own pricing page, read 8 December 2026.
+
+### Is there a free open-source alternative to Evernote?
+
+Yes. EdgeEver has the AGPL-3.0 licence: no licence fee and no paid API keys. It's the only one of the 2 we reviewed.
+
+### Can I host it myself?
+
+Yes: EdgeEver runs on your own server.
+
 ## Our reviews
 
 - [Joplin review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-08.html#laurent22-joplin)

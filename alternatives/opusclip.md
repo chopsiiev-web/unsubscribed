@@ -12,6 +12,20 @@ OpusClip costs $15 a month on its own pricing page, read 22 November 2026. We've
 
 Price from OpusClip's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does OpusClip cost?
+
+$15 a month for the Starter plan, on OpusClip's own pricing page, read 22 November 2026.
+
+### Is there a free open-source alternative to OpusClip?
+
+Yes. AutoClip has the MIT licence: no licence fee and no paid API keys. It's the only one of the 2 we reviewed.
+
+### Can I host it myself?
+
+Yes: SupoClip runs on your own server.
+
 ## Our reviews
 
 - [SupoClip review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-16.html#fujiwarachoki-supoclip)

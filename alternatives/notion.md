@@ -11,6 +11,20 @@ Notion costs €9.50 per user a month on its own pricing page, read 3 December 2
 
 Price from Notion's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
 
+## Questions people ask
+
+### How much does Notion cost?
+
+€9.50 per user a month for the Plus plan, on Notion's own pricing page, read 3 December 2026.
+
+### Is there a free open-source alternative to Notion?
+
+Not a clear one. AFFiNE has a custom licence. Read it first.
+
+### Can I host it myself?
+
+Yes: AFFiNE runs on your own server.
+
 ## Our reviews
 
 - [AFFiNE review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-03.html#toeverything-affine)
