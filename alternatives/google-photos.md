@@ -1,23 +1,23 @@
-# Open-source alternatives to Google Photos (Google One storage)
+# Open-source alternatives to Google Photos
 
-Immich is our top open-source alternative to Google Photos (Google One storage). Verdict: Test first. 121,532 stars, last commit 15 December 2026.
+Immich is our top open-source alternative to Google Photos. Verdict: Test first. 121,532 stars, last commit 15 December 2026.
 
-Google Photos (Google One storage) costs $1.99 a month on its own pricing page, read 15 December 2026.
+Google Photos costs $1.99 a month on its own pricing page, read 15 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Google Photos (Google One storage)](https://one.google.com/about/plans) | $1.99 a month | — | — | — | — | — | — |
+| [Google Photos](https://one.google.com/about/plans) | $1.99 a month | — | — | — | — | — | — |
 | [Immich](https://github.com/immich-app/immich) | No licence fee | AGPL-3.0 | Your own server, Mobile app | 121,532 | 1,075 | 15 December 2026 | Test first |
 
-Price from Google Photos (Google One storage)'s own pricing page. Repo numbers from GitHub, refreshed 15 December 2026.
+Price from Google Photos's own pricing page. Repo numbers from GitHub, refreshed 15 December 2026.
 
 ## Questions people ask
 
-### How much does Google Photos (Google One storage) cost?
+### How much does Google Photos cost?
 
-$1.99 a month for the Basic (100 GB) plan, on Google Photos (Google One storage)'s own pricing page, read 15 December 2026.
+$1.99 a month for the Google One Basic, 100 GB plan, on Google Photos's own pricing page, read 15 December 2026.
 
-### Is there a free open-source alternative to Google Photos (Google One storage)?
+### Is there a free open-source alternative to Google Photos?
 
 Yes. Immich has the AGPL-3.0 licence: no licence fee and no paid API keys.
 

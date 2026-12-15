@@ -176,12 +176,7 @@
     0.1
    ]
   ],
-  "image": {
-   "src": "img/heygen-com__hyperframes.jpg",
-   "from": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp",
-   "w": 1400,
-   "h": 787
-  }
+  "image": null
  },
  {
   "title": "OmniVoice",
@@ -278,8 +273,8 @@
    "days_since_commit": 0,
    "issues_ever": 1000,
    "stars_per_issue": 122,
-   "replaces": "Google Photos (Google One storage)",
-   "plan": "Basic (100 GB)",
+   "replaces": "Google Photos",
+   "plan": "Google One Basic, 100 GB",
    "price": "$1.99",
    "per": "month",
    "price_quote": "Basic(100 GB) $1.99/mo",
