@@ -23,6 +23,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/elevenlabs.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/evernote.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/firecrawl-cloud.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/fivetran.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/google-photos.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/google-workspace.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/grammarly.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/jetbrains-datagrip.html

@@ -91,5 +91,259 @@
    ]
   ],
   "image": null
+ },
+ {
+  "title": "HyperFrames",
+  "intro": "An open-source AI video editor from HeyGen that renders HTML as video, and it's built so coding agents can use it as well as people.",
+  "kind": "try",
+  "body": "Descript's Hobbyist plan is $16 a month per person. This one is a CLI that renders HTML to MP4 on your own machine, and you run it and keep it updated yourself. It's made for agents to use, and you'll want to know some code before you try it. The README says you can drop in your own footage and ask for a faster cut or new captions, and it only changes that part. It got 1,514 stars today, way more than it usually gets.",
+  "verdict": "If a CLI or an AI coding agent doesn't scare you, try HyperFrames next to Descript.",
+  "other_side": "Keep paying if you want an editor that's already finished and you don't want to install or look after anything yourself.",
+  "facts": {
+   "repo": "heygen-com/hyperframes",
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "language": "TypeScript",
+   "stars": 105378,
+   "starsSince": 1514,
+   "created": "2026-03-10",
+   "last_commit": "2026-12-15",
+   "license": "Apache-2.0",
+   "contributors": 185,
+   "commits": 9212,
+   "days_old": 280,
+   "days_since_commit": 0,
+   "issues_ever": 836,
+   "stars_per_issue": 126,
+   "replaces": "Descript",
+   "plan": "Hobbyist",
+   "price": "$16",
+   "per": "user per month",
+   "price_quote": "$ 16 $ 24 per person / month 1 person included",
+   "pricing_url": "https://www.descript.com/pricing",
+   "readme_excerpt": "                                                   The open-source AI video editor: create, edit, remake.    Write HTML. Render video. Built for agents.       &nbsp;&nbsp;          Quickstart  ·  Showcase  ·  Catalog  ·  Docs  ·  Discord  ·  X  ·  YouTube             HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that. Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring workflows. No React required. ## Four ways to use it | | Best for | Start | | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | **HyperFrames Studio in your browser** | Anyone, no code, nothing to install. Describe a video or drop in your footage, and the built-in HyperFrames a",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "strongest_verdict": "cancel",
+   "stars_today": 1514,
+   "stars_average_day": 376,
+   "forks_today": 79,
+   "forks_average_day_before": 89.2,
+   "commits_last_12_weeks": 4512,
+   "commits_last_full_week": 496,
+   "issues_opened_last_days": 26,
+   "issue_window_days": 6,
+   "owner_public_repos": 27,
+   "owner_stars_all_repos": 108285,
+   "owner_other_top_repos": [
+    [
+     "hyperframes-launches",
+     772
+    ],
+    [
+     "skills",
+     605
+    ],
+    [
+     "hyperframes-community-skills",
+     346
+    ]
+   ],
+   "price_team_of_10": 160.0
+  },
+  "tags": {
+   "domain": "Video & audio",
+   "audience": "Just me",
+   "runs": [
+    "Command line",
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    90.7
+   ],
+   [
+    "JavaScript",
+    8.8
+   ],
+   [
+    "CSS",
+    0.2
+   ],
+   [
+    "Shell",
+    0.1
+   ]
+  ],
+  "image": {
+   "src": "img/heygen-com__hyperframes.jpg",
+   "from": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp",
+   "w": 1400,
+   "h": 787
+  }
+ },
+ {
+  "title": "OmniVoice",
+  "intro": "Open-source text-to-speech that clones a voice and speaks a lot of languages.",
+  "kind": "try",
+  "body": "OmniVoice comes from the team behind sherpa-onnx. The README says it can clone a voice, and you can also design a new one by accent and pitch. You install it with pip and run it yourself, and if it breaks there's nobody to call. ElevenLabs Starter costs $6 a month. Twenty-two people have worked on OmniVoice and the last commit was yesterday. It got 179 stars today, and a normal day is about 71.",
+  "verdict": "If you're fine setting up a Python model, try OmniVoice next to ElevenLabs.",
+  "other_side": "Keep paying if you want the voices and don't want to install anything.",
+  "facts": {
+   "repo": "k2-fsa/OmniVoice",
+   "description": "High-Quality Voice Cloning TTS for 600+ Languages",
+   "language": "Python",
+   "stars": 18443,
+   "starsSince": 179,
+   "created": "2026-03-31",
+   "last_commit": "2026-12-14",
+   "license": "Apache-2.0",
+   "contributors": 22,
+   "commits": 66,
+   "days_old": 259,
+   "days_since_commit": 1,
+   "issues_ever": 230,
+   "stars_per_issue": 80,
+   "replaces": "ElevenLabs",
+   "plan": "Starter",
+   "price": "$6",
+   "per": "month",
+   "price_quote": "Then $6 per month",
+   "pricing_url": "https://elevenlabs.io/pricing",
+   "readme_excerpt": " OmniVoice 🌍                &nbsp;     &nbsp;     &nbsp;     &nbsp;       OmniVoice is a state-of-the-art massively multilingual zero-shot text-to-speech (TTS) model supporting over 600 languages. Built on a novel diffusion language model-style architecture, it generates high-quality speech with superior inference speed, supporting voice cloning and voice design. **Contents**: [Key Features](#key-features) | [Installation](#installation) | [Quick Start](#quick-start) | [Python API](#python-api) | [Command-Line Tools](#command-line-tools) | [Training & Evaluation](#training--evaluation) | [Discussion](#discussion--communication) | [Citation](#citation) ## Key Features - **600+ Languages Supported**: The broadest language coverage among zero-shot TTS models ([full list](docs/languages.md)). - **Voice Cloning**: State-of-the-art voice cloning quality. - **Voice Design**: Control voices via assigned speaker attributes (gender, age, pitch, dialect/accent, whisper, etc.). - **Fine-grained Control**: Non-verbal symbols (e.g., `[laughter]`) and pronunciation correction via pinyin or phonemes. - **Fast Inference**: RTF as low as 0.025 (40x faster than real-time). - **Diffusion Language Model-style Architecture**: A clean, streamlined, and scalable design that delivers both quality and speed. --- ## Installation Choose **one** of the following methods: **pip** or **uv**. ### pip > We recommend using a fresh virtual environment (e.g., `conda`, `venv`, etc.) to avoid conflicts. **Step 1*",
+   "url": "https://github.com/k2-fsa/OmniVoice",
+   "strongest_verdict": "cancel",
+   "stars_today": 179,
+   "stars_average_day": 71,
+   "forks_today": 3,
+   "forks_average_day_before": 9.7,
+   "commits_last_12_weeks": 2,
+   "commits_last_full_week": 1,
+   "issues_opened_last_days": 11,
+   "issue_window_days": 30,
+   "owner_public_repos": 31,
+   "owner_stars_all_repos": 43026,
+   "owner_other_top_repos": [
+    [
+     "sherpa-onnx",
+     16629
+    ],
+    [
+     "sherpa-ncnn",
+     1804
+    ],
+    [
+     "icefall",
+     1541
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Voice & speech",
+   "audience": "Just me",
+   "runs": [
+    "Command line",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    100.0
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Immich",
+  "intro": "A self-hosted photo and video library for people who want their phone backups off Google.",
+  "kind": "try",
+  "body": "Google One Basic costs $1.99 a month and that covers Google Photos storage. Immich does the same backup job on a server you run yourself. You pay for the server, and backing up your photos is your problem too. The README says so and tells you to keep copies in more than one place.\n\nThe project is very active. It has 1,075 contributors and the last commit was today.\n\nAt that price Google is still cheaper, and with Google a dead disk is somebody else's job.",
+  "verdict": "Worth it for anyone who already has a home server running. Keep Google Photos going next to Immich for a while and don't cancel it until your own backups actually work.",
+  "other_side": "Keep paying if you'd rather not deal with disks and backups yourself.",
+  "facts": {
+   "repo": "immich-app/immich",
+   "description": "High performance self-hosted photo and video management solution.",
+   "language": "TypeScript",
+   "stars": 121508,
+   "starsSince": 84,
+   "created": "2022-02-03",
+   "last_commit": "2026-12-15",
+   "license": "AGPL-3.0",
+   "contributors": 1075,
+   "commits": 11897,
+   "days_old": 1776,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 122,
+   "replaces": "Google Photos (Google One storage)",
+   "plan": "Basic (100 GB)",
+   "price": "$1.99",
+   "per": "month",
+   "price_quote": "Basic(100 GB) $1.99/mo",
+   "pricing_url": "https://one.google.com/about/plans",
+   "readme_excerpt": "                               High performance self-hosted photo and video management solution               Català   Español   Français   Italiano   日本語   한국어   Deutsch   Nederlands   Türkçe   简体中文   正體中文   Українська   Русский   Български   Polski   Português Brasileiro   Svenska   العربية   Tiếng Việt   ภาษาไทย   മലയാളം    > [!WARNING] > ⚠️ Always follow [3-2-1](https://www.backblaze.com/blog/the-3-2-1-backup-strategy/) backup plan for your precious photos and videos! > > [!NOTE] > You can find the main documentation, including installation guides, at https://immich.app/. ## Links - [Documentation](https://docs.immich.app/) - [About](https://docs.immich.app/overview/introduction) - [Installation](https://docs.immich.app/install/requirements) - [Roadmap](https://immich.app/roadmap) - [Demo](#demo) - [Features](#features) - [Translations](https://docs.immich.app/developer/translations) - [Contributing](https://docs.immich.app/overview/support-the-project) ## Demo Access the demo [here](https://demo.immich.app). For the mobile app, you can use `https://demo.immich.app` for the `Server Endpoint URL`. ### Login credentials | Email | Password | | --------------- | -------- | | demo@immich.app | demo | ## Features | Features | Mobile | Web | | :------------------------------------------- | ------ | --- | | Upload and view videos and photos | Yes | Yes | | Auto backup when the app is opened | Yes | N/A | | Prevent duplication of assets | Yes | Yes | | Selective album(s) for backu",
+   "url": "https://github.com/immich-app/immich",
+   "strongest_verdict": "cancel",
+   "stars_today": 84,
+   "stars_average_day": 68,
+   "forks_today": 4,
+   "forks_average_day_before": 12.1,
+   "commits_last_12_weeks": 1087,
+   "commits_last_full_week": 51,
+   "issues_opened_last_days": 122,
+   "issue_window_days": 26,
+   "owner_public_repos": 25,
+   "owner_stars_all_repos": 122201,
+   "owner_other_top_repos": [
+    [
+     "immich-charts",
+     368
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Design & images",
+   "audience": "Just me",
+   "runs": [
+    "Your own server",
+    "Mobile app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    56.0
+   ],
+   [
+    "Dart",
+    26.4
+   ],
+   [
+    "Svelte",
+    11.0
+   ],
+   [
+    "Python",
+    2.1
+   ],
+   [
+    "Rust",
+    1.6
+   ],
+   [
+    "Kotlin",
+    1.3
+   ]
+  ],
+  "image": {
+   "src": "img/immich-app__immich.jpg",
+   "from": "https://raw.githubusercontent.com/immich-app/immich/HEAD/design/immich-screenshots.png",
+   "w": 1400,
+   "h": 868
+  }
  }
 ]
