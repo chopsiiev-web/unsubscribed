@@ -1,15 +1,15 @@
 # Open-source alternatives to 3Commas
 
-Freqtrade is our top open-source alternative to 3Commas. Verdict: Test first. 57,893 stars, last commit 13 December 2026.
+Freqtrade is our top open-source alternative to 3Commas. Verdict: Test first. 57,953 stars, last commit 14 December 2026.
 
 3Commas costs $15 a month on its own pricing page, read 12 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [3Commas](https://3commas.io/pricing) | $15 a month | — | — | — | — | — | — |
-| [Freqtrade](https://github.com/freqtrade/freqtrade) | No licence fee | GPL-3.0 | Your own server, Command line | 57,893 | 413 | 13 December 2026 | Test first |
+| [Freqtrade](https://github.com/freqtrade/freqtrade) | No licence fee | GPL-3.0 | Your own server, Command line | 57,953 | 414 | 14 December 2026 | Test first |
 
-Price from 3Commas's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
+Price from 3Commas's own pricing page. Repo numbers from GitHub, refreshed 15 December 2026.
 
 ## Questions people ask
 

@@ -1,0 +1,95 @@
+[
+ {
+  "title": "Handy",
+  "intro": "If you dictate a lot, this desktop app types what you say into whatever app is open, and it works without internet.",
+  "kind": "cancel",
+  "body": "Wispr Flow Pro is $12 a person each month on the yearly plan. Handy does the same basic job and it's free. Hold the shortcut and speak, and the words get typed into whatever app is open. According to the README everything runs locally on the computer. There's also no support to contact if something stops working. 197 people have contributed to it so far. It got 162 stars today, which is a lot more than usual.",
+  "verdict": "If all you need is dictation into any app and you don't mind it running on your own computer, cancel Wispr Flow.",
+  "other_side": "Keep paying if you don't want to set up an app and look after it yourself.",
+  "facts": {
+   "repo": "cjpais/Handy",
+   "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+   "language": "Rust",
+   "stars": 42648,
+   "starsSince": 162,
+   "created": "2025-02-13",
+   "last_commit": "2026-12-09",
+   "license": "MIT",
+   "contributors": 197,
+   "commits": 986,
+   "days_old": 670,
+   "days_since_commit": 6,
+   "issues_ever": 913,
+   "stars_per_issue": 47,
+   "replaces": "Wispr Flow",
+   "plan": "Pro",
+   "price": "$12",
+   "per": "user per month",
+   "price_quote": "Pro for you and small teams $12 per person/month, billed annually",
+   "pricing_url": "https://wisprflow.ai/pricing",
+   "readme_excerpt": "# Handy [ ](https://discord.com/invite/WVBeWsNXK4) **A free, open source, and extensible speech-to-text application that works completely offline.** Handy is a cross-platform desktop application that provides simple, privacy-focused speech transcription. Press a shortcut, speak, and have your words appear in any text field. This happens on your own computer without sending any information to the cloud. ## Why Handy? Handy was created to fill the gap for a truly open source, extensible speech-to-text tool. As stated on [handy.computer](https://handy.computer): - **Free**: Accessibility tooling belongs in everyone's hands, not behind a paywall - **Open Source**: Together we can build further. Extend Handy for yourself and contribute to something bigger - **Private**: Your voice stays on your computer. Get transcriptions without sending audio to the cloud - **Simple**: One tool, one job. Transcribe what you say and put it into a text box ## How It Works 1. **Press** a configurable keyboard shortcut: hold it to record and release to stop, or tap it to toggle recording on and off (Hold-only and Toggle-only modes are also available) 2. **Speak** your words while the shortcut is active 3. **Release** and Handy processes your speech using Whisper 4. **Get** your transcribed text pasted directly into whatever app you're using The process is entirely local: - Silence is filtered using VAD (Voice Activity Detection) with Silero - Transcription uses your choice of models: - **Whisper mod",
+   "url": "https://github.com/cjpais/Handy",
+   "strongest_verdict": "cancel",
+   "stars_today": 162,
+   "stars_average_day": 64,
+   "forks_today": 8,
+   "forks_average_day_before": 15.0,
+   "commits_last_12_weeks": 124,
+   "commits_last_full_week": 5,
+   "issues_opened_last_days": 54,
+   "issue_window_days": 30,
+   "owner_public_repos": 77,
+   "owner_stars_all_repos": 43326,
+   "owner_other_top_repos": [
+    [
+     "transcribe-rs",
+     286
+    ],
+    [
+     "LocalScore",
+     143
+    ],
+    [
+     "handy-cli",
+     100
+    ]
+   ],
+   "price_team_of_10": 120.0
+  },
+  "tags": {
+   "domain": "Voice & speech",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    55.6
+   ],
+   [
+    "TypeScript",
+    35.1
+   ],
+   [
+    "Nix",
+    4.5
+   ],
+   [
+    "CSS",
+    2.5
+   ],
+   [
+    "NSIS",
+    1.4
+   ],
+   [
+    "Python",
+    0.5
+   ]
+  ],
+  "image": null
+ }
+]

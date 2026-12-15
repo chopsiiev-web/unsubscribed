@@ -1,15 +1,15 @@
 # Open-source alternatives to Monarch Money
 
-Wealthfolio is our top open-source alternative to Monarch Money. Verdict: Test first. 9,973 stars, last commit 12 December 2026.
+Wealthfolio is our top open-source alternative to Monarch Money. Verdict: Test first. 9,989 stars, last commit 15 December 2026.
 
 Monarch Money costs $8.33 a month on its own pricing page, read 4 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Monarch Money](https://www.monarchmoney.com/pricing) | $8.33 a month | — | — | — | — | — | — |
-| [Wealthfolio](https://github.com/wealthfolio/wealthfolio) | No licence fee | AGPL-3.0 | Desktop app, Mobile app | 9,973 | 119 | 12 December 2026 | Test first |
+| [Wealthfolio](https://github.com/wealthfolio/wealthfolio) | No licence fee | AGPL-3.0 | Desktop app, Mobile app | 9,989 | 123 | 15 December 2026 | Test first |
 
-Price from Monarch Money's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
+Price from Monarch Money's own pricing page. Repo numbers from GitHub, refreshed 15 December 2026.
 
 ## Questions people ask
 

@@ -1,15 +1,15 @@
 # Open-source alternatives to Zendesk
 
-Libredesk is our top open-source alternative to Zendesk. Verdict: Ready to switch. 3,804 stars, last commit 13 December 2026.
+Libredesk is our top open-source alternative to Zendesk. Verdict: Ready to switch. 5,257 stars, last commit 14 December 2026.
 
 Zendesk costs $19 per user a month on its own pricing page, read 13 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Zendesk](https://www.zendesk.com/pricing/) | $19 per user a month | — | — | — | — | — | — |
-| [Libredesk](https://github.com/abhinavxd/libredesk) | No licence fee | AGPL-3.0 | Your own server | 3,804 | 47 | 13 December 2026 | Ready to switch |
+| [Libredesk](https://github.com/abhinavxd/libredesk) | No licence fee | AGPL-3.0 | Your own server | 5,257 | 47 | 14 December 2026 | Ready to switch |
 
-Price from Zendesk's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
+Price from Zendesk's own pricing page. Repo numbers from GitHub, refreshed 15 December 2026.
 
 ## Questions people ask
 

@@ -1,16 +1,16 @@
 # Open-source alternatives to Adobe Premiere Pro
 
-PhotoCraft is our top open-source alternative to Adobe Premiere Pro. Verdict: Test first. 84,333 stars, last commit 13 December 2026.
+PhotoCraft is our top open-source alternative to Adobe Premiere Pro. Verdict: Test first. 84,603 stars, last commit 15 December 2026.
 
 Adobe Premiere Pro costs $19.99 a month on its own pricing page, read 7 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Adobe Premiere Pro](https://www.adobe.com/products/photoshop/plans.html) | $19.99 a month | — | — | — | — | — | — |
-| [PhotoCraft](https://github.com/storytold/photocraft) | No licence fee | Apache-2.0 | Desktop app | 84,333 | 687 | 13 December 2026 | Test first |
-| [Editkin](https://github.com/Hao0321/Editkin) | No licence fee | GPL-3.0 | Desktop app | 1,384 | 2 | 11 December 2026 | Not yet |
+| [PhotoCraft](https://github.com/storytold/photocraft) | No licence fee | Apache-2.0 | Desktop app | 84,603 | 737 | 15 December 2026 | Test first |
+| [Editkin](https://github.com/Hao0321/Editkin) | No licence fee | GPL-3.0 | Desktop app | 1,423 | 2 | 11 December 2026 | Not yet |
 
-Price from Adobe Premiere Pro's own pricing page. Repo numbers from GitHub, refreshed 13 December 2026.
+Price from Adobe Premiere Pro's own pricing page. Repo numbers from GitHub, refreshed 15 December 2026.
 
 ## Questions people ask
 
