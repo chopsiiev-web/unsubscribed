@@ -1,15 +1,15 @@
 # Open-source alternatives to Portainer Business Edition
 
-Arcane is our top open-source alternative to Portainer Business Edition. Verdict: Ready to switch. 11,052 stars, last commit 14 December 2026.
+Arcane is our top open-source alternative to Portainer Business Edition. Verdict: Ready to switch. 11,088 stars, last commit 17 December 2026.
 
 Portainer Business Edition costs $1,045 a year on its own pricing page, read 17 November 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Portainer Business Edition](https://www.portainer.io/pricing) | $1,045 a year | — | — | — | — | — | — |
-| [Arcane](https://github.com/getarcaneapp/arcane) | No licence fee | BSD-3-Clause | Your own server | 11,052 | 116 | 14 December 2026 | Ready to switch |
+| [Arcane](https://github.com/getarcaneapp/arcane) | No licence fee | BSD-3-Clause | Your own server | 11,088 | 116 | 17 December 2026 | Ready to switch |
 
-Price from Portainer Business Edition's own pricing page. Repo numbers from GitHub, refreshed 15 December 2026.
+Price from Portainer Business Edition's own pricing page. Repo numbers from GitHub, refreshed 17 December 2026.
 
 ## Questions people ask
 

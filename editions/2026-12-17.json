@@ -1,0 +1,366 @@
+[
+ {
+  "title": "Promptfoo",
+  "intro": "An open source command line tool for teams putting AI features out, and it tests and red teams their LLM apps.",
+  "kind": "try",
+  "body": "Promptfoo got 52 stars today. On a normal day it gets about 21. It's a free CLI that you install with npm and run on your own machine. The model calls still cost money, because the README says most providers need your own API key. The README is mostly about evals and red teaming. LangSmith Plus is $39 a seat a month, and that price includes traces.",
+  "verdict": "Run your evals in promptfoo and LangSmith side by side for a while. When all your tests are in promptfoo, you can cancel the LangSmith seats.",
+  "other_side": "Keep paying if you rely on LangSmith for traces.",
+  "facts": {
+   "repo": "promptfoo/promptfoo",
+   "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
+   "language": "TypeScript",
+   "stars": 28535,
+   "starsSince": 52,
+   "created": "2023-04-28",
+   "last_commit": "2026-12-17",
+   "license": "MIT",
+   "contributors": 470,
+   "commits": 11371,
+   "days_old": 1329,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 29,
+   "replaces": "LangSmith",
+   "plan": "Plus",
+   "price": "$39",
+   "per": "user per month",
+   "price_quote": "Seats $39 / seat / mo · includes 10K traces total · 0.005 LSU / additional trace",
+   "pricing_url": "https://www.langchain.com/pricing",
+   "readme_excerpt": "# Promptfoo: LLM evals & red teaming                            promptfoo  is a CLI and library for evaluating and red-teaming LLM-based apps. Stop using trial-and-error... start shipping secure, reliable agents      Website  ·  Getting Started  ·  Red Teaming  ·  Documentation  ·  Discord    > Promptfoo is now part of OpenAI. Promptfoo remains open source and MIT licensed. Read the [company update](https://www.promptfoo.dev/blog/promptfoo-joining-openai/). ## Quick Start ```sh npm install -g promptfoo promptfoo init --example getting-started ``` Also available via `brew install promptfoo` and `pip install promptfoo`. Or use `npx promptfoo@latest` to run any command without installing. Most LLM providers require an API key. Set yours as an environment variable: ```sh export OPENAI_API_KEY=sk-abc123 ``` Run an eval and view results: ```sh cd getting-started promptfoo eval promptfoo view ``` > **See [Getting Started](https://www.promptfoo.dev/docs/getting-started/) (evals) or [Red Teaming](https://www.promptfoo.dev/docs/red-team/) (vulnerability scanning) for more!** ## What can you do with Promptfoo? - **Test your prompts and models** with [automated evaluations](https://www.promptfoo.dev/docs/getting-started/) - **Secure your LLM apps** with [red teaming](https://www.promptfoo.dev/docs/red-team/) and vulnerability scanning - **Compare models** side-by-side (OpenAI, Anthropic, Azure, Bedrock, Ollama, and [more](https://www.promptfoo.dev/docs/providers/)) - **Automate checks** ",
+   "url": "https://github.com/promptfoo/promptfoo",
+   "strongest_verdict": "cancel",
+   "stars_today": 52,
+   "stars_average_day": 21,
+   "forks_today": 7,
+   "forks_average_day_before": 10.0,
+   "commits_last_12_weeks": 2028,
+   "commits_last_full_week": 642,
+   "issues_opened_last_days": 23,
+   "issue_window_days": 12,
+   "owner_public_repos": 20,
+   "owner_stars_all_repos": 28865,
+   "owner_other_top_repos": [
+    [
+     "modelaudit",
+     143
+    ]
+   ],
+   "price_team_of_10": 390.0
+  },
+  "tags": {
+   "domain": "Developer tools",
+   "audience": "Company",
+   "runs": [
+    "Command line"
+   ],
+   "needs_paid_keys": true
+  },
+  "langs": [
+   [
+    "TypeScript",
+    97.0
+   ],
+   [
+    "CSS",
+    1.8
+   ],
+   [
+    "JavaScript",
+    0.8
+   ],
+   [
+    "Python",
+    0.2
+   ],
+   [
+    "HTML",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/promptfoo__promptfoo.jpg",
+   "from": "https://raw.githubusercontent.com/promptfoo/promptfoo/HEAD/site/static/img/claude-vs-gpt-example@2x.png",
+   "w": 1400,
+   "h": 1013
+  }
+ },
+ {
+  "title": "Trivy",
+  "intro": "A free open source scanner that checks containers and code for security problems.",
+  "kind": "cancel",
+  "body": "Trivy looks for known vulnerabilities and leaked secrets, and the README says it can scan Kubernetes too. You install it with brew or Docker and run it yourself. Snyk Team starts at $25 a month. Trivy had a commit today and got 48 stars, when a normal day is about 14. The reason to stay with Snyk is help, because nobody answers when Trivy breaks.",
+  "verdict": "You can cancel Snyk if you don't mind running the scanner yourself.",
+  "other_side": "Keep paying if you want a vendor to call when a scan goes wrong.",
+  "facts": {
+   "repo": "aquasecurity/trivy",
+   "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+   "language": "Go",
+   "stars": 40634,
+   "starsSince": 48,
+   "created": "2019-04-11",
+   "last_commit": "2026-12-17",
+   "license": "Apache-2.0",
+   "contributors": 588,
+   "commits": 4412,
+   "days_old": 2807,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 41,
+   "replaces": "Snyk",
+   "plan": "Team",
+   "price": "$25",
+   "per": "month",
+   "price_quote": "Starting at $25 / month billed monthly",
+   "pricing_url": "https://snyk.io/plans/",
+   "readme_excerpt": "    [![GitHub Release][release-img]][release] [![Test][test-img]][test] [![Go Report Card][go-report-img]][go-report] [![License: Apache-2.0][license-img]][license] [![GitHub Downloads][github-downloads-img]][release] ![Docker Pulls][docker-pulls] [📖 Documentation][docs]   Trivy ([pronunciation][pronunciation]) is a comprehensive and versatile security scanner. Trivy has *scanners* that look for security issues, and *targets* where it can find those issues. Targets (what Trivy can scan): - Container Image - Filesystem - Git Repository (remote) - Virtual Machine Image - Kubernetes Scanners (what Trivy can find there): - OS packages and software dependencies in use (SBOM) - Known vulnerabilities (CVEs) - IaC issues and misconfigurations - Sensitive information and secrets - Software licenses Trivy supports most popular programming languages, operating systems, and platforms. For a complete list, see the [Scanning Coverage] page. To learn more, go to the [Trivy homepage][homepage] for feature highlights, or to the [Documentation site][docs] for detailed information. ## Quick Start ### Get Trivy Trivy is available in most common distribution channels. The full list of installation options is available in the [Installation] page. Here are a few popular examples: - `brew install trivy` - `docker run aquasec/trivy` - Download binary from   - See [Installation] for more Trivy is integrated with many popular platforms and applications. The complete list of integrations is available in",
+   "url": "https://github.com/aquasecurity/trivy",
+   "strongest_verdict": "cancel",
+   "stars_today": 48,
+   "stars_average_day": 14,
+   "forks_today": 14,
+   "forks_average_day_before": 5.8,
+   "commits_last_12_weeks": 172,
+   "commits_last_full_week": 14,
+   "issues_opened_last_days": 35,
+   "issue_window_days": 30,
+   "owner_public_repos": 170,
+   "owner_stars_all_repos": 85539,
+   "owner_other_top_repos": [
+    [
+     "kube-bench",
+     8306
+    ],
+    [
+     "tfsec",
+     7055
+    ],
+    [
+     "kube-hunter",
+     5097
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Security & privacy",
+   "audience": "Company",
+   "runs": [
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Go",
+    99.5
+   ],
+   [
+    "Go Template",
+    0.3
+   ],
+   [
+    "Shell",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/aquasecurity__trivy.jpg",
+   "from": "https://raw.githubusercontent.com/aquasecurity/trivy/HEAD/docs/imgs/trivy-k8s.png",
+   "w": 1400,
+   "h": 593
+  }
+ },
+ {
+  "title": "RustDesk",
+  "intro": "An open-source remote desktop app you host yourself, for people who use TeamViewer to get into other computers.",
+  "kind": "cancel",
+  "body": "TeamViewer Remote Access costs US$24.90 a month if you pay for the year. RustDesk also lets you control another computer, and the README says it works out of the box. It can go through their relay server or one you host yourself. If you host your own, nobody else keeps it running. RustDesk got 237 stars today. Most days it gets about 60. There was a commit today too.",
+  "verdict": "If you mostly connect to your own machines or help family, you can cancel TeamViewer. Start on their relay and host your own later if you want full control.",
+  "other_side": "Keep paying if you need a vendor you can call when a remote session breaks.",
+  "facts": {
+   "repo": "rustdesk/rustdesk",
+   "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+   "language": "Rust",
+   "stars": 135935,
+   "starsSince": 237,
+   "created": "2020-09-28",
+   "last_commit": "2026-12-17",
+   "license": "AGPL-3.0",
+   "contributors": 561,
+   "commits": 11836,
+   "days_old": 2271,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 136,
+   "replaces": "TeamViewer",
+   "plan": "TeamViewer Remote Access",
+   "price": "$24.90",
+   "per": "month",
+   "price_quote": "US$24.90 per month / billed yearly / excl. tax",
+   "pricing_url": "https://www.teamviewer.com/en/pricing/",
+   "readme_excerpt": "      Build  •  Docker  •  Structure  •  Screenshots   [ Українська ] | [ česky ] | [ 中文 ] | [ Magyar ] | [ Español ] | [ فارسی ] | [ Français ] | [ Deutsch ] | [ Polski ] | [ Indonesian ] | [ Suomi ] | [ മലയാളം ] | [ বাংলা ] | [ 日本語 ] | [ Nederlands ] | [ Italiano ] | [ Русский ] | [ Português (Portugal) ] | [ Português (Brasil) ] | [ Esperanto ] | [ 한국어 ] | [ العربي ] | [ Tiếng Việt ] | [ Dansk ] | [ Ελληνικά ] | [ Türkçe ] | [ Norsk ] | [ Română ] | [ ქართული ]   We need your help to translate this README,  RustDesk UI  and  RustDesk Doc  to your native language    > [!Caution] > **Misuse Disclaimer:**   > The developers of RustDesk do not condone or support any unethical or illegal use of this software. Misuse, such as unauthorized access, control or invasion of privacy, is strictly against our guidelines. The authors are not responsible for any misuse of the application. Chat with us: [Discord](https://discord.gg/nDceKgxnkV) | [Twitter](https://twitter.com/rustdesk) | [Reddit](https://www.reddit.com/r/rustdesk) | [YouTube](https://www.youtube.com/@rustdesk) [ ](https://rustdesk.com/pricing.html) Yet another remote desktop solution, written in Rust. Works out of the box with no configuration required. You have full control of your data, with no concerns about security. You can use our rendezvous/relay server, [set up your own](https://rustdesk.com/server), or [write your own rendezvous/relay server](https://github.com/rustdesk/rustdesk-server-demo).   RustDesk welcomes co",
+   "url": "https://github.com/rustdesk/rustdesk",
+   "strongest_verdict": "cancel",
+   "stars_today": 237,
+   "stars_average_day": 60,
+   "forks_today": 31,
+   "forks_average_day_before": 65.6,
+   "commits_last_12_weeks": 458,
+   "commits_last_full_week": 50,
+   "issues_opened_last_days": 144,
+   "issue_window_days": 30,
+   "owner_public_repos": 8,
+   "owner_stars_all_repos": 149056,
+   "owner_other_top_repos": [
+    [
+     "rustdesk-server",
+     10991
+    ],
+    [
+     "doc.rustdesk.com",
+     847
+    ],
+    [
+     "rustdesk-server-demo",
+     763
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Hosting & DevOps",
+   "audience": "Small team",
+   "runs": [
+    "Desktop app",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    69.8
+   ],
+   [
+    "Dart",
+    22.1
+   ],
+   [
+    "Python",
+    1.9
+   ],
+   [
+    "C++",
+    1.6
+   ],
+   [
+    "Kotlin",
+    1.5
+   ],
+   [
+    "C",
+    1.4
+   ]
+  ],
+  "image": {
+   "src": "img/rustdesk__rustdesk.jpg",
+   "from": "https://user-images.githubusercontent.com/71636191/171661982-430285f0-2e12-4b1d-9957-4a58e375304d.png",
+   "w": 1400,
+   "h": 700
+  }
+ },
+ {
+  "title": "Cap",
+  "intro": "An open source screen recorder that gives you a share link right away, for teams that want to keep their recordings themselves.",
+  "kind": "cancel",
+  "body": "Cap got 65 stars today. It usually gets about 24. It records your screen and the README says you get a share link as soon as you stop. Loom Business charges $18 per user a month for that. With Cap the videos can sit on Cap Cloud or in your own S3 bucket. You can also self-host the whole thing, and then the server is yours to run and fix.",
+  "verdict": "If your team mostly sends quick screen recordings and someone can look after the hosting, you can cancel Loom.",
+  "other_side": "Keep paying if nobody on your team wants to run a server.",
+  "facts": {
+   "repo": "CapSoftware/Cap",
+   "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+   "language": "Rust",
+   "stars": 26712,
+   "starsSince": 65,
+   "created": "2023-11-17",
+   "last_commit": "2026-12-17",
+   "license": "NOASSERTION",
+   "contributors": 179,
+   "commits": 21690,
+   "days_old": 1126,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 27,
+   "replaces": "Loom",
+   "plan": "Business",
+   "price": "$18",
+   "per": "user per month",
+   "price_quote": "Business Move work forward faster with unlimited videos and basic editing $18 per user / month",
+   "pricing_url": "https://www.loom.com/pricing",
+   "readme_excerpt": "       Cap    Beautiful, shareable screen recordings. Open source, fast, and built for teams that want to own their data.      Website  |  Download  |  Docs  |  Pricing  |  Discord                Cap is the open source alternative to Loom. It gives you fast screen recording, polished local editing, instant share links, comments, transcripts, analytics, team workspaces, custom domains, custom S3 storage, and full self-hosting when you need complete control. Use Cap for product demos, bug reports, onboarding, tutorials, design reviews, engineering walkthroughs, async standups, client updates, and any moment where showing the work is faster than scheduling another call. ## Why Cap - **Record, edit, share.** Capture your screen, camera, and microphone, then share a link or export a finished video. - **Instant Mode for speed.** Upload while recording and get a shareable link the moment you stop. - **Studio Mode for polish.** Record locally, edit with backgrounds, zooms, trimming, captions, and export controls. - **A native desktop app.** Cap runs on macOS, Windows, and Linux, with a web dashboard for viewing, sharing, and managing recordings. - **Own your storage.** Use Cap Cloud, connect your own S3-compatible bucket, keep recordings local, or self-host the full platform. - **Privacy by default.** Share publicly or privately, add passwords, use your own domain, or keep sensitive recordings off hosted infrastructure. - **Async collaboration.** Comments, reactions, transcripts, vie",
+   "url": "https://github.com/CapSoftware/Cap",
+   "strongest_verdict": "cancel",
+   "stars_today": 65,
+   "stars_average_day": 24,
+   "forks_today": 6,
+   "forks_average_day_before": 9.6,
+   "commits_last_12_weeks": 10244,
+   "commits_last_full_week": 1313,
+   "issues_opened_last_days": 24,
+   "issue_window_days": 8,
+   "owner_public_repos": 9,
+   "owner_stars_all_repos": 27589,
+   "owner_other_top_repos": [
+    [
+     "scap",
+     653
+    ],
+    [
+     "cinder",
+     101
+    ]
+   ],
+   "price_team_of_10": 180.0
+  },
+  "tags": {
+   "domain": "Video & audio",
+   "audience": "Small team",
+   "runs": [
+    "Desktop app",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    63.0
+   ],
+   [
+    "TypeScript",
+    30.9
+   ],
+   [
+    "Python",
+    1.5
+   ],
+   [
+    "Swift",
+    1.5
+   ],
+   [
+    "JavaScript",
+    1.1
+   ],
+   [
+    "MDX",
+    0.8
+   ]
+  ],
+  "image": {
+   "src": "img/capsoftware__cap.jpg",
+   "from": "https://raw.githubusercontent.com/CapSoftware/Cap/refs/heads/main/apps/web/public/landing-cover.png",
+   "w": 1400,
+   "h": 732
+  }
+ }
+]

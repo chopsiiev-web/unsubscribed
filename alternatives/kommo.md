@@ -1,15 +1,15 @@
 # Open-source alternatives to Kommo
 
-wacrm is our top open-source alternative to Kommo. Verdict: Ready to switch. 4,797 stars, last commit 14 December 2026.
+wacrm is our top open-source alternative to Kommo. Verdict: Ready to switch. 4,945 stars, last commit 16 December 2026.
 
 Kommo costs $25 per user a month on its own pricing page, read 6 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Kommo](https://www.kommo.com/pricing/) | $25 per user a month | — | — | — | — | — | — |
-| [wacrm](https://github.com/ArnasDon/wacrm) | No licence fee | MIT | Your own server | 4,797 | 29 | 14 December 2026 | Ready to switch |
+| [wacrm](https://github.com/ArnasDon/wacrm) | No licence fee | MIT | Your own server | 4,945 | 29 | 16 December 2026 | Ready to switch |
 
-Price from Kommo's own pricing page. Repo numbers from GitHub, refreshed 15 December 2026.
+Price from Kommo's own pricing page. Repo numbers from GitHub, refreshed 17 December 2026.
 
 ## Questions people ask
 

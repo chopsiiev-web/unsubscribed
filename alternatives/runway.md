@@ -1,15 +1,15 @@
 # Open-source alternatives to Runway
 
-FreeVideo is our top open-source alternative to Runway. Verdict: Test first. 6,331 stars, last commit 14 December 2026.
+FreeVideo is our top open-source alternative to Runway. Verdict: Test first. 6,378 stars, last commit 16 December 2026.
 
 Runway costs $12 a month on its own pricing page, read 23 November 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Runway](https://runwayml.com/pricing) | $12 a month | — | — | — | — | — | — |
-| [FreeVideo](https://github.com/FlashML-org/FreeVideo) | No licence fee | Apache-2.0 | Desktop app | 6,331 | 3 | 14 December 2026 | Test first |
+| [FreeVideo](https://github.com/FlashML-org/FreeVideo) | No licence fee | Apache-2.0 | Desktop app | 6,378 | 3 | 16 December 2026 | Test first |
 
-Price from Runway's own pricing page. Repo numbers from GitHub, refreshed 15 December 2026.
+Price from Runway's own pricing page. Repo numbers from GitHub, refreshed 17 December 2026.
 
 ## Questions people ask
 

@@ -1,15 +1,15 @@
 # Open-source alternatives to Topaz Gigapixel
 
-Upscayl is our top open-source alternative to Topaz Gigapixel. Verdict: Ready to switch. 54,364 stars, last commit 14 December 2026.
+Upscayl is our top open-source alternative to Topaz Gigapixel. Verdict: Ready to switch. 54,462 stars, last commit 14 December 2026.
 
 Topaz Gigapixel costs $149 a year on its own pricing page, read 7 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Topaz Gigapixel](https://www.topazlabs.com/pricing) | $149 a year | — | — | — | — | — | — |
-| [Upscayl](https://github.com/upscayl/upscayl) | No licence fee | AGPL-3.0 | Desktop app | 54,364 | 49 | 14 December 2026 | Ready to switch |
+| [Upscayl](https://github.com/upscayl/upscayl) | No licence fee | AGPL-3.0 | Desktop app | 54,462 | 49 | 14 December 2026 | Ready to switch |
 
-Price from Topaz Gigapixel's own pricing page. Repo numbers from GitHub, refreshed 15 December 2026.
+Price from Topaz Gigapixel's own pricing page. Repo numbers from GitHub, refreshed 17 December 2026.
 
 ## Questions people ask
 

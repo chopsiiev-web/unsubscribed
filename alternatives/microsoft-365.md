@@ -1,15 +1,15 @@
 # Open-source alternatives to Microsoft 365
 
-GenOffice is our top open-source alternative to Microsoft 365. Verdict: Test first. 14,938 stars, last commit 15 December 2026.
+GenOffice is our top open-source alternative to Microsoft 365. Verdict: Test first. 15,226 stars, last commit 17 December 2026.
 
 Microsoft 365 costs $6.99 a month on its own pricing page, read 10 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Microsoft 365](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products) | $6.99 a month | — | — | — | — | — | — |
-| [GenOffice](https://github.com/genspark-ai/genoffice) | No licence fee · needs paid API keys | Apache-2.0 | Desktop app, Command line | 14,938 | 102 | 15 December 2026 | Test first |
+| [GenOffice](https://github.com/genspark-ai/genoffice) | No licence fee · needs paid API keys | Apache-2.0 | Desktop app, Command line | 15,226 | 106 | 17 December 2026 | Test first |
 
-Price from Microsoft 365's own pricing page. Repo numbers from GitHub, refreshed 15 December 2026.
+Price from Microsoft 365's own pricing page. Repo numbers from GitHub, refreshed 17 December 2026.
 
 ## Questions people ask
 

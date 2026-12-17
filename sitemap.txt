@@ -28,7 +28,9 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/google-workspace.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/grammarly.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/jetbrains-datagrip.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/kommo.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/langsmith.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/linear.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/loom.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/microsoft-365.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/monarch-money.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/multilogin.html
@@ -39,6 +41,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/portainer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/runway.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/salesforce.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/slack.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/snyk.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/supabase.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/superhuman.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/tableau.html
@@ -72,3 +75,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-10.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-12.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-13.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-15.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-17.html
