@@ -1,23 +1,23 @@
-# Open-source alternatives to Docker Hub (Docker Pro/Team)
+# Open-source alternatives to Docker Hub
 
-Harbor is our top open-source alternative to Docker Hub (Docker Pro/Team). Verdict: Ready to switch. 30,210 stars, last commit 17 December 2026.
+Harbor is our top open-source alternative to Docker Hub. Verdict: Ready to switch. 30,210 stars, last commit 17 December 2026.
 
-Docker Hub (Docker Pro/Team) costs $9 per user a month on its own pricing page, read 9 December 2026.
+Docker Hub costs $9 per user a month on its own pricing page, read 9 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Docker Hub (Docker Pro/Team)](https://www.docker.com/pricing/) | $9 per user a month | — | — | — | — | — | — |
+| [Docker Hub](https://www.docker.com/pricing/) | $9 per user a month | — | — | — | — | — | — |
 | [Harbor](https://github.com/goharbor/harbor) | No licence fee | Apache-2.0 | Your own server | 30,210 | 506 | 17 December 2026 | Ready to switch |
 
-Price from Docker Hub (Docker Pro/Team)'s own pricing page. Repo numbers from GitHub, refreshed 17 December 2026.
+Price from Docker Hub's own pricing page. Repo numbers from GitHub, refreshed 17 December 2026.
 
 ## Questions people ask
 
-### How much does Docker Hub (Docker Pro/Team) cost?
+### How much does Docker Hub cost?
 
-$9 per user a month for the Pro plan, on Docker Hub (Docker Pro/Team)'s own pricing page, read 9 December 2026.
+$9 per user a month for the Pro plan, on Docker Hub's own pricing page, read 9 December 2026.
 
-### Is there a free open-source alternative to Docker Hub (Docker Pro/Team)?
+### Is there a free open-source alternative to Docker Hub?
 
 Yes. Harbor has the Apache-2.0 licence: no licence fee and no paid API keys.
 

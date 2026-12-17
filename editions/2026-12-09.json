@@ -292,7 +292,7 @@
    "days_since_commit": 0,
    "issues_ever": 1000,
    "stars_per_issue": 30,
-   "replaces": "Docker Hub (Docker Pro/Team)",
+   "replaces": "Docker Hub",
    "plan": "Pro",
    "price": "$9",
    "per": "user per month",
