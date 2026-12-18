@@ -34,6 +34,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/loom.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/microsoft-365.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/monarch-money.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/multilogin.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/myfitnesspal-premium.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/notion.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/odoo.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/opusclip.html
@@ -48,6 +49,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/tableau.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/teal.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/teamviewer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/topaz-gigapixel.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/tradingview.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/vapi.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/wispr-flow.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/zapier.html
@@ -76,3 +78,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-12.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-13.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-15.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-17.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-18.html

@@ -1,15 +1,15 @@
 # Open-source alternatives to Docker Hub
 
-Harbor is our top open-source alternative to Docker Hub. Verdict: Ready to switch. 30,210 stars, last commit 17 December 2026.
+Harbor is our top open-source alternative to Docker Hub. Verdict: Ready to switch. 30,221 stars, last commit 18 December 2026.
 
 Docker Hub costs $9 per user a month on its own pricing page, read 9 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Docker Hub](https://www.docker.com/pricing/) | $9 per user a month | — | — | — | — | — | — |
-| [Harbor](https://github.com/goharbor/harbor) | No licence fee | Apache-2.0 | Your own server | 30,210 | 506 | 17 December 2026 | Ready to switch |
+| [Harbor](https://github.com/goharbor/harbor) | No licence fee | Apache-2.0 | Your own server | 30,221 | 506 | 18 December 2026 | Ready to switch |
 
-Price from Docker Hub's own pricing page. Repo numbers from GitHub, refreshed 17 December 2026.
+Price from Docker Hub's own pricing page. Repo numbers from GitHub, refreshed 18 December 2026.
 
 ## Questions people ask
 

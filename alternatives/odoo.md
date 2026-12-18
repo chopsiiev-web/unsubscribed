@@ -1,15 +1,15 @@
 # Open-source alternatives to Odoo
 
-ERPNext is our top open-source alternative to Odoo. Verdict: Ready to switch. 42,233 stars, last commit 17 December 2026.
+ERPNext is our top open-source alternative to Odoo. Verdict: Ready to switch. 42,249 stars, last commit 18 December 2026.
 
 Odoo costs $24 per user a month on its own pricing page, read 5 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Odoo](https://www.odoo.com/pricing) | $24 per user a month | — | — | — | — | — | — |
-| [ERPNext](https://github.com/frappe/erpnext) | No licence fee | GPL-3.0 | Your own server | 42,233 | 976 | 17 December 2026 | Ready to switch |
+| [ERPNext](https://github.com/frappe/erpnext) | No licence fee | GPL-3.0 | Your own server | 42,249 | 977 | 18 December 2026 | Ready to switch |
 
-Price from Odoo's own pricing page. Repo numbers from GitHub, refreshed 17 December 2026.
+Price from Odoo's own pricing page. Repo numbers from GitHub, refreshed 18 December 2026.
 
 ## Questions people ask
 

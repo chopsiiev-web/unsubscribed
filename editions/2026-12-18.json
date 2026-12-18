@@ -1,0 +1,356 @@
+[
+ {
+  "title": "SparkyFitness",
+  "intro": "A fitness and nutrition tracker that a family runs on its own server, so their health data stays at home.",
+  "kind": "try",
+  "body": "MyFitnessPal Premium costs $79.99 a year. SparkyFitness logs meals and workouts too, and it has native apps for iOS and Android. The README says it runs on your own infrastructure. That means someone has to set up a server and look after it, and nobody else will fix it for you. It got 151 stars today, a lot more than usual, and there was a commit today too. There's a live demo.",
+  "verdict": "If you can run a server, try SparkyFitness alongside MyFitnessPal for a while. Once it handles your daily logging, cancel the subscription.",
+  "other_side": "Keep paying if you want an app that just works and you don't want to run anything yourself.",
+  "facts": {
+   "repo": "CodeWithCJ/SparkyFitness",
+   "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
+   "language": "TypeScript",
+   "stars": 7440,
+   "starsSince": 151,
+   "created": "2025-06-21",
+   "last_commit": "2026-12-18",
+   "license": "NOASSERTION",
+   "contributors": 212,
+   "commits": 10443,
+   "days_old": 545,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 7,
+   "replaces": "MyFitnessPal Premium",
+   "plan": "Annual Plan",
+   "price": "$79.99",
+   "per": "year",
+   "price_quote": "$79.99/ year billed annually, plus applicable taxes.",
+   "pricing_url": "https://www.myfitnesspal.com/premium",
+   "readme_excerpt": "     English  ·  简体中文  ·  繁體中文  ·  日本語  ·  한국어  ·  हिन्दी  ·  ไทย  ·  Français  ·  Deutsch  ·  Español  ·  Italiano  ·  Русский  ·  Português (Brasil)  ·  Nederlands  ·  Polski  ·  العربية  ·  فارسی  ·  Türkçe  ·  Tiếng Việt  ·  Bahasa Indonesia      # SparkyFitness A self-hosted, privacy-first alternative to MyFitnessPal, Flo, Hevy, Shotsy & more. Track nutrition, exercise, body metrics, and health data while keeping full control of your data.       SparkyFitness is a self-hosted fitness tracking platform made up of: - A backend server (API + data storage) - A web-based frontend - Native mobile apps for iOS and Android - Companion apps for Apple Watch and Wear OS It stores and manages health data on infrastructure you control, without relying on third party services. **Live demo:** try SparkyFitness at [demo.sparkyfitness.com](https://demo.sparkyfitness.com/) without installing anything. ## Home Assistant Show today's calories, macros, workouts and more in [Home Assistant](https://www.home-assistant.io/), and log water, medication, brushing and weight from your automations. It needs a running SparkyFitness server and an API key. See the [setup guide](https://codewithcj.github.io/SparkyFitness/features/home-assistant). ## Core Features - Nutrition, exercise, hydration, sleep, fasting, mood and body measurement tracking - Goal setting and daily check-ins - [Apple Watch and Wear OS apps](https://codewithcj.github.io/SparkyFitness/mobile-app/watch-apps): goals, water, weight, fa",
+   "url": "https://github.com/CodeWithCJ/SparkyFitness",
+   "strongest_verdict": "cancel",
+   "stars_today": 151,
+   "stars_average_day": 14,
+   "forks_today": 1,
+   "forks_average_day_before": 2.7,
+   "commits_last_12_weeks": 3678,
+   "commits_last_full_week": 369,
+   "issues_opened_last_days": 181,
+   "issue_window_days": 24,
+   "owner_public_repos": 5,
+   "owner_stars_all_repos": 7592,
+   "owner_other_top_repos": [
+    [
+     "SparkyBudget",
+     128
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Other",
+   "audience": "Just me",
+   "runs": [
+    "Your own server",
+    "Mobile app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    90.1
+   ],
+   [
+    "Kotlin",
+    4.6
+   ],
+   [
+    "Swift",
+    2.6
+   ],
+   [
+    "PLpgSQL",
+    1.7
+   ],
+   [
+    "Python",
+    0.4
+   ],
+   [
+    "JavaScript",
+    0.3
+   ]
+  ],
+  "image": {
+   "src": "img/codewithcj__sparkyfitness.jpg",
+   "from": "https://github.com/user-attachments/assets/d8b09f48-cb4d-41a6-b678-ac93e551f257",
+   "w": 1400,
+   "h": 787
+  }
+ },
+ {
+  "title": "PdfCraft",
+  "intro": "An open-source PDF reader and editor written in Rust, for anyone who doesn't want to pay for Acrobat.",
+  "kind": "try",
+  "body": "Acrobat Standard costs $14.99 a month. PdfCraft is open source, and according to the README it combines and splits PDFs in a native app.\n\nThe repo started 79 days ago and there was a commit today.\n\nFor help there's a Discord. The README also has a page on how to grab a log when the Windows app opens a frozen window, so if something breaks, that's where you start.",
+  "verdict": "Run PdfCraft next to Acrobat for a few weeks before you cancel anything.",
+  "other_side": "Keep paying if you work with PDFs every day and want someone you can call.",
+  "facts": {
+   "repo": "storytold/pdfcraft",
+   "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+   "language": "Rust",
+   "stars": 23847,
+   "starsSince": 164,
+   "created": "2026-09-30",
+   "last_commit": "2026-12-18",
+   "license": "Apache-2.0",
+   "contributors": 433,
+   "commits": 9922,
+   "days_old": 79,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 24,
+   "replaces": "Adobe Acrobat",
+   "plan": "Acrobat Standard",
+   "price": "$14.99",
+   "per": "month",
+   "price_quote": "Acrobat Standard Essential PDF tools US$14.99/mo",
+   "pricing_url": "https://www.adobe.com/acrobat/pricing.html",
+   "readme_excerpt": "                       PdfCraft     The PDF workbench; an open-source, modern PDF reader and editor, built in pure Rust.   Read, organize, combine, split and secure PDFs in a fast, native app, written in Rust from the ground up.  macOS · Windows · Linux · FreeBSD · the web                                     PdfCraft on getartcraft.com   ·  ArtCraft  ·  All Crafting Apps             The PdfCraft Showcase, a 13-page specimen PDF, open with the All tools panel and threaded comments.    > [!NOTE] > **ArtCraft is a community of artists from all walks of life.** Digital, generative, music, > games &mdash; if you make things, you're one of us. **[Come say hi on Discord](https://discord.gg/artcraft).**    Highlights  ·  Read  ·  Find  ·  Organize  ·  Combine &amp; split  ·  Protect  ·  Forms &amp; layers  ·  Everywhere  ·  Agents  ·  How it's built  ·  Get started  ·  What's next  ·  Downloads  ·  Crafting Apps    --- ## Community PdfCraft is part of [ArtCraft](https://getartcraft.com). Come say hello, get help and follow development: - **Discord: [discord.gg/artcraft](https://discord.gg/artcraft)**. This is the fastest way to get help and share feedback. The app has a Discord button in its title bar. - [Collect a Windows startup log](docs/windows-renderer-startup.md#if-the-window-freezes-at-startup) if the app opens a frozen window. - **Web page:** [getartcraft.com/apps/pdfcraft](https://getartcraft.com/apps/pdfcraft) - **Source:** [github.com/storytold/pdfcraft](https://github.com",
+   "url": "https://github.com/storytold/pdfcraft",
+   "strongest_verdict": "try",
+   "stars_today": 164,
+   "stars_average_day": 302,
+   "forks_today": 7,
+   "forks_average_day_before": 19.4,
+   "commits_last_12_weeks": 6643,
+   "commits_last_full_week": 186,
+   "issues_opened_last_days": 140,
+   "issue_window_days": 4,
+   "owner_public_repos": 81,
+   "owner_stars_all_repos": 339562,
+   "owner_other_top_repos": [
+    [
+     "photocraft",
+     84990
+    ],
+    [
+     "craft-anything",
+     53773
+    ],
+    [
+     "artcraft",
+     43901
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Docs & office",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    98.8
+   ],
+   [
+    "Python",
+    0.4
+   ],
+   [
+    "PowerShell",
+    0.3
+   ],
+   [
+    "Shell",
+    0.3
+   ],
+   [
+    "HTML",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/storytold__pdfcraft.jpg",
+   "from": "https://raw.githubusercontent.com/storytold/pdfcraft/HEAD/docs/images/pdfcraft-viewer.png",
+   "w": 1400,
+   "h": 875
+  }
+ },
+ {
+  "title": "DegenView",
+  "intro": "A free desktop charting app for traders who want TradingView-style charts and Pine scripts and don't want to pay for a subscription.",
+  "kind": "try",
+  "body": "TradingView Essential is $12.95 a month. DegenView runs Pine scripts on your own computer, according to the README, and alerts and watchlists are stored there too, so there's no server to rent. You install it and keep it updated yourself, and if something breaks there's no support to write to. The repo is 69 days old. It picked up 28 stars today, which is a lot more than it usually gets.",
+  "verdict": "Run DegenView alongside TradingView for a few weeks before you cancel anything.",
+  "other_side": "Keep paying if you need the charts to work without you touching anything, and you want a support team to call when they break.",
+  "facts": {
+   "repo": "degenview/degenview",
+   "description": "Open-source TradingView alternative with Pine script support",
+   "language": "Rust",
+   "stars": 491,
+   "starsSince": 28,
+   "created": "2026-10-10",
+   "last_commit": "2026-12-18",
+   "license": "GPL-3.0",
+   "contributors": 23,
+   "commits": 4370,
+   "days_old": 69,
+   "days_since_commit": 0,
+   "issues_ever": 213,
+   "stars_per_issue": 2,
+   "replaces": "TradingView",
+   "plan": "Essential",
+   "price": "$12.95",
+   "per": "month",
+   "price_quote": "Special price: $12.95 / mo",
+   "pricing_url": "https://www.tradingview.com/pricing/",
+   "readme_excerpt": "  # DegenView: the free, open source TradingView alternative Charts for crypto, stocks, forex and prediction markets, with Pine Script v6 that runs on your own machine. No account. No subscription. [ ](https://github.com/degenview/degenview/releases) [ ](https://github.com/degenview/degenview/releases) [ ](https://github.com/degenview/degenview/stargazers) [ ](LICENSE.md)   [Website](https://degenview.app) · [Download](#download) · [Docs](https://docs.degenview.app) · [Compare with TradingView](https://degenview.app/tradingview-alternative/)       ## Why DegenView - **Free and open source.** GPL-3.0, no paywalled features. - **No account.** Install it and start charting. - **Private.** Your scripts, alerts, watchlists and portfolios stay on your device. - **Native and fast.** Built in Rust for macOS, Windows and Linux. ## Features ### Markets - **Crypto** from Binance, Coinbase, OKX, Kraken, Bybit, Bitget, KuCoin, Gate.io, MEXC, Bitvavo, Bitstamp, Hyperliquid, CoinGecko and on-chain DEX pairs, searchable side by side. - **Crypto market caps**: `TOTAL`, `TOTAL2`, `TOTAL3`, `BTC.D`, `ETH.D` and `USDT.D` as candle charts, named as on TradingView (`CRYPTOCAP:TOTAL`), from CoinMarketCap's website data with no key. In search, watchlists, alerts, indicators and Pine. - **Binance, Bybit and Bitget perpetual futures** (USDⓈ-M, linear, inverse and USDT-margined) next to spot, written `BTCUSDT.P`, with their own history and live candles, and on Binance and Bybit their order book. - **US",
+   "url": "https://github.com/degenview/degenview",
+   "strongest_verdict": "try",
+   "stars_today": 28,
+   "stars_average_day": 7,
+   "forks_today": 3,
+   "forks_average_day_before": 3.7,
+   "commits_last_12_weeks": 2990,
+   "commits_last_full_week": 447,
+   "issues_opened_last_days": 145,
+   "issue_window_days": 17
+  },
+  "tags": {
+   "domain": "Analytics & data",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    99.0
+   ],
+   [
+    "Python",
+    0.3
+   ],
+   [
+    "Inno Setup",
+    0.3
+   ],
+   [
+    "Shell",
+    0.2
+   ],
+   [
+    "Swift",
+    0.1
+   ]
+  ],
+  "image": {
+   "src": "img/degenview__degenview.jpg",
+   "from": "https://raw.githubusercontent.com/degenview/degenview/HEAD/assets/screenshots/hero.png",
+   "w": 1400,
+   "h": 1010
+  }
+ },
+ {
+  "title": "DBX",
+  "intro": "A free database client for developers who have to jump between a lot of different databases.",
+  "kind": "cancel",
+  "body": "DataGrip's individual plan costs $10.90 a month. DBX is free and open source, and the README says it connects to a long list of databases. It also comes as a Docker image with an AI assistant built in. The catch is you host it yourself, and when a driver breaks there's no vendor to call. That's the case for staying with DataGrip. 513 people have contributed so far and the last commit was today.",
+  "verdict": "If you mostly just browse and query databases and don't need a vendor behind your tools, you can cancel DataGrip.",
+  "other_side": "Keep paying if you want someone to call when a connection breaks at work.",
+  "facts": {
+   "repo": "t8y2/dbx",
+   "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+   "language": "Rust",
+   "stars": 33872,
+   "starsSince": 225,
+   "created": "2026-04-29",
+   "last_commit": "2026-12-18",
+   "license": "Apache-2.0",
+   "contributors": 513,
+   "commits": 10799,
+   "days_old": 233,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 34,
+   "replaces": "JetBrains DataGrip",
+   "plan": "DataGrip Commercial (Individuals)",
+   "price": "$10.90",
+   "per": "month",
+   "price_quote": "$10.90 per month Freeze your price for 2–3 years",
+   "pricing_url": "https://www.jetbrains.com/datagrip/buy/",
+   "readme_excerpt": "    100+ databases in 25 MB. Desktop, Docker, CLI, built-in AI assistant, and MCP Server.                                                                                                                               English |  前往中文版本  |  Polski                              ## ❤️ Sponsors             APINebula is an enterprise-grade AI aggregation platform from Galaxy Recording Bureau, offering Claude, GPT, Gemini and other full-capacity models through one API, from as low as 60% of list price, with high concurrency, formal contracts, corporate payment and invoicing. Register through this link and enter promo code \"DBX\" when topping up for 10% off.  Visit APINebula                    RainYun is a cloud service provider offering cloud servers, physical servers, game hosting, and developer-friendly infrastructure services.  Visit RainYun                    HuaLongAI is a model API relay built for heavy AI developers, offering 100% official-source Codex and Claude models with transparent token-level billing, enterprise contracts, and invoicing.  Visit HuaLongAI                    UCloud is the first public cloud provider listed on China's STAR Market, with 28 global regions for cloud hosting, databases, and CDN; its AstraFlow platform offers one-click access to 200+ mainstream LLMs.  Enterprise access: after completing enterprise certification, contact the platform for details if you need access to frontier models.  Visit UCloud                    x6.ai connects Claude, GPT, Gemi",
+   "url": "https://github.com/t8y2/dbx",
+   "strongest_verdict": "cancel",
+   "stars_today": 225,
+   "stars_average_day": 145,
+   "forks_today": 8,
+   "forks_average_day_before": 11.7,
+   "commits_last_12_weeks": 3966,
+   "commits_last_full_week": 332,
+   "issues_opened_last_days": 249,
+   "issue_window_days": 6,
+   "owner_public_repos": 27,
+   "owner_stars_all_repos": 39047,
+   "owner_other_top_repos": [
+    [
+     "motty",
+     4766
+    ],
+    [
+     "unihub",
+     280
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Backend & databases",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    39.2
+   ],
+   [
+    "TypeScript",
+    30.9
+   ],
+   [
+    "Vue",
+    15.8
+   ],
+   [
+    "Go",
+    6.6
+   ],
+   [
+    "Java",
+    6.3
+   ],
+   [
+    "JavaScript",
+    0.6
+   ]
+  ],
+  "image": {
+   "src": "img/t8y2__dbx.jpg",
+   "from": "https://dl.dbxio.com/assets/screenshot-light.png",
+   "w": 1400,
+   "h": 876
+  }
+ }
+]
