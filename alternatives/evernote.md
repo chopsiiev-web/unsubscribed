@@ -1,6 +1,6 @@
 # Open-source alternatives to Evernote
 
-Joplin is our top open-source alternative to Evernote. Verdict: Ready to switch. 57,683 stars, last commit 18 December 2026.
+Joplin is our top open-source alternative to Evernote on GitHub. Verdict: Ready to switch. 57,683 stars, last commit 18 December 2026.
 
 Evernote costs $8.25 a month on its own pricing page, read 8 December 2026. We've reviewed 2 repos that replace it.
 

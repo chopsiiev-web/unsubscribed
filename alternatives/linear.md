@@ -1,6 +1,6 @@
 # Open-source alternatives to Linear
 
-It's a Plan is our top open-source alternative to Linear. Verdict: Test first. 3,418 stars, last commit 17 December 2026.
+It's a Plan is our top open-source alternative to Linear on GitHub. Verdict: Test first. 3,418 stars, last commit 17 December 2026.
 
 Linear costs $10 per user a month on its own pricing page, read 3 December 2026.
 

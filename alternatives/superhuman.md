@@ -1,6 +1,6 @@
 # Open-source alternatives to Superhuman
 
-Inbox Zero is our top open-source alternative to Superhuman. Verdict: Test first. 13,399 stars, last commit 18 December 2026.
+Inbox Zero is our top open-source alternative to Superhuman on GitHub. Verdict: Test first. 13,399 stars, last commit 18 December 2026.
 
 Superhuman costs $12 per user a month on its own pricing page, read 10 December 2026. We've reviewed 2 repos that replace it.
 

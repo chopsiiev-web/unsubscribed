@@ -1,6 +1,6 @@
 # Open-source alternatives to ChatGPT Plus
 
-Strata is our top open-source alternative to ChatGPT Plus. Verdict: Test first. 65,623 stars, last commit 18 December 2026.
+Strata is our top open-source alternative to ChatGPT Plus on GitHub. Verdict: Test first. 65,623 stars, last commit 18 December 2026.
 
 ChatGPT Plus costs $20 a month on its own pricing page, read 7 December 2026. We've reviewed 3 repos that replace it.
 

@@ -1,6 +1,6 @@
 # Open-source alternatives to Runway
 
-FreeVideo is our top open-source alternative to Runway. Verdict: Test first. 6,393 stars, last commit 17 December 2026.
+FreeVideo is our top open-source alternative to Runway on GitHub. Verdict: Test first. 6,393 stars, last commit 17 December 2026.
 
 Runway costs $12 a month on its own pricing page, read 23 November 2026.
 

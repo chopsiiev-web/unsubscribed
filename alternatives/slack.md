@@ -1,6 +1,6 @@
 # Open-source alternatives to Slack
 
-Zulip is our top open-source alternative to Slack. Verdict: Ready to switch. 26,466 stars, last commit 18 December 2026.
+Zulip is our top open-source alternative to Slack on GitHub. Verdict: Ready to switch. 26,466 stars, last commit 18 December 2026.
 
 Slack costs $7.25 per user a month on its own pricing page, read 9 December 2026.
 

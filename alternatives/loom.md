@@ -1,6 +1,6 @@
 # Open-source alternatives to Loom
 
-Cap is our top open-source alternative to Loom. Verdict: Ready to switch. 26,755 stars, last commit 18 December 2026.
+Cap is our top open-source alternative to Loom on GitHub. Verdict: Ready to switch. 26,755 stars, last commit 18 December 2026.
 
 Loom costs $18 per user a month on its own pricing page, read 17 December 2026.
 

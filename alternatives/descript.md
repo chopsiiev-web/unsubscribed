@@ -1,6 +1,6 @@
 # Open-source alternatives to Descript
 
-HyperFrames is our top open-source alternative to Descript. Verdict: Test first. 109,821 stars, last commit 18 December 2026.
+HyperFrames is our top open-source alternative to Descript on GitHub. Verdict: Test first. 109,821 stars, last commit 18 December 2026.
 
 Descript costs $16 per user a month on its own pricing page, read 15 December 2026. We've reviewed 2 repos that replace it.
 

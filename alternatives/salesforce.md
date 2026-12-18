@@ -1,6 +1,6 @@
 # Open-source alternatives to Salesforce Sales Cloud
 
-Twenty is our top open-source alternative to Salesforce Sales Cloud. Verdict: Test first. 62,382 stars, last commit 18 December 2026.
+Twenty is our top open-source alternative to Salesforce Sales Cloud on GitHub. Verdict: Test first. 62,382 stars, last commit 18 December 2026.
 
 Salesforce Sales Cloud costs $25 per user a month on its own pricing page, read 3 December 2026. We've reviewed 2 repos that replace it.
 

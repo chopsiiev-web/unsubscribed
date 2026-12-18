@@ -1,6 +1,6 @@
 # Open-source alternatives to Teal
 
-Dossier is our top open-source alternative to Teal. Verdict: Test first. 6,013 stars, last commit 13 December 2026.
+Dossier is our top open-source alternative to Teal on GitHub. Verdict: Test first. 6,013 stars, last commit 13 December 2026.
 
 Teal costs $29 a month on its own pricing page, read 12 December 2026.
 

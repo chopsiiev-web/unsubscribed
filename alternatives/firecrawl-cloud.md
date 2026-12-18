@@ -1,6 +1,6 @@
 # Open-source alternatives to Firecrawl Cloud
 
-Firecrawl is our top open-source alternative to Firecrawl Cloud. Verdict: Test first. 221,543 stars, last commit 17 December 2026.
+Firecrawl is our top open-source alternative to Firecrawl Cloud on GitHub. Verdict: Test first. 221,543 stars, last commit 17 December 2026.
 
 Firecrawl Cloud costs $16 a month on its own pricing page, read 13 December 2026. We've reviewed 2 repos that replace it.
 

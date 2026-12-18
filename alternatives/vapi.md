@@ -1,6 +1,6 @@
 # Open-source alternatives to Vapi
 
-Dograh is our top open-source alternative to Vapi. Verdict: Test first. 6,426 stars, last commit 17 December 2026.
+Dograh is our top open-source alternative to Vapi on GitHub. Verdict: Test first. 6,426 stars, last commit 17 December 2026.
 
 Vapi costs $29 a month on its own pricing page, read 17 November 2026.
 
