@@ -1,15 +1,15 @@
 # Open-source alternatives to Snyk
 
-Trivy is our top open-source alternative to Snyk on GitHub. Verdict: Ready to switch. 40,941 stars, last commit 18 December 2026.
+Trivy is our top open-source alternative to Snyk on GitHub. Verdict: Ready to switch. 41,181 stars, last commit 18 December 2026.
 
 Snyk costs $25 a month on its own pricing page, read 17 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Snyk](https://snyk.io/plans/) | $25 a month | — | — | — | — | — | — |
-| [Trivy](https://github.com/aquasecurity/trivy) | No licence fee | Apache-2.0 | Command line | 40,941 | 588 | 18 December 2026 | Ready to switch |
+| [Trivy](https://github.com/aquasecurity/trivy) | No licence fee | Apache-2.0 | Command line | 41,181 | 588 | 18 December 2026 | Ready to switch |
 
-Price from Snyk's own pricing page. Repo numbers from GitHub, refreshed 18 December 2026.
+Price from Snyk's own pricing page. Repo numbers from GitHub, refreshed 19 December 2026.
 
 ## Questions people ask
 

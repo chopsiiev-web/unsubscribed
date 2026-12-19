@@ -1,15 +1,15 @@
 # Open-source alternatives to Devin
 
-mini-swe-agent is our top open-source alternative to Devin on GitHub. Verdict: Test first. 10,673 stars, last commit 18 December 2026.
+mini-swe-agent is our top open-source alternative to Devin on GitHub. Verdict: Test first. 10,690 stars, last commit 18 December 2026.
 
 Devin costs $80 a month on its own pricing page, read 4 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Devin](https://devin.ai/pricing) | $80 a month | — | — | — | — | — | — |
-| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | No licence fee | MIT | Command line | 10,673 | 39 | 18 December 2026 | Test first |
+| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | No licence fee | MIT | Command line | 10,690 | 47 | 18 December 2026 | Test first |
 
-Price from Devin's own pricing page. Repo numbers from GitHub, refreshed 18 December 2026.
+Price from Devin's own pricing page. Repo numbers from GitHub, refreshed 19 December 2026.
 
 ## Questions people ask
 

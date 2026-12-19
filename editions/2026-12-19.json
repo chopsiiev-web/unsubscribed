@@ -1,0 +1,171 @@
+[
+ {
+  "title": "Anarlog",
+  "intro": "A desktop app for people who use Granola that takes AI notes in your meetings, and no bot joins the call.",
+  "kind": "cancel",
+  "body": "Granola's Business plan is $14 per user a month. Anarlog listens to your device audio and keeps the notes in a local SQLite database on your own machine. The description says it's bring your own key, so you pay the AI bill yourself. The Windows and Linux builds are still in beta. It has 51 contributors and the last commit was today. It got 9 forks today, and a normal day is about 2.",
+  "verdict": "If you're on a recent Mac and don't mind dealing with your own API key, you can cancel Granola.",
+  "other_side": "Keep paying if your team works on Windows or Linux and can't run on something still in beta.",
+  "facts": {
+   "repo": "fastrepl/anarlog",
+   "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "language": "Rust",
+   "stars": 10747,
+   "starsSince": 24,
+   "created": "2024-12-09",
+   "last_commit": "2026-12-19",
+   "license": "MIT",
+   "contributors": 51,
+   "commits": 10749,
+   "days_old": 740,
+   "days_since_commit": 0,
+   "issues_ever": 963,
+   "stars_per_issue": 11,
+   "replaces": "Granola",
+   "plan": "Business",
+   "price": "$14",
+   "per": "user per month",
+   "price_quote": "### $14 per user per month",
+   "pricing_url": "https://www.granola.ai/pricing",
+   "readme_excerpt": "     anarlog    The local-first, open-source AI notepad for meetings.      Website  &nbsp;•&nbsp;  Download  &nbsp;•&nbsp;  Docs  &nbsp;•&nbsp;  EU &amp; GDPR  &nbsp;•&nbsp;  Security  &nbsp;•&nbsp;  Discord  &nbsp;•&nbsp;  r/anarlog  &nbsp;•&nbsp;  @anarlogapp                              anarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database. On macOS 15 or later: ```bash brew install --cask anarlog ``` Windows and Linux builds (beta) and the macOS DMG are on [anarlog.so/download](https://anarlog.so/download). Every option is under [Install](#install).    ## Install | Platform | How to install | Status | | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ------ | | macOS 15 or later (Apple Silicon or Intel) | `brew install --cask anarlog`, or the DMG from [anarlog.so/download](https://anarlog.so/download) | | | Linux: Debian, Ubuntu | Signed APT repository, [commands below](#apt-repository-debian-and-ubuntu) | Beta | | Linux: AppImage, `.deb`, Arch Linux PKGBUILD | [anarlog.so/download](https://anarlog.so/download) and the [desktop installation guide](https://docs.anarlog.so/desktop-installation) | Beta | | Windows x64 | Installer or Microsoft Store from [anarlog.so/",
+   "url": "https://github.com/fastrepl/anarlog",
+   "strongest_verdict": "cancel",
+   "stars_today": 24,
+   "stars_average_day": 15,
+   "forks_today": 9,
+   "forks_average_day_before": 1.8,
+   "commits_last_12_weeks": 1090,
+   "commits_last_full_week": 234,
+   "issues_opened_last_days": 0,
+   "issue_window_days": 11,
+   "price_team_of_10": 140.0
+  },
+  "tags": {
+   "domain": "Notes & knowledge",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    73.0
+   ],
+   [
+    "TypeScript",
+    10.8
+   ],
+   [
+    "PLpgSQL",
+    5.8
+   ],
+   [
+    "MDX",
+    4.0
+   ],
+   [
+    "JavaScript",
+    2.8
+   ],
+   [
+    "Swift",
+    1.5
+   ]
+  ],
+  "image": {
+   "src": "img/fastrepl__anarlog.jpg",
+   "from": "https://raw.githubusercontent.com/fastrepl/anarlog/HEAD/assets/readme/anarlog-2.0-demo.gif",
+   "w": 1400,
+   "h": 923
+  }
+ },
+ {
+  "title": "Kilo Code",
+  "intro": "An AI coding agent that runs in the editor and lets the developer pick which models it uses. It's open source.",
+  "kind": "cancel",
+  "body": "Copilot Pro costs $10 per user a month. Kilo installs as an extension, and the README says you can switch models in the middle of a task. You pay the model provider's rate for whatever you use, and according to the README they add nothing on top of that. Somebody pushed a commit today.",
+  "verdict": "Cancel Copilot if you want to pick your own models and you're fine with a bill that depends on how much you use it.",
+  "other_side": "Keep paying if you want one fixed price however much you code.",
+  "facts": {
+   "repo": "Kilo-Org/kilocode",
+   "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
+   "language": "TypeScript",
+   "stars": 28342,
+   "starsSince": 11,
+   "created": "2025-03-10",
+   "last_commit": "2026-12-19",
+   "license": "MIT",
+   "contributors": 1279,
+   "commits": 35032,
+   "days_old": 649,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 28,
+   "replaces": "GitHub Copilot",
+   "plan": "Pro",
+   "price": "$10",
+   "per": "user per month",
+   "price_quote": "$10 USD per user / month",
+   "pricing_url": "https://github.com/features/copilot/plans",
+   "readme_excerpt": "# Important: `main` is not accepting new features All new feature pull requests must target the `v2` branch. Bug fixes for the current release may still go to `main`.   English |  简体中文  |  繁體中文  |  한국어  |  Deutsch  |  Español  |  Français  |  Italiano  |  Dansk  |  日本語  |  Polski  |  Русский  |  Bosanski  |  العربية  |  Norsk  |  Português (Brasil)  |  ไทย  |  Türkçe  |  Українська  |  বাংলা  |  Ελληνικά  |  Tiếng Việt             The open source coding agent for building with AI in VS Code, JetBrains, or the CLI.                                --- Kilo Code is an AI coding agent that meets you everywhere you work: [VS Code](https://kilo.ai/landing/vs-code), [JetBrains](https://kilo.ai/features/jetbrains-native), and the [CLI](https://kilo.ai/cli). It's open source with open pricing. You pick from 500+ models, switch between them mid-task, and pay the model provider's rate with zero markup. No API keys required to start. ### Installation Pick where you want to run Kilo.     VS Code     Install the [Kilo Code extension](vscode:extension/kilocode.kilo-code) directly, or grab it from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=kilocode.Kilo-Code). Create an account and you'll have access to 500+ models including GPT-6 Astra, Claude Fable 5.1, Gemini 3.8 Flash, Grok 4.6, and DeepSeek V4.1 Flash, all at provider pricing.       CLI     ```bash # npm npm install -g @kilocode/cli # curl curl -fsSL https://kilo.ai/cli/install | bash # pnpm pnpm add -g",
+   "url": "https://github.com/Kilo-Org/kilocode",
+   "strongest_verdict": "cancel",
+   "stars_today": 11,
+   "stars_average_day": 44,
+   "forks_today": 2,
+   "forks_average_day_before": 4.5,
+   "commits_last_12_weeks": 2461,
+   "commits_last_full_week": 48,
+   "issues_opened_last_days": 110,
+   "issue_window_days": 14,
+   "owner_public_repos": 37,
+   "owner_stars_all_repos": 29078,
+   "owner_other_top_repos": [
+    [
+     "kilo-marketplace",
+     224
+    ],
+    [
+     "kilo",
+     200
+    ]
+   ],
+   "price_team_of_10": 100.0
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    76.4
+   ],
+   [
+    "Kotlin",
+    21.0
+   ],
+   [
+    "CSS",
+    2.2
+   ],
+   [
+    "JavaScript",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/kilo-org__kilocode.jpg",
+   "from": "https://github.com/user-attachments/assets/0536ca59-ed81-4512-9e05-d186187a1b52",
+   "w": 1400,
+   "h": 820
+  }
+ }
+]

@@ -23,9 +23,11 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/elevenlabs.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/evernote.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/firecrawl-cloud.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/fivetran.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/github-copilot.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/google-photos.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/google-workspace.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/grammarly.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/granola.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/jetbrains-datagrip.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/kommo.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/langsmith.html
@@ -79,3 +81,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-13.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-15.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-17.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-18.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-19.html
