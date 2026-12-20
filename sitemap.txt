@@ -41,8 +41,11 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/notion.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/odoo.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/opusclip.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/portainer.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/postman.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/runway.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/salesforce.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/scribe.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/sketchup.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/slack.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/snyk.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/supabase.html
@@ -82,3 +85,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-15.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-17.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-18.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-19.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-20.html

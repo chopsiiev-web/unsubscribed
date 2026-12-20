@@ -1,0 +1,446 @@
+[
+ {
+  "title": "OpenCode",
+  "intro": "An open source AI coding agent for developers that runs in the terminal, and there's a desktop app too.",
+  "kind": "try",
+  "body": "Claude Code Pro is $20 a month, a bit less if you pay for the year. OpenCode installs with one curl line, or with whatever package manager you already use. It has 1,122 contributors and someone committed to it today. You run it and update it yourself, and if something breaks you sort it out on your own. The README excerpt doesn't say what powers it, and the desktop app is still marked beta.",
+  "verdict": "Use OpenCode next to Claude Code for a few weeks before you cancel anything. The project is clearly alive and a lot of people are behind it.",
+  "other_side": "Keep paying if you want one subscription that covers everything and you don't want to set anything up.",
+  "facts": {
+   "repo": "anomalyco/opencode",
+   "description": "The open source coding agent.",
+   "language": "Rust",
+   "stars": 234620,
+   "starsSince": 345,
+   "created": "2025-04-30",
+   "last_commit": "2026-12-20",
+   "license": "MIT",
+   "contributors": 1122,
+   "commits": 31305,
+   "days_old": 599,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 235,
+   "replaces": "Claude Code",
+   "plan": "Pro",
+   "price": "$17",
+   "per": "month",
+   "price_quote": "$17 Per month with annual subscription discount ($200 billed up front). $20 if billed monthly.",
+   "pricing_url": "https://www.anthropic.com/pricing",
+   "readme_excerpt": "                   The open source AI coding agent.                     English  |  简体中文  |  繁體中文  |  한국어  |  Deutsch  |  Español  |  Français  |  Italiano  |  Dansk  |  日本語  |  Polski  |  Русский  |  Bosanski  |  العربية  |  Norsk  |  Português (Brasil)  |  ไทย  |  Türkçe  |  Українська  |  বাংলা  |  Ελληνικά  |  Tiếng Việt    [ ](https://opencode.ai) --- ### Installation ```bash # YOLO curl -fsSL https://opencode.ai/v2/install | bash # Package managers npm i -g @opencode/cli@latest # or bun/pnpm/yarn brew install anomalyco/tap/opencode-v2 # macOS and Linux (recommended, always up to date) brew install opencode # macOS and Linux (official brew formula, updated less) sudo pacman -S opencode # Arch Linux (Stable) paru -S opencode-beta # Arch Linux (Latest from AUR) mise use -g opencode # Any OS nix run github:anomalyco/opencode # Nix ``` > [!TIP] > Remove versions older than 0.1.x before installing. ### Desktop App (BETA) OpenCode is also available as a desktop application. Download it from [opencode.ai/download](https://opencode.ai/download). | Platform | Download | | --------------------- | ---------------------------------- | | macOS (Apple Silicon) | `opencode-desktop-mac-arm64.dmg` | | macOS (Intel) | `opencode-desktop-mac-x64.dmg` | | Windows | `opencode-desktop-win-x64.exe` | | Linux | `.deb`, `.rpm`, or `.AppImage` | ```bash # macOS (Homebrew) brew install --cask opencode-desktop ``` To build OpenCode (Rune) from source or try `dev` desktop builds, see [`packages/deskt",
+   "url": "https://github.com/anomalyco/opencode",
+   "strongest_verdict": "cancel",
+   "stars_today": 345,
+   "stars_average_day": 392,
+   "forks_today": 34,
+   "forks_average_day_before": 65.9,
+   "commits_last_12_weeks": 7895,
+   "commits_last_full_week": 1570,
+   "issues_opened_last_days": 39,
+   "issue_window_days": 1,
+   "owner_public_repos": 99,
+   "owner_stars_all_repos": 344723,
+   "owner_other_top_repos": [
+    [
+     "sst",
+     26504
+    ],
+    [
+     "opentui",
+     14178
+    ],
+    [
+     "rune",
+     13135
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Command line",
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    74.1
+   ],
+   [
+    "Rust",
+    14.0
+   ],
+   [
+    "MDX",
+    8.9
+   ],
+   [
+    "CSS",
+    2.5
+   ],
+   [
+    "Luau",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/anomalyco__opencode.jpg",
+   "from": "https://raw.githubusercontent.com/anomalyco/opencode/HEAD/services/site/public/v1/docs/assets/lander/screenshot.png",
+   "w": 1400,
+   "h": 1142
+  }
+ },
+ {
+  "title": "Mimik",
+  "intro": "A browser extension and desktop app that records your clicks and makes a how-to guide out of them, for people who write docs.",
+  "kind": "try",
+  "body": "Mimik got 176 stars today. On a normal day it gets about 10.\n\nThere's no account to make, and the README says nothing gets sent to the cloud. It works without the AI descriptions and the voice narration if you don't want them.\n\nScribe Pro Team is $13 a seat each month. With Mimik you install it and keep it running yourself, and if an export breaks there's nobody to call. The last commit was two days ago.",
+  "verdict": "Make your next few guides in both Mimik and Scribe, and only cancel the seats after that.",
+  "other_side": "Keep paying if your team needs someone to call when a guide won't export.",
+  "facts": {
+   "repo": "westpoint-io/mimik",
+   "description": "🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖",
+   "language": "TypeScript",
+   "stars": 2748,
+   "starsSince": 176,
+   "created": "2026-03-20",
+   "last_commit": "2026-12-18",
+   "license": "MIT",
+   "contributors": 13,
+   "commits": 1209,
+   "days_old": 275,
+   "days_since_commit": 2,
+   "issues_ever": 54,
+   "stars_per_issue": 51,
+   "replaces": "Scribe",
+   "plan": "Pro Team",
+   "price": "$13",
+   "per": "user per month",
+   "price_quote": "$17 $13 per seat per month Starts at 5 seats",
+   "pricing_url": "https://scribehow.com/pricing",
+   "readme_excerpt": "      # Mimik **English** · [Deutsch](.github/readme/README.de.md) · [Español](.github/readme/README.es.md) · [Français](.github/readme/README.fr.md) · [日本語](.github/readme/README.ja.md) · [한국어](.github/readme/README.ko.md) · [Português (BR)](.github/readme/README.pt-BR.md) · [Русский](.github/readme/README.ru.md) · [简体中文](.github/readme/README.zh-CN.md) · [繁體中文](.github/readme/README.zh-TW.md) **Auto-capture any workflow into a step-by-step guide, in your browser or on your desktop. No account, no cloud, no tracking.** Click record, do the thing, get a polished guide with annotated screenshots. Narrate it as you go, edit it after, then replay or export.   [![License][license-shield]][license-link] [![Manifest V3][mv3-shield]][mv3-link] [![100% Local][local-shield]][local-link] [![No Account][no-account-shield]][no-account-link] [![Desktop][desktop-shield]][desktop-link]   [![Stars][star-shield]][star-link] [![Contributors][contributors-shield]][contributors-link] ![Last Commit][last-commit-shield] [![Issues][issues-shield]][issues-link]       Table of contents   #### TOC - [📺 Demo](#-demo) - [👋 Getting Started](#-getting-started) - [✨ Features](#-features) - [🔒 Smart blur](#-smart-blur) - [🧠 AI descriptions (optional)](#-ai-descriptions-optional) - [▶️ Guide Me replay](#️-guide-me-replay) - [🎙️ Voice narration (optional)](#️-voice-narration-optional) - [✏️ Guide editor](#️-guide-editor) - [🔊 Video voice-over (optional)](#-video-voice-over-optional) - [📤 Multi-format export](",
+   "url": "https://github.com/westpoint-io/mimik",
+   "strongest_verdict": "try",
+   "stars_today": 176,
+   "stars_average_day": 10,
+   "forks_today": 4,
+   "forks_average_day_before": 2.2,
+   "commits_last_12_weeks": 311,
+   "commits_last_full_week": 5,
+   "issues_opened_last_days": 9,
+   "issue_window_days": 30,
+   "owner_public_repos": 14,
+   "owner_stars_all_repos": 3833,
+   "owner_other_top_repos": [
+    [
+     "lazyrsync",
+     1021
+    ]
+   ],
+   "price_team_of_10": 130.0
+  },
+  "tags": {
+   "domain": "Docs & office",
+   "audience": "Just me",
+   "runs": [
+    "Browser extension",
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    93.0
+   ],
+   [
+    "Rust",
+    4.3
+   ],
+   [
+    "JavaScript",
+    1.9
+   ],
+   [
+    "CSS",
+    0.6
+   ],
+   [
+    "HTML",
+    0.2
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Pascal Editor",
+  "intro": "An open-source editor for 3D building models that runs in the browser, for architects and construction teams.",
+  "kind": "try",
+  "body": "SketchUp Go is 10.75 USD a month per user, billed for the year. Pascal Editor does walls and roofs in the browser, and according to the README an AI agent can edit the same scenes. You host it yourself, on your own machine or in one container with SQLite, so if something breaks you're the one fixing it. The last commit was yesterday.",
+  "verdict": "If you model buildings and can run a container, try Pascal Editor next to SketchUp.",
+  "other_side": "Keep paying if you want someone else to fix it when it breaks.",
+  "facts": {
+   "repo": "pascalorg/editor",
+   "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+   "language": "TypeScript",
+   "stars": 26410,
+   "starsSince": 51,
+   "created": "2025-10-16",
+   "last_commit": "2026-12-19",
+   "license": "MIT",
+   "contributors": 63,
+   "commits": 2347,
+   "days_old": 430,
+   "days_since_commit": 1,
+   "issues_ever": 142,
+   "stars_per_issue": 186,
+   "replaces": "SketchUp",
+   "plan": "Go",
+   "price": "10.75 USD",
+   "per": "user per month",
+   "price_quote": "Go Annual 10.75 USD per month / per user / billed annually",
+   "pricing_url": "https://www.sketchup.com/en/plans-and-pricing",
+   "readme_excerpt": "# Pascal Editor — open-source 3D architecture software for AECO Create and edit 3D building models in your browser, run Pascal locally with its CLI, or connect AI agents through the Model Context Protocol (MCP). Pascal Editor is a local-first, MIT-licensed building editor for architecture, engineering, construction, and operations (AECO) work. Model sites, buildings, levels, walls, slabs, roofs, openings, rooms, and furniture; bring 3D scans in as reference layers for scan-to-BIM workflows and model editable building elements over them; and let an agent read, edit, validate, and save the same scenes. Built with React Three Fiber and WebGPU. [ ](LICENSE) [ ](https://www.npmjs.com/package/@pascal-app/core) [ ](https://www.npmjs.com/package/@pascal-app/viewer) [ ](https://www.npmjs.com/package/@pascal-app/cli) [ ](https://discord.gg/XRKsDcpqgS) [ ](https://x.com/pascal) https://github.com/user-attachments/assets/063c0891-9ae5-4173-bd08-a101d9c3352b ## Start here - **Run the editor locally** — `npx @pascal-app/cli editor`. See [Run the editor locally](#run-the-editor-locally). - **Self-host it** — one container with SQLite storage. See [Self-host it](#self-host-it). - **Embed the packages** — use the viewer or full editor in your React app. See [Use the published packages](#use-the-published-packages). - **Connect an AI agent** — Claude Code, Cursor, Codex, or any MCP client. See [Connect an AI agent (MCP)](#connect-an-ai-agent-mcp). ## Connect an AI agent (MCP) MCP is an open pr",
+   "url": "https://github.com/pascalorg/editor",
+   "strongest_verdict": "cancel",
+   "stars_today": 51,
+   "stars_average_day": 61,
+   "forks_today": 2,
+   "forks_average_day_before": 4.6,
+   "commits_last_12_weeks": 511,
+   "commits_last_full_week": 18,
+   "issues_opened_last_days": 6,
+   "issue_window_days": 30,
+   "owner_public_repos": 15,
+   "owner_stars_all_repos": 26688,
+   "owner_other_top_repos": [
+    [
+     "skills",
+     105
+    ]
+   ],
+   "price_team_of_10": 107.5
+  },
+  "tags": {
+   "domain": "Design & images",
+   "audience": "Small team",
+   "runs": [
+    "Command line",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    99.9
+   ]
+  ],
+  "image": {
+   "src": "img/pascalorg__editor.jpg",
+   "from": "https://raw.githubusercontent.com/pascalorg/editor/HEAD/docs/media/next-demo/exploded.gif",
+   "w": 1400,
+   "h": 939
+  }
+ },
+ {
+  "title": "Hoppscotch",
+  "intro": "An open-source app to build and test API requests, for developers who use Postman.",
+  "kind": "cancel",
+  "body": "Postman's Solo plan is $9 a month if you pay for the year. Hoppscotch is a light app for sending API requests, which is the main thing Postman is for. Its description says it works offline and you can run it on your own servers. The repo is still active. There's no support for the self-hosted version and you have to keep it running yourself.",
+  "verdict": "If you mostly send requests and test endpoints, you can cancel Postman Solo. Hoppscotch has a long enough track record to handle that.",
+  "other_side": "Keep paying if you don't want to run your own API tool on a server and fix it when it breaks.",
+  "facts": {
+   "repo": "hoppscotch/hoppscotch",
+   "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
+   "language": "TypeScript",
+   "stars": 81176,
+   "starsSince": 11,
+   "created": "2019-08-21",
+   "last_commit": "2026-12-14",
+   "license": "MIT",
+   "contributors": 357,
+   "commits": 6220,
+   "days_old": 2678,
+   "days_since_commit": 6,
+   "issues_ever": 1000,
+   "stars_per_issue": 81,
+   "replaces": "Postman",
+   "plan": "Solo",
+   "price": "$9",
+   "per": "month",
+   "price_quote": "Solo $9 per month (billed annually)",
+   "pricing_url": "https://www.postman.com/pricing/",
+   "readme_excerpt": "            Hoppscotch       Open Source API Development Ecosystem     [ ](CODE_OF_CONDUCT.md) [ ](https://hoppscotch.io) [ ](https://github.com/hoppscotch/hoppscotch/actions) [ ](https://x.com/share?text=%F0%9F%91%BD%20Hoppscotch%20%E2%80%A2%20Open%20source%20API%20development%20ecosystem%20-%20Helps%20you%20create%20requests%20faster,%20saving%20precious%20time%20on%20development.&url=https://hoppscotch.io&hashtags=hoppscotch&via=hoppscotch_io)       Built with ❤︎ by   contributors                             _We highly recommend you take a look at the [**Hoppscotch Documentation**](https://docs.hoppscotch.io) to learn more about the app._ #### **Support** [ ](https://hoppscotch.io/discord) [ ](https://hoppscotch.io/telegram) [ ](https://github.com/hoppscotch/hoppscotch/discussions) ### **Features** ❤️ **Lightweight:** Crafted with minimalistic UI design. ⚡️ **Fast:** Send requests and get responses in real time. 🗄️ **HTTP Methods:** Request methods define the type of action you are requesting to be performed. - `GET` - Requests retrieve resource information - `POST` - The server creates a new entry in a database - `PUT` - Updates an existing resource - `PATCH` - Very similar to `PUT` but makes a partial update on a resource - `DELETE` - Deletes resource or related component - `HEAD` - Retrieve response headers identical to those of a GET request, but without the response body. - `CONNECT` - Establishes a tunnel to the server identified by the target resource - `OPTIONS` - ",
+   "url": "https://github.com/hoppscotch/hoppscotch",
+   "strongest_verdict": "cancel",
+   "stars_today": 11,
+   "stars_average_day": 30,
+   "forks_today": 2,
+   "forks_average_day_before": 4.2,
+   "commits_last_12_weeks": 22,
+   "commits_last_full_week": 0,
+   "issues_opened_last_days": 23,
+   "issue_window_days": 30,
+   "owner_public_repos": 15,
+   "owner_stars_all_repos": 82554,
+   "owner_other_top_repos": [
+    [
+     "proxyscotch",
+     428
+    ],
+    [
+     "hoppscotch-extension",
+     295
+    ],
+    [
+     "hopp-cli",
+     179
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Developer tools",
+   "audience": "Small team",
+   "runs": [
+    "Desktop app",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    67.8
+   ],
+   [
+    "Vue",
+    23.2
+   ],
+   [
+    "Rust",
+    4.5
+   ],
+   [
+    "JavaScript",
+    3.2
+   ],
+   [
+    "SCSS",
+    0.4
+   ],
+   [
+    "Handlebars",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/hoppscotch__hoppscotch.jpg",
+   "from": "https://raw.githubusercontent.com/hoppscotch/hoppscotch/HEAD/packages/hoppscotch-common/public/images/banner-dark.png",
+   "w": 1400,
+   "h": 875
+  }
+ },
+ {
+  "title": "Rocket.Chat",
+  "intro": "It's an open-source team chat that you install on your own server, and all the messages stay there.",
+  "kind": "cancel",
+  "body": "Rocket.Chat is a Slack replacement you can host on your own server. The README says it can also run in the cloud or air-gapped. It's actively maintained, and someone pushed a commit today. Slack Pro costs $7.25 a user a month if you pay yearly, and a bigger team pays more. With Rocket.Chat somebody on the team has to keep it updated and fix it when it goes down.",
+  "verdict": "Cancel Slack if your team wants its chat on its own server and someone there can keep it running.",
+  "other_side": "Keep paying if nobody on your team wants to look after a chat server.",
+  "facts": {
+   "repo": "RocketChat/Rocket.Chat",
+   "description": "Open-source, secure collaboration for defense and government.",
+   "language": "TypeScript",
+   "stars": 46683,
+   "starsSince": 37,
+   "created": "2015-05-19",
+   "last_commit": "2026-12-20",
+   "license": "NOASSERTION",
+   "contributors": 1114,
+   "commits": 31396,
+   "days_old": 4233,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 47,
+   "replaces": "Slack",
+   "plan": "Pro",
+   "price": "$7.25",
+   "per": "user per month",
+   "price_quote": "$7.25 USD per user / month, when paying annually",
+   "pricing_url": "https://slack.com/pricing",
+   "readme_excerpt": "        The ultimate secure open-source solution for team communications               [Rocket.Chat](https://rocket.chat) is an open-source, secure, fully customizable communications platform developed in TypeScript for organizations with high standards of data protection. We are the ultimate solution for team communications, enabling real-time conversations between colleagues, with other companies, and with your customers or citizens, regardless of how they connect with you. The result is an increase in productivity and user satisfaction rates. Every day, tens of millions of users in over 150 countries and in organizations such as Deutsche Bahn, The US Navy, and Credit Suisse trust Rocket.Chat to keep their communications completely private and secure. # 🚀 Platform overview Rocket.Chat provides endless possibilities. Here’s an overview of the features you benefit from: - [**Deployment and workspace management**](https://docs.rocket.chat/docs/deploy-rocketchat): Flexible and reliable self-hosted, cloud, and air-gapped deployment options with scalable architecture and performance monitoring. - [**Security and sovereignty**](https://docs.rocket.chat/docs/secure-rocketchat): Rocket.Chat is secure by design, with features such as identity management, end-to-end encryption, and role and attribute-based access control. - [**Team collaboration**](https://docs.rocket.chat/docs/collaborate-using-rocketchat): Unified collaboration experience for asynchronous and real-time communication",
+   "url": "https://github.com/RocketChat/Rocket.Chat",
+   "strongest_verdict": "cancel",
+   "stars_today": 37,
+   "stars_average_day": 11,
+   "forks_today": 2,
+   "forks_average_day_before": 8.6,
+   "commits_last_12_weeks": 1394,
+   "commits_last_full_week": 127,
+   "issues_opened_last_days": 81,
+   "issue_window_days": 18,
+   "owner_public_repos": 242,
+   "owner_stars_all_repos": 57562,
+   "owner_other_top_repos": [
+    [
+     "Rocket.Chat.ReactNative",
+     2429
+    ],
+    [
+     "Rocket.Chat.Electron",
+     1705
+    ],
+    [
+     "Rocket.Chat.iOS",
+     1036
+    ]
+   ],
+   "price_team_of_10": 72.5
+  },
+  "tags": {
+   "domain": "Team chat",
+   "audience": "Company",
+   "runs": [
+    "Your own server",
+    "Mobile app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    97.2
+   ],
+   [
+    "JavaScript",
+    0.9
+   ],
+   [
+    "Rust",
+    0.7
+   ],
+   [
+    "HTML",
+    0.6
+   ],
+   [
+    "SCSS",
+    0.4
+   ],
+   [
+    "Shell",
+    0.1
+   ]
+  ],
+  "image": {
+   "src": "img/rocketchat__rocket.chat.jpg",
+   "from": "https://global-uploads.webflow.com/611a19b9853b7414a0f6b3f6/6319c72bbd8af5c8c22efab6_heroImage.webp",
+   "w": 1400,
+   "h": 1063
+  }
+ }
+]

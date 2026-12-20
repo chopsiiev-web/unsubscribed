@@ -1,15 +1,15 @@
 # Open-source alternatives to DocuSign eSignature
 
-SignuDoc is our top open-source alternative to DocuSign eSignature. Verdict: Ready to switch. 4,320 stars, last commit 8 December 2026.
+SignuDoc is our top open-source alternative to DocuSign eSignature. Verdict: Ready to switch. 4,348 stars, last commit 8 December 2026.
 
 DocuSign eSignature costs 9 € a month on its own pricing page, read 2 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [DocuSign eSignature](https://www.docusign.com/products-and-pricing) | 9 € a month | — | — | — | — | — | — |
-| [SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) | No licence fee | MIT | Your own server | 4,320 | 28 | 8 December 2026 | Ready to switch |
+| [SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) | No licence fee | MIT | Your own server | 4,348 | 28 | 8 December 2026 | Ready to switch |
 
-Price from DocuSign eSignature's own pricing page. Repo numbers from GitHub, refreshed 19 December 2026.
+Price from DocuSign eSignature's own pricing page. Repo numbers from GitHub, refreshed 20 December 2026.
 
 ## Questions people ask
 
