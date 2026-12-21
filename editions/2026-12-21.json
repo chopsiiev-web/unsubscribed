@@ -1,0 +1,410 @@
+[
+ {
+  "title": "Flowsint",
+  "intro": "An open-source tool for security analysts and investigators who want to lay out what they find in OSINT as a graph they can see.",
+  "kind": "try",
+  "body": "Maltego's Entry Standard plan costs €3000 a year. Flowsint is open source and lets you run an investigation as a graph you can explore visually.\n\nYou host it yourself with Docker and Make. On Windows you have to put two secret keys in the .env file first.\n\nThe README still says it's in early development, so for live casework it makes sense to keep Maltego for now. 25 people have worked on it and the last commit was 9 days ago.",
+  "verdict": "Run Flowsint next to Maltego on a side case first, and only then cancel the yearly plan.",
+  "other_side": "Keep paying if your casework can't wait on a tool that still says it's in early development.",
+  "facts": {
+   "repo": "flowsint/flowsint",
+   "description": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
+   "language": "TypeScript",
+   "stars": 10419,
+   "starsSince": 13,
+   "created": "2025-01-31",
+   "last_commit": "2026-12-12",
+   "license": "Apache-2.0",
+   "contributors": 25,
+   "commits": 1002,
+   "days_old": 689,
+   "days_since_commit": 9,
+   "issues_ever": 105,
+   "stars_per_issue": 99,
+   "replaces": "Maltego",
+   "plan": "Entry Standard",
+   "price": "€3000",
+   "per": "year",
+   "price_quote": "Plan variant: €3000 / year **Entry Standard**",
+   "pricing_url": "https://www.maltego.com/pricing/",
+   "readme_excerpt": "# Flowsint [ ](./LICENSE) [ ](./ETHICS.md) [ ](https://www.buymeacoffee.com/dextmorgn) [ ](https://ko-fi.com/P5P01W3GPJ) [ ](https://discord.gg/aST9HMQr) Flowsint is an open-source OSINT graph exploration tool designed for ethical investigation, transparency, and verification. **Ethics:** Please read [ETHICS.md](./ETHICS.md) for responsible use guidelines.   https://github.com/user-attachments/assets/eaabfa81-d7b3-414d-8cf7-f69b4e37bab6 https://github.com/user-attachments/assets/7457d94a-cf1d-4a97-949f-f9b1d8d92644 https://github.com/user-attachments/assets/65c3f26e-7132-4853-be45-21b8933688bd ## Contributing Flowsint is still in early development and definetly needs the help of the community! Feel free to raise issues, propose features, etc. ## Get started Don't want to read ? Got it. Here's your install instructions: ### Linux / macOS #### 1. Install pre-requisites - Docker - Make #### 2. Run install command ```bash git clone https://github.com/flowsint/flowsint.git cd flowsint make prod ``` ### Windows No Make needed. Works in both **Command Prompt (cmd)** and **PowerShell**. #### 1. Install pre-requisites - [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/) (make sure it is **running** before the next step) - Git #### 2. Clone and set up environment files ```bat git clone https://github.com/flowsint/flowsint.git cd flowsint copy .env.example .env ``` Open `.env` and fill in `AUTH_SECRET` and `MASTER_VAULT_KEY_V1`. The file gives a command tha",
+   "url": "https://github.com/flowsint/flowsint",
+   "strongest_verdict": "cancel",
+   "stars_today": 13,
+   "stars_average_day": 15,
+   "forks_today": 1,
+   "forks_average_day_before": 1.5,
+   "commits_last_12_weeks": 24,
+   "commits_last_full_week": 0,
+   "issues_opened_last_days": 4,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "Security & privacy",
+   "audience": "Small team",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    52.2
+   ],
+   [
+    "Python",
+    45.4
+   ],
+   [
+    "CSS",
+    1.2
+   ],
+   [
+    "JavaScript",
+    0.5
+   ],
+   [
+    "Makefile",
+    0.3
+   ],
+   [
+    "Cypher",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/flowsint__flowsint.jpg",
+   "from": "https://github.com/user-attachments/assets/01eb128e-bef4-486e-9276-c4da58f829ae",
+   "w": 1400,
+   "h": 874
+  }
+ },
+ {
+  "title": "Mistral Vibe",
+  "intro": "Mistral's coding agent is open source, and you run it in the terminal and let it change your code for you.",
+  "kind": "try",
+  "body": "Claude's Pro plan costs $20 a month. Vibe does the same kind of job from your terminal and it's made by the team behind mistral-inference. To sign in you need a Mistral account or an API key. The last commit was three days ago and people are still working on it. Mistral describes it as minimal.",
+  "verdict": "Try Vibe next to Claude Code first, and don't cancel anything yet.",
+  "other_side": "Keep paying if Claude Code already does all you need.",
+  "facts": {
+   "repo": "mistralai/mistral-vibe",
+   "description": "Minimal CLI coding agent by Mistral",
+   "language": "Python",
+   "stars": 5690,
+   "starsSince": 10,
+   "created": "2025-12-08",
+   "last_commit": "2026-12-18",
+   "license": "Apache-2.0",
+   "contributors": 15,
+   "commits": 117,
+   "days_old": 378,
+   "days_since_commit": 3,
+   "issues_ever": 1000,
+   "stars_per_issue": 6,
+   "replaces": "Claude Code",
+   "plan": "Pro",
+   "price": "$17",
+   "per": "month",
+   "price_quote": "$17 Per month with annual subscription discount ($200 billed up front). $20 if billed monthly.",
+   "pricing_url": "https://claude.com/pricing",
+   "readme_excerpt": "# Mistral Vibe [ ](https://pypi.org/project/mistral-vibe) [ ](https://www.python.org/downloads/release/python-3120/) [ ](https://github.com/mistralai/mistral-vibe/actions/workflows/ci.yml) [ ](https://github.com/mistralai/mistral-vibe/blob/main/LICENSE) ``` ██████████████████░░ ██████████████████░░ ████ ██████ ████░░ ████ ██ ████░░ ████ ████░░ ████ ██ ██ ████░░ ██ ██ ██░░ ██████████████████░░ ██████████████████░░ ``` Mistral Vibe is an open-source coding agent for your terminal. Describe what you want, and it reads your code, edits files and runs commands, asking before it does anything risky. **Read the [documentation](https://docs.mistral.ai/vibe/code/overview) to learn more.** ## Get started Install Vibe on macOS or Linux: ```bash curl -LsSf https://mistral.ai/vibe/install.sh | bash ``` On Windows, install [uv](https://docs.astral.sh/uv/) first: ```powershell powershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\" ``` Then, in a new terminal: ```powershell uv tool install --python 3.14 mistral-vibe ``` If you already use uv, `uv tool install --python 3.14 mistral-vibe` works on any platform. Once installed, run `vibe` in your project and sign in with your Mistral account or an API key. Type `/help` to see every command.    Install troubleshooting  If a new terminal says `vibe` is not found, run `uv tool update-shell` and open a new terminal. `--python 3.14` keeps uv off Python versions some of Vibe's dependencies don't ship wheels for yet, such a",
+   "url": "https://github.com/mistralai/mistral-vibe",
+   "strongest_verdict": "try",
+   "stars_today": 10,
+   "stars_average_day": 15,
+   "forks_today": 0,
+   "forks_average_day_before": 2.1,
+   "commits_last_12_weeks": 24,
+   "commits_last_full_week": 4,
+   "issues_opened_last_days": 364,
+   "issue_window_days": 30,
+   "owner_public_repos": 18,
+   "owner_stars_all_repos": 25584,
+   "owner_other_top_repos": [
+    [
+     "mistral-inference",
+     10825
+    ],
+    [
+     "mistral-finetune",
+     3089
+    ],
+    [
+     "cookbook",
+     2380
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    74.6
+   ],
+   [
+    "Rust",
+    25.2
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "jcode",
+  "intro": "A fast coding agent you run in your terminal, for developers who run many agents at once.",
+  "kind": "try",
+  "body": "Claude Code comes with Claude Pro at $20 a month. Paying for the year brings it down to $17. jcode is only the program around the model and you have to bring the model yourself, so you'd be paying a second bill on top. 66 people have worked on it and someone pushed a commit today. The README says you can connect it with an OpenAI API key or sign in with ChatGPT or Codex.",
+  "verdict": "If you already pay for model access somewhere else, jcode is worth trying next to Claude Code.",
+  "other_side": "Keep paying if you want one bill and don't want to set anything up.",
+  "facts": {
+   "repo": "1jehuang/jcode",
+   "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "language": "Rust",
+   "stars": 23241,
+   "starsSince": 180,
+   "created": "2026-01-05",
+   "last_commit": "2026-12-21",
+   "license": "MIT",
+   "contributors": 66,
+   "commits": 13990,
+   "days_old": 350,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 23,
+   "replaces": "Claude Code",
+   "plan": "Pro",
+   "price": "$17",
+   "per": "month",
+   "price_quote": "$17 Per month with annual subscription discount ($200 billed up front). $20 if billed monthly.",
+   "pricing_url": "https://claude.com/pricing",
+   "readme_excerpt": "                  # jcode    High-performance coding agents.   Run agents in parallel with one shared background process.   [ ](https://github.com/1jehuang/jcode/commits/master) [ ](https://github.com/1jehuang/jcode/stargazers) [ ](https://github.com/1jehuang/jcode/releases) [ ](https://discord.gg/nBe9vGyK9a) [ ](https://www.ycombinator.com/companies/jcode) [ ](https://x.com/1jehuang)             jcode performance demonstration (1x speed)             ## Installation   ```bash # macOS & Linux curl -fsSL https://jcode.sh/install | bash ``` **Windows:** Open PowerShell (not Git Bash) and run: ```powershell irm https://jcode.sh/install.ps1 | iex jcode ``` The installer picks x64 or ARM64 automatically. You can use your existing terminal. See [Windows setup and troubleshooting](docs/WINDOWS.md) if `jcode` is not found. Want to switch to prereleases (Linux x86_64) and live-update running sessions? Run: ```bash curl -fsSL https://jcode.sh/install | bash -s -- --prerelease ``` Already on a recent build? You can also run `jcode update --prerelease` (or `/update prerelease` inside jcode), and switch back anytime with `jcode update --stable` (or `/update stable`). See [Update channels](docs/UPDATE_CHANNELS.md) and [Linux self-dev prereleases](RELEASING.md#linux-self-dev-prereleases). **Video input:** Drop a clip into the terminal or run `jcode run --video clip.mp4 'What changes on screen?'`. GPT-6.3 Astra with an OpenAI API key can request frames and audio. A ChatGPT/Codex sign-in gets ",
+   "url": "https://github.com/1jehuang/jcode",
+   "strongest_verdict": "cancel",
+   "stars_today": 180,
+   "stars_average_day": 66,
+   "forks_today": 12,
+   "forks_average_day_before": 6.5,
+   "commits_last_12_weeks": 4161,
+   "commits_last_full_week": 711,
+   "issues_opened_last_days": 202,
+   "issue_window_days": 27,
+   "owner_public_repos": 45,
+   "owner_stars_all_repos": 25491,
+   "owner_other_top_repos": [
+    [
+     "mermaid-rs-renderer",
+     1849
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    92.7
+   ],
+   [
+    "Python",
+    4.5
+   ],
+   [
+    "Shell",
+    1.1
+   ],
+   [
+    "JavaScript",
+    0.9
+   ],
+   [
+    "TypeScript",
+    0.5
+   ],
+   [
+    "PowerShell",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/1jehuang__jcode.jpg",
+   "from": "https://github.com/1jehuang/jcode/releases/download/readme-assets/jcode-yc-launch.webp",
+   "w": 1400,
+   "h": 875
+  }
+ },
+ {
+  "title": "OpenHack",
+  "intro": "A local AI security scanner that reviews code and pentests web apps, for developers checking their own projects.",
+  "kind": "try",
+  "body": "Snyk Team starts at $25 a month, billed monthly. The README says every confirmed finding comes with a proof of concept you can run yourself. You have to bring your own AI provider and pay for it. That provider also sees the code excerpts it reviews. The repo got 511 stars today, a lot more than it usually gets, and the last commit was today as well. If it misses something there's nobody to call.",
+  "verdict": "Run OpenHack and Snyk on the same project and see what each one finds.",
+  "other_side": "Keep paying if your code can't be sent to an outside AI provider, or if you need a vendor who answers for the results.",
+  "facts": {
+   "repo": "openhackai/OpenHack",
+   "description": "The #1 Open Source Pentest Harness",
+   "language": "TypeScript",
+   "stars": 3374,
+   "starsSince": 511,
+   "created": "2026-05-23",
+   "last_commit": "2026-12-21",
+   "license": "AGPL-3.0",
+   "contributors": 4,
+   "commits": 172,
+   "days_old": 212,
+   "days_since_commit": 0,
+   "issues_ever": 25,
+   "stars_per_issue": 135,
+   "replaces": "Snyk",
+   "plan": "Team",
+   "price": "$25",
+   "per": "month",
+   "price_quote": "Starting at $25 / month billed monthly",
+   "pricing_url": "https://snyk.io/plans/",
+   "readme_excerpt": "# OpenHack                     OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized to test. Pick a project or a target, connect your AI provider, and review findings in a browser dashboard or your terminal.   OpenHack does two things: - **Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge the evidence. A confirmed finding comes with a proof of concept to run yourself. - **Pentests** test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separate agent, and write and run a proof of concept. See [Pentests](#pentests) and the [benchmarks](https://openhack.com/benchmarks). Scan history, findings, notes, and configuration stay in your local workspace. No account is needed. The selected AI provider processes the source excerpts or requests needed for each review. ## Install On macOS or Linux: ```sh curl -fsSL https://install.openhack.com | sh ``` The installer currently selects **v2.1.1**. It detects your OS and processor, downloads the matching GitHub release archive, verifies its SHA-256 checksum, and installs `openhack` in `~/.local/bin`. License notices are preserved in `~/.local/bin/openhack-licenses`. It needs no sudo, does not modify shell profiles, and does not start the app automatically. If needed, add the directory to your current terminal's PATH: ```sh export PATH=\"$HOME/.local/bin:$PATH\" openhack ``` To selec",
+   "url": "https://github.com/openhackai/OpenHack",
+   "strongest_verdict": "try",
+   "stars_today": 511,
+   "stars_average_day": 16,
+   "forks_today": 44,
+   "forks_average_day_before": 16.1,
+   "commits_last_12_weeks": 27,
+   "commits_last_full_week": 7,
+   "issues_opened_last_days": 16,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "Security & privacy",
+   "audience": "Small team",
+   "runs": [
+    "Command line",
+    "Desktop app"
+   ],
+   "needs_paid_keys": true
+  },
+  "langs": [
+   [
+    "TypeScript",
+    65.4
+   ],
+   [
+    "Python",
+    26.9
+   ],
+   [
+    "CSS",
+    7.1
+   ],
+   [
+    "Shell",
+    0.4
+   ],
+   [
+    "Dockerfile",
+    0.2
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Cline",
+  "intro": "An open source coding agent for developers that works in your editor or terminal, and there's a desktop app too.",
+  "kind": "try",
+  "body": "Cursor Plus is $8 a month. Cline works inside VS Code and JetBrains, and you can also run it in the terminal. It creates files and runs commands, and it asks you first every time. The models are your problem though. The README says you manage them yourself and doesn't say what they'll cost you. If something breaks you fix it yourself. 357 people have contributed and the last commit was today.",
+  "verdict": "Use Cline next to Cursor for a week. If the model bill stays under $8, cancel Cursor.",
+  "other_side": "Keep paying if you want one price and don't want to set up a model yourself.",
+  "facts": {
+   "repo": "cline/cline",
+   "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+   "language": "TypeScript",
+   "stars": 72266,
+   "starsSince": 28,
+   "created": "2024-07-06",
+   "last_commit": "2026-12-21",
+   "license": "Apache-2.0",
+   "contributors": 357,
+   "commits": 7819,
+   "days_old": 898,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 72,
+   "replaces": "Cursor",
+   "plan": "Plus",
+   "price": "$8",
+   "per": "month",
+   "price_quote": "### Plus $8/month [Get Plus]",
+   "pricing_url": "https://cursor.com/pricing",
+   "readme_excerpt": "       Cline    The open source coding agent in your IDE, terminal, & desktop!               Docs         Discord         r/cline         Feature Requests         Join us!                       ### CLI Run Cline in your terminal. Interactive chat or fully headless for CI/CD and scripting. ``` npm i -g cline ```  Learn more         ### Desktop App Cline as a native app for macOS and Windows. Run agent sessions in any folder, schedule routines, and manage models, plugins, and MCP servers.  Download for macOS and Windows             ### VS Code Extension AI coding assistant in your editor. Create files, run commands, browse the web, and use tools with human-in-the-loop approval.  Install from VS Marketplace         ### JetBrains Plugin The same Cline experience in IntelliJ IDEA, PyCharm, WebStorm, GoLand, and the rest of the JetBrains family.  Install from JetBrains Marketplace                     ### SDK Build your own AI agents and integrations powered by the same engine that runs the CLI, desktop app, VS Code extension, and JetBrains plugin. Custom tools, multi-agent teams, connectors, scheduled automations, and more. ``` npm install @cline/sdk ```  Documentation             --- ## Index | Product | Description | Location | CHANGELOG | |---------|------------|--------------|--------------| | **SDK** | Node.js programmatic agent API and extension exports. | [`sdk/`](https://github.com/cline/cline/tree/main/sdk) | [CHANGELOG.md](https://github.com/cline/cline/blob/main/sdk/CHAN",
+   "url": "https://github.com/cline/cline",
+   "strongest_verdict": "cancel",
+   "stars_today": 28,
+   "stars_average_day": 80,
+   "forks_today": 7,
+   "forks_average_day_before": 10.8,
+   "commits_last_12_weeks": 367,
+   "commits_last_full_week": 9,
+   "issues_opened_last_days": 132,
+   "issue_window_days": 30,
+   "owner_public_repos": 25,
+   "owner_stars_all_repos": 76032,
+   "owner_other_top_repos": [
+    [
+     "kanban",
+     1403
+    ],
+    [
+     "prompts",
+     1216
+    ],
+    [
+     "mcp-marketplace",
+     803
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Developer tools",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    97.9
+   ],
+   [
+    "JavaScript",
+    0.9
+   ],
+   [
+    "CSS",
+    0.6
+   ],
+   [
+    "Rust",
+    0.4
+   ],
+   [
+    "HTML",
+    0.1
+   ]
+  ],
+  "image": null
+ }
+]

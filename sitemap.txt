@@ -33,6 +33,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/kommo.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/langsmith.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/linear.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/loom.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/maltego.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/microsoft-365.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/monarch-money.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/multilogin.html
@@ -67,6 +68,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/arcane.html
 https://chopsiiev-web.github.io/unsubscribed/repo/autoclip.html
 https://chopsiiev-web.github.io/unsubscribed/repo/cap.html
 https://chopsiiev-web.github.io/unsubscribed/repo/claude-code-security-review.html
+https://chopsiiev-web.github.io/unsubscribed/repo/cline.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dbdelve.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dbx.html
 https://chopsiiev-web.github.io/unsubscribed/repo/degenview.html
@@ -78,6 +80,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/editkin.html
 https://chopsiiev-web.github.io/unsubscribed/repo/erpnext.html
 https://chopsiiev-web.github.io/unsubscribed/repo/firecrawl.html
 https://chopsiiev-web.github.io/unsubscribed/repo/flectar-mail.html
+https://chopsiiev-web.github.io/unsubscribed/repo/flowsint.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freebuff.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freevideo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freqtrade.html
@@ -95,6 +98,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/infisical.html
 https://chopsiiev-web.github.io/unsubscribed/repo/it-s-a-plan.html
 https://chopsiiev-web.github.io/unsubscribed/repo/jan.html
 https://chopsiiev-web.github.io/unsubscribed/repo/jarvis.html
+https://chopsiiev-web.github.io/unsubscribed/repo/jcode.html
 https://chopsiiev-web.github.io/unsubscribed/repo/joplin.html
 https://chopsiiev-web.github.io/unsubscribed/repo/kilo-code.html
 https://chopsiiev-web.github.io/unsubscribed/repo/langbot.html
@@ -105,11 +109,13 @@ https://chopsiiev-web.github.io/unsubscribed/repo/loki.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mailflare.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mimik.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mini-swe-agent.html
+https://chopsiiev-web.github.io/unsubscribed/repo/mistral-vibe.html
 https://chopsiiev-web.github.io/unsubscribed/repo/n8n.html
 https://chopsiiev-web.github.io/unsubscribed/repo/odoo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/omnivoice.html
 https://chopsiiev-web.github.io/unsubscribed/repo/open-code-review.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opencode.html
+https://chopsiiev-web.github.io/unsubscribed/repo/openhack.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pascal-editor.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pdfcraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/photocraft.html
@@ -161,3 +167,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-17.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-18.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-19.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-20.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-21.html

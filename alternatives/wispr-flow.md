@@ -1,17 +1,17 @@
 # Open-source alternatives to Wispr Flow
 
-Handy is our top open-source alternative to Wispr Flow. Verdict: Ready to switch. 43,264 stars, last commit 9 December 2026.
+Handy is our top open-source alternative to Wispr Flow. Verdict: Ready to switch. 43,356 stars, last commit 9 December 2026.
 
 Wispr Flow costs $12 per user a month on its own pricing page, read 15 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Wispr Flow](https://wisprflow.ai/pricing) | $12 per user a month | — | — | — | — | — | — |
-| [Handy](https://github.com/cjpais/Handy) | No licence fee | MIT | Desktop app | 43,264 | 198 | 9 December 2026 | Ready to switch |
-| [Hex](https://github.com/anomalyco/hex) | No licence fee | MIT | Desktop app | 11,232 | 32 | 20 December 2026 | Test first |
-| [Jarvis](https://github.com/isair/jarvis) | Read the licence | Custom | Desktop app | 2,506 | 11 | 20 December 2026 | Test first |
+| [Handy](https://github.com/cjpais/Handy) | No licence fee | MIT | Desktop app | 43,356 | 198 | 9 December 2026 | Ready to switch |
+| [Hex](https://github.com/anomalyco/hex) | No licence fee | MIT | Desktop app | 11,324 | 32 | 21 December 2026 | Test first |
+| [Jarvis](https://github.com/isair/jarvis) | Read the licence | Custom | Desktop app | 2,509 | 13 | 20 December 2026 | Test first |
 
-Price from Wispr Flow's own pricing page. Repo numbers from GitHub, refreshed 20 December 2026.
+Price from Wispr Flow's own pricing page. Repo numbers from GitHub, refreshed 21 December 2026.
 
 ## Questions people ask
 

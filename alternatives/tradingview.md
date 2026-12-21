@@ -1,15 +1,15 @@
 # Open-source alternatives to TradingView
 
-DegenView is our top open-source alternative to TradingView on GitHub. Verdict: Test first. 573 stars, last commit 20 December 2026.
+DegenView is our top open-source alternative to TradingView on GitHub. Verdict: Test first. 624 stars, last commit 21 December 2026.
 
 TradingView costs $12.95 a month on its own pricing page, read 18 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [TradingView](https://www.tradingview.com/pricing/) | $12.95 a month | — | — | — | — | — | — |
-| [DegenView](https://github.com/degenview/degenview) | No licence fee | GPL-3.0 | Desktop app | 573 | 26 | 20 December 2026 | Test first |
+| [DegenView](https://github.com/degenview/degenview) | No licence fee | GPL-3.0 | Desktop app | 624 | 29 | 21 December 2026 | Test first |
 
-Price from TradingView's own pricing page. Repo numbers from GitHub, refreshed 20 December 2026.
+Price from TradingView's own pricing page. Repo numbers from GitHub, refreshed 21 December 2026.
 
 ## Questions people ask
 
