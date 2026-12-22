@@ -1,0 +1,404 @@
+[
+ {
+  "title": "tapflow",
+  "intro": "Runs iOS and Android simulators on your own server and streams them to the browser, for mobile QA teams.",
+  "kind": "try",
+  "body": "BrowserStack's Freelancer Plan is $12.50 a month if you pay for the year. This one runs on your own infrastructure and the README says builds and recordings stay there. Keeping that server running is on you. Someone pushed a commit today. The README also says it's still v0.x and under active development.",
+  "verdict": "If your team mostly tests on simulators and someone can run a server, try it next to BrowserStack.",
+  "other_side": "Keep paying if you test alone and don't want a server to look after.",
+  "facts": {
+   "repo": "jo-duchan/tapflow",
+   "description": "Self-hosted iOS & Android simulator streaming for the whole team",
+   "language": "TypeScript",
+   "stars": 2596,
+   "starsSince": 12,
+   "created": "2026-05-07",
+   "last_commit": "2026-12-22",
+   "license": "MIT",
+   "contributors": 51,
+   "commits": 4662,
+   "days_old": 229,
+   "days_since_commit": 0,
+   "issues_ever": 406,
+   "stars_per_issue": 6,
+   "replaces": "BrowserStack",
+   "plan": "Freelancer Plan",
+   "price": "$12.50",
+   "per": "month",
+   "price_quote": "Freelancer Plan* $ 12.50 / month Billed Annually. $19 month-to-month.",
+   "pricing_url": "https://www.browserstack.com/pricing",
+   "readme_excerpt": "     A self-hosted Appetize / BrowserStack alternative for mobile QA teams    Run iOS simulators and Android emulators in any browser — no toolchain setup, no device pool, no cloud uploads.  Your builds, streams, and recordings stay on infrastructure you control.      No WebDriverAgent  &nbsp;·&nbsp;  2-line setup  &nbsp;·&nbsp;  MIT                                   📖 Docs  &nbsp;·&nbsp;  🚀 Quick Start  &nbsp;·&nbsp;  🎥 Demo  &nbsp;·&nbsp;  🎬 Setup        https://github.com/user-attachments/assets/dbba8bde-74b6-4fb9-bdb6-3919bc4295c4     Streams over H.264 with a zero-buffer decoder (no MSE) —  latency measurements ↗    > **v0.x, actively developed** — backward-compatible by default; breaking changes are rare and always noted in the [changelog](CHANGELOG.md). [Roadmap →](ROADMAP.md) --- ## Why tapflow? Mobile QA usually depends on access to simulators, emulators, or physical devices — and that access is uneven across a team. For mobile developers it means opening Xcode or Android Studio on a Mac. For everyone else, it often means asking a mobile developer every single time: > **Backend developer** — \"How do I install the sandbox build to check what was deployed?\" > > **Product manager** — \"I keep installing and removing versions just to compare behavior.\" > > **Designer** — \"I need to check the layout across screen sizes, but I don't have the right devices.\" Physical devices add their own overhead — OS-version coverage, availability, charging, storage, handoff. Cloud simulat",
+   "url": "https://github.com/jo-duchan/tapflow",
+   "strongest_verdict": "cancel",
+   "stars_today": 12,
+   "stars_average_day": 11,
+   "forks_today": 1,
+   "forks_average_day_before": 2.0,
+   "commits_last_12_weeks": 1638,
+   "commits_last_full_week": 196,
+   "issues_opened_last_days": 74,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "Developer tools",
+   "audience": "Small team",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    86.0
+   ],
+   [
+    "JavaScript",
+    8.5
+   ],
+   [
+    "Swift",
+    2.6
+   ],
+   [
+    "Objective-C",
+    1.4
+   ],
+   [
+    "Shell",
+    0.7
+   ],
+   [
+    "Java",
+    0.3
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Invoke",
+  "intro": "Open-source image and video generator with a layered canvas, for artists who want to run it themselves.",
+  "kind": "try",
+  "body": "Midjourney's Basic Plan is $10 a month. Invoke makes images and video on your own computer, so you pay for the hardware and the hours you spend keeping it working. The repo is alive and the last commit was yesterday. If your computer is weak, just stay on Midjourney. Invoke takes setup, and when it breaks you fix it yourself.",
+  "verdict": "If you have a decent GPU or Apple Silicon, run Invoke next to Midjourney for a while and cancel Midjourney when Invoke covers your work.",
+  "other_side": "Keep paying if your computer is weak, or if you just don't want to deal with installing and running it yourself.",
+  "facts": {
+   "repo": "invoke-ai/InvokeAI",
+   "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
+   "language": "TypeScript",
+   "stars": 29451,
+   "starsSince": 16,
+   "created": "2022-08-17",
+   "last_commit": "2026-12-21",
+   "license": "Apache-2.0",
+   "contributors": 444,
+   "commits": 23927,
+   "days_old": 1588,
+   "days_since_commit": 1,
+   "issues_ever": 1000,
+   "stars_per_issue": 29,
+   "replaces": "Midjourney",
+   "plan": "Basic Plan",
+   "price": "$10",
+   "per": "month",
+   "price_quote": "| Monthly Price | $10 | $30 | $60 | $120 |",
+   "pricing_url": "https://docs.midjourney.com/docs/plans",
+   "readme_excerpt": "      Invoke is a free, open-source creative engine that runs on your own hardware. Generate images and video, compose them on a layered canvas and build node workflows with the latest open models, all in one workbench.    &nbsp;    &nbsp;     Windows · macOS · Linux &nbsp;·&nbsp; NVIDIA · AMD · Intel Arc · Apple Silicon &nbsp;·&nbsp; Apache 2.0 [![latest release badge]][latest release link] [![discord badge]][discord link] [![github stars badge]][github stars link] [![translation status badge]][translation status link]   ## What's new in Invoke 7 [ ](https://invoke.ai/) [Read the release notes →](https://invoke.ai/releases/) ## Paint exactly where it matters Mask an area, describe what belongs there and accept the result to a layer. Inpainting, outpainting, regional prompts and control layers all work on one canvas, beside pressure-sensitive brushes, 16 blend modes and PSD export.   [Canvas introduction →](https://invoke.ai/users-guide/canvas/introduction/) ## Wire up your own pipeline Chain steps into a node graph and run it from a simple form. Add community node packs with the Custom Node Manager, or follow the ComfyUI migration guide to the nodes you already know.   [Workflows guide →](https://invoke.ai/users-guide/workflows/introduction/) ## Every image, easy to find Boards and stars keep your images and videos in order, per project and across all of them. Search by prompt, or turn on image indexing and browse everything by what it shows on the Image Map.   [Gallery guid",
+   "url": "https://github.com/invoke-ai/InvokeAI",
+   "strongest_verdict": "cancel",
+   "stars_today": 16,
+   "stars_average_day": 19,
+   "forks_today": 0,
+   "forks_average_day_before": 2.7,
+   "commits_last_12_weeks": 1672,
+   "commits_last_full_week": 54,
+   "issues_opened_last_days": 58,
+   "issue_window_days": 30,
+   "owner_public_repos": 9,
+   "owner_stars_all_repos": 29753,
+   "owner_other_top_repos": [
+    [
+     "invoke-training",
+     214
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Design & images",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    51.7
+   ],
+   [
+    "Python",
+    47.3
+   ],
+   [
+    "JavaScript",
+    0.9
+   ]
+  ],
+  "image": {
+   "src": "img/invoke-ai__invokeai.jpg",
+   "from": "https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/canvas.webp",
+   "w": 1400,
+   "h": 747
+  }
+ },
+ {
+  "title": "Freebuff",
+  "intro": "An AI coding agent for developers that runs on the desktop or in the terminal, and it's free because ads pay for it.",
+  "kind": "try",
+  "body": "Freebuff runs coding agents in a desktop app or in your terminal. The README says usage is free and unlimited and you don't need an API key. Ads pay for it, and you get whatever models they host. It got 63 stars today, and a normal day is about 17. The last commit was today too. Cursor Plus costs $8 a month, so if ads in your coding tool bother you, that's not much to pay to skip them.",
+  "verdict": "Use Freebuff next to Cursor for a week, and if the ads don't bother you, cancel Cursor.",
+  "other_side": "Keep paying if you want the tool without ads and you like knowing what the money goes to.",
+  "facts": {
+   "repo": "CodebuffAI/freebuff",
+   "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+   "language": "TypeScript",
+   "stars": 15030,
+   "starsSince": 63,
+   "created": "2024-07-09",
+   "last_commit": "2026-12-22",
+   "license": "Apache-2.0",
+   "contributors": 36,
+   "commits": 14040,
+   "days_old": 896,
+   "days_since_commit": 0,
+   "issues_ever": 896,
+   "stars_per_issue": 17,
+   "replaces": "Cursor",
+   "plan": "Plus",
+   "price": "$8",
+   "per": "month",
+   "price_quote": "Plus $8/month",
+   "pricing_url": "https://cursor.com/pricing",
+   "readme_excerpt": "# Freebuff English | [简体中文](./README.zh-CN.md) **The largest free AI coding agent, used by over a million developers.** Free unlimited usage of powerful coding models funded by ads — no subscription, credit card, or API key required. [Freebuff](https://freebuff.com) brings specialized coding agents, full-stack web deployment, and frontier-level models (including DeepSeek V4.1 Flash, performing at Claude Opus 5 level on benchmarks) to your desktop, browser, terminal, and phone — alongside [Buffy](https://freebuff.com/buffy), Freebuff's free unlimited personal AI assistant. Built by the team behind [Codebuff](https://codebuff.com) and backed by Y Combinator. ## Choose your Freebuff | Product | What it does | Get started | | --- | --- | --- | | **Freebuff Desktop** | Run parallel coding agents locally on macOS, Windows, and Linux | [Download Freebuff Desktop](https://freebuff.com) | | **Freebuff Code & CLI** | Code from desktop, phone, or any terminal beside your editor (`npm install -g freebuff`) | [Explore Freebuff Code](https://freebuff.com/code) | | **Freebuff Browser Workspace** | Code, build and deploy apps, and chat with AI in your browser with zero install | [Open in browser](https://freebuff.com/app) | | **Freebuff Website & App Builder** | Build and host full-stack apps and websites for free with sign-in and a built-in database | [Build a website](https://freebuff.com/website-builder) | | **Freebuff Chat** | Research, plan, and create editable docs, spreadsheets, dashb",
+   "url": "https://github.com/CodebuffAI/freebuff",
+   "strongest_verdict": "cancel",
+   "stars_today": 63,
+   "stars_average_day": 17,
+   "forks_today": 2,
+   "forks_average_day_before": 4.3,
+   "commits_last_12_weeks": 3644,
+   "commits_last_full_week": 91,
+   "issues_opened_last_days": 158,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    99.1
+   ],
+   [
+    "JavaScript",
+    0.7
+   ],
+   [
+    "Shell",
+    0.2
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "SayIt",
+  "intro": "A free open-source dictation app for Windows and Mac, for people who'd rather talk than type.",
+  "kind": "try",
+  "body": "Wispr Flow Pro is $12 per person a month if you pay for the year. According to the README, SayIt takes the filler words out while you talk, and it can run fully offline on local models. The Mac version only works on Apple chips, and most of the README is in Chinese. It got 68 stars today. On a normal day it gets about 3. It's still a young project and if it breaks there's nobody to call.",
+  "verdict": "Run SayIt next to Wispr Flow for a week before cancelling anything. It's moving fast, but it's still new.",
+  "other_side": "Keep paying if you want a real company behind the app you dictate into all day.",
+  "facts": {
+   "repo": "henjicc/say-it",
+   "description": "开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant & subtitles",
+   "language": "Rust",
+   "stars": 588,
+   "starsSince": 68,
+   "created": "2026-07-01",
+   "last_commit": "2026-12-22",
+   "license": "GPL-3.0",
+   "contributors": 6,
+   "commits": 1425,
+   "days_old": 174,
+   "days_since_commit": 0,
+   "issues_ever": 50,
+   "stars_per_issue": 12,
+   "replaces": "Wispr Flow",
+   "plan": "Pro",
+   "price": "$12",
+   "per": "user per month",
+   "price_quote": "Pro for you and small teams $12 per person/month, billed annually",
+   "pricing_url": "https://wisprflow.ai/pricing",
+   "readme_excerpt": "    # 说吧! **开源免费的全能 AI 语音工具 · 说了，就写好了**    简体中文  |  English       访问官网  ·  立即下载  ·  核心功能  ·  模型与插件  ·  更新日志  ·  问题反馈    [ ](https://sayit.henjihenji.com/) [ ](https://github.com/henjicc/say-it/releases/latest) [ ](https://github.com/henjicc/say-it/releases) [ ](LICENSE) [ ](https://github.com/henjicc/say-it/stargazers)         --- **说吧！** 是一款免费开源的桌面端 AI 语音工具。 把**语音听写与智能润色、晃鼠悬浮球、选区改写、智能助手、音视频字幕生成校对、实时双语字幕与会议记录**集于一身——既可以完全离线使用本地模型，也可以随时接入主流在线模型，关掉主窗口后自动在托盘里安静待命。 --- ## ✨ 核心功能 - **开口即成文，自动去口误顺句式**：按快捷键开口说话，自动识别并剔除口头语、补全标点，结合当前屏幕内容纠错后直接上屏。 - **全本地语音识别 + 独家微调润色**： - 内置多款离线语音识别模型（`Cohere Transcribe 2`、`Qwen3-ASR`、`Fun-ASR-Nano`、`SenseVoice` 等），断网也能高精度识别。 - 配套基于**通义千问（Qwen）**微调的 **`SayIt-Polish`** 听写润色模型（轻量 / 均衡 / 旗舰三档），忠实整理口述内容，不胡编、不跑题。 - **边说边整理，比在线润色更快**：使用本地润色模型时，语音识别与润色整理同步推进，日常短句松手瞬间就能出字（`                --- ## 📥 下载与安装 点击下方链接即可直接下载最新正式版安装包（无需跳转 Releases 页面），也可前往 [官网](https://sayit.henjihenji.com/) 或 [GitHub Releases](https://github.com/henjicc/say-it/releases/latest) 查看历史版本与校验文件： | 平台 | 适用环境 | 安装包 | 下载地址 | | --- | --- | --- | --- | | **Windows** | Windows 10 / 11（64 位） | `SayIt-x64-setup.exe` | [**国内加速直链**](https://cnb.cool/henjicc/say-it/-/releases/download/latest/SayIt-x64-setup.exe) · [GitHub 直链](https://github.com/henjicc/say-it/releases/latest/download/SayIt-x64-setup.exe) | | **macOS** | Apple 芯片 Mac（macOS 15.5+） | `SayIt-arm64.dmg` | [**国内加速直链**](https://cnb.cool/henjicc/say-it/-/releases/download/latest/SayIt-arm64.dmg) · [GitHub 直链](https://github.com/henjicc/say-it/",
+   "url": "https://github.com/henjicc/say-it",
+   "strongest_verdict": "try",
+   "stars_today": 68,
+   "stars_average_day": 3,
+   "forks_today": 2,
+   "forks_average_day_before": 0.9,
+   "commits_last_12_weeks": 742,
+   "commits_last_full_week": 137,
+   "issues_opened_last_days": 48,
+   "issue_window_days": 30,
+   "owner_public_repos": 20,
+   "owner_stars_all_repos": 1689,
+   "owner_other_top_repos": [
+    [
+     "Storyboard-Copilot",
+     728
+    ],
+    [
+     "SwiftFormat",
+     142
+    ],
+    [
+     "yipiantian",
+     127
+    ]
+   ],
+   "price_team_of_10": 120.0
+  },
+  "tags": {
+   "domain": "Voice & speech",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    60.3
+   ],
+   [
+    "TypeScript",
+    31.5
+   ],
+   [
+    "JavaScript",
+    2.3
+   ],
+   [
+    "Objective-C",
+    1.8
+   ],
+   [
+    "Python",
+    1.6
+   ],
+   [
+    "CSS",
+    0.9
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "VoiceStudio",
+  "intro": "An open-source app that clones voices and dubs audio on your own computer, for people who make voiceovers or audiobooks.",
+  "kind": "cancel",
+  "body": "VoiceStudio clones and dubs voices on your own machine, going by the README, and you only download the models you actually use. The paid tool it goes up against is ElevenLabs Starter at $6 a month. With VoiceStudio your own hardware does the work, and if an engine breaks there's nobody on call to fix it.\n\nIt's getting a lot more stars today than it usually does, and someone pushed a commit to it today too.",
+  "verdict": "If you've got a machine that runs local models and you don't mind the setup, you can cancel ElevenLabs Starter.",
+  "other_side": "Keep paying if you don't want to deal with models and hardware yourself and $6 is a fair price to skip that.",
+  "facts": {
+   "repo": "debpalash/VoiceStudio",
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "language": "Python",
+   "stars": 133777,
+   "starsSince": 1640,
+   "created": "2026-04-09",
+   "last_commit": "2026-12-22",
+   "license": "AGPL-3.0",
+   "contributors": 192,
+   "commits": 9416,
+   "days_old": 257,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 134,
+   "replaces": "ElevenLabs",
+   "plan": "Starter",
+   "price": "$6",
+   "per": "month",
+   "price_quote": "Starter Billed monthly Until Dec 29 $1 first month Then $6 per month",
+   "pricing_url": "https://elevenlabs.io/pricing",
+   "readme_excerpt": "       VoiceStudio           AI voice studio. On your device.   Clone, design, dub, dictate, transcribe and narrate in 646 languages.   Runs on your laptop, desktop, servers, phone, tablets and more     Website  ·  Download  ·  Get started  ·  Docs  ·  VoiceStudio Pro  ·  VoiceStudio Cloud             🇬🇧 English  ·  🇨🇳 简体中文  ·  🇯🇵 日本語  ·  🇰🇷 한국어  ·  🇷🇺 Русский  ·  🇸🇦 العربية  ·  🇩🇪 Deutsch  ·  🇪🇸 Español  ·  🇫🇷 Français  ·  🇮🇳 हिन्दी    🇮🇩 Bahasa Indonesia  ·  🇮🇹 Italiano  ·  🇳🇱 Nederlands  ·  🇵🇱 Polski  ·  🇵🇹 Português  ·  🇹🇭 ไทย  ·  🇹🇷 Türkçe  ·  🇹🇼 繁體中文  ·  🇺🇦 Українська  ·  🇻🇳 Tiếng Việt                                  Strategic sponsors                       ·  Special sponsor                                 Demo workspace · Default dark theme ·  Watch the HD tour                         ## What you can do Create local instrumental tracks or songs with [ACE Music](https://acemusic.ai) in **Music → Make Music**. See the [setup and model terms](docs/engines/ace-music-flash.md).              Voice cloning    Turn a clean reference recording into speech in a familiar voice.            Video dubbing    Translate and dub videos with speech timed to the original.                Voice design    Describe a voice in words and generate it.            Local models    Choose your engines and download only the models you need.           More screenshots             Workspace overview         Model packs         - **Dictate & transcribe** — A floating dictation widget and local transc",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "strongest_verdict": "cancel",
+   "stars_today": 1640,
+   "stars_average_day": 521,
+   "forks_today": 53,
+   "forks_average_day_before": 81.8,
+   "commits_last_12_weeks": 3966,
+   "commits_last_full_week": 142,
+   "issues_opened_last_days": 159,
+   "issue_window_days": 29,
+   "owner_public_repos": 29,
+   "owner_stars_all_repos": 134211,
+   "owner_other_top_repos": [
+    [
+     "OpenGTM",
+     257
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Voice & speech",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    53.8
+   ],
+   [
+    "TypeScript",
+    27.8
+   ],
+   [
+    "Swift",
+    5.6
+   ],
+   [
+    "Kotlin",
+    5.5
+   ],
+   [
+    "JavaScript",
+    5.3
+   ],
+   [
+    "Rust",
+    0.5
+   ]
+  ],
+  "image": {
+   "src": "img/debpalash__voicestudio.jpg",
+   "from": "https://raw.githubusercontent.com/debpalash/VoiceStudio/HEAD/docs/media/electron/voicestudio.gif",
+   "w": 1400,
+   "h": 972
+  }
+ }
+]

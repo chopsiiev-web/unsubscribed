@@ -1,16 +1,16 @@
 # Open-source alternatives to JetBrains DataGrip
 
-DBX is our top open-source alternative to JetBrains DataGrip. Verdict: Ready to switch. 34,137 stars, last commit 21 December 2026.
+DBX is our top open-source alternative to JetBrains DataGrip. Verdict: Ready to switch. 34,278 stars, last commit 22 December 2026.
 
 JetBrains DataGrip costs $10.90 a month on its own pricing page, read 18 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [JetBrains DataGrip](https://www.jetbrains.com/datagrip/buy/) | $10.90 a month | — | — | — | — | — | — |
-| [DBX](https://github.com/t8y2/dbx) | No licence fee | Apache-2.0 | Desktop app, Your own server | 34,137 | 527 | 21 December 2026 | Ready to switch |
-| [DBDelve](https://github.com/ShayanAbbas1/dbdelve) | No licence fee | GPL-3.0 | Desktop app | 2,880 | 40 | 20 December 2026 | Test first |
+| [DBX](https://github.com/t8y2/dbx) | No licence fee | Apache-2.0 | Desktop app, Your own server | 34,278 | 528 | 22 December 2026 | Ready to switch |
+| [DBDelve](https://github.com/ShayanAbbas1/dbdelve) | No licence fee | GPL-3.0 | Desktop app | 2,903 | 41 | 22 December 2026 | Test first |
 
-Price from JetBrains DataGrip's own pricing page. Repo numbers from GitHub, refreshed 21 December 2026.
+Price from JetBrains DataGrip's own pricing page. Repo numbers from GitHub, refreshed 22 December 2026.
 
 ## Questions people ask
 

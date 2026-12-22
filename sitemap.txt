@@ -9,6 +9,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-premiere-pro.htm
 https://chopsiiev-web.github.io/unsubscribed/alternatives/apollo-io.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/auth0.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/botpress.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/browserstack.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/chatgpt-plus.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/claude-code.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/coderabbit.html
@@ -35,6 +36,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/linear.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/loom.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/maltego.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/microsoft-365.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/midjourney.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/monarch-money.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/multilogin.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/myfitnesspal-premium.html
@@ -95,6 +97,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/hyperframes.html
 https://chopsiiev-web.github.io/unsubscribed/repo/immich.html
 https://chopsiiev-web.github.io/unsubscribed/repo/inbox-zero.html
 https://chopsiiev-web.github.io/unsubscribed/repo/infisical.html
+https://chopsiiev-web.github.io/unsubscribed/repo/invoke.html
 https://chopsiiev-web.github.io/unsubscribed/repo/it-s-a-plan.html
 https://chopsiiev-web.github.io/unsubscribed/repo/jan.html
 https://chopsiiev-web.github.io/unsubscribed/repo/jarvis.html
@@ -123,6 +126,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/pi.html
 https://chopsiiev-web.github.io/unsubscribed/repo/promptfoo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/rocket-chat.html
 https://chopsiiev-web.github.io/unsubscribed/repo/rustdesk.html
+https://chopsiiev-web.github.io/unsubscribed/repo/sayit.html
 https://chopsiiev-web.github.io/unsubscribed/repo/sellbird.html
 https://chopsiiev-web.github.io/unsubscribed/repo/signudoc.html
 https://chopsiiev-web.github.io/unsubscribed/repo/sparkyfitness.html
@@ -130,6 +134,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/stalwart.html
 https://chopsiiev-web.github.io/unsubscribed/repo/strata.html
 https://chopsiiev-web.github.io/unsubscribed/repo/superset.html
 https://chopsiiev-web.github.io/unsubscribed/repo/supoclip.html
+https://chopsiiev-web.github.io/unsubscribed/repo/tapflow.html
 https://chopsiiev-web.github.io/unsubscribed/repo/trivy.html
 https://chopsiiev-web.github.io/unsubscribed/repo/twenty.html
 https://chopsiiev-web.github.io/unsubscribed/repo/upscayl.html
@@ -168,3 +173,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-18.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-19.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-20.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-21.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-22.html
