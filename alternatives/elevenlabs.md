@@ -2,7 +2,7 @@
 
 VoiceStudio is our top open-source alternative to ElevenLabs. Verdict: Ready to switch. 133,789 stars, last commit 22 December 2026.
 
-ElevenLabs costs $6 a month on its own pricing page, read 22 December 2026. We've reviewed 3 repos that replace it.
+ElevenLabs costs $6 a month on its own pricing page, read 15 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
@@ -17,7 +17,7 @@ Price from ElevenLabs's own pricing page. Repo numbers from GitHub, refreshed 22
 
 ### How much does ElevenLabs cost?
 
-$6 a month for the Starter plan, on ElevenLabs's own pricing page, read 22 December 2026.
+$6 a month for the Starter plan, on ElevenLabs's own pricing page, read 15 December 2026.
 
 ### Is there a free open-source alternative to ElevenLabs?
 
@@ -29,8 +29,8 @@ Yes: VoiceStudio, Voicebox, OmniVoice run on your own server.
 
 ## Our reviews
 
-- [VoiceStudio review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-22.html#debpalash-voicestudio)
-- [Voicebox review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-10.html#jamiepine-voicebox)
-- [OmniVoice review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-15.html#k2-fsa-omnivoice)
+- [VoiceStudio review](https://chopsiiev-web.github.io/unsubscribed/repo/voicestudio.html)
+- [Voicebox review](https://chopsiiev-web.github.io/unsubscribed/repo/voicebox.html)
+- [OmniVoice review](https://chopsiiev-web.github.io/unsubscribed/repo/omnivoice.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/elevenlabs.html

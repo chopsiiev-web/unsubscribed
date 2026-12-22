@@ -27,6 +27,6 @@ Not on a server. The repos we reviewed run as: desktop app.
 
 ## Our reviews
 
-- [Anarlog review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-19.html#fastrepl-anarlog)
+- [Anarlog review](https://chopsiiev-web.github.io/unsubscribed/repo/anarlog.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/granola.html

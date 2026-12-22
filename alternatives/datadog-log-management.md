@@ -27,6 +27,6 @@ Yes: Loki runs on your own server.
 
 ## Our reviews
 
-- [Loki review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-09.html#grafana-loki)
+- [Loki review](https://chopsiiev-web.github.io/unsubscribed/repo/loki.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/datadog-log-management.html

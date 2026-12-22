@@ -27,6 +27,6 @@ Yes: Airbyte runs on your own server.
 
 ## Our reviews
 
-- [Airbyte review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-05.html#airbytehq-airbyte)
+- [Airbyte review](https://chopsiiev-web.github.io/unsubscribed/repo/airbyte.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/fivetran.html

@@ -27,6 +27,6 @@ Yes: RustDesk runs on your own server.
 
 ## Our reviews
 
-- [RustDesk review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-17.html#rustdesk-rustdesk)
+- [RustDesk review](https://chopsiiev-web.github.io/unsubscribed/repo/rustdesk.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/teamviewer.html

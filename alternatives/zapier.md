@@ -27,6 +27,6 @@ Yes: n8n runs on your own server.
 
 ## Our reviews
 
-- [n8n review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-18.html#n8n-io-n8n)
+- [n8n review](https://chopsiiev-web.github.io/unsubscribed/repo/n8n.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/zapier.html

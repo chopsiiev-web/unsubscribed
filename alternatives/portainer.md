@@ -27,6 +27,6 @@ Yes: Arcane runs on your own server.
 
 ## Our reviews
 
-- [Arcane review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-17.html#getarcaneapp-arcane)
+- [Arcane review](https://chopsiiev-web.github.io/unsubscribed/repo/arcane.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/portainer.html

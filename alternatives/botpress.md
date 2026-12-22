@@ -27,6 +27,6 @@ Yes: LangBot runs on your own server.
 
 ## Our reviews
 
-- [LangBot review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-10.html#langbot-app-langbot)
+- [LangBot review](https://chopsiiev-web.github.io/unsubscribed/repo/langbot.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/botpress.html

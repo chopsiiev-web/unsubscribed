@@ -27,6 +27,6 @@ Not on a server. The repos we reviewed run as: browser extension, desktop app.
 
 ## Our reviews
 
-- [Mimik review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-20.html#westpoint-io-mimik)
+- [Mimik review](https://chopsiiev-web.github.io/unsubscribed/repo/mimik.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/scribe.html

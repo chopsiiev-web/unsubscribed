@@ -27,6 +27,6 @@ Not on a server. The repos we reviewed run as: desktop app.
 
 ## Our reviews
 
-- [FreeVideo review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-23.html#flashml-org-freevideo)
+- [FreeVideo review](https://chopsiiev-web.github.io/unsubscribed/repo/freevideo.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/runway.html

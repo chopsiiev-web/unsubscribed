@@ -27,6 +27,6 @@ Yes: Pascal Editor runs on your own server.
 
 ## Our reviews
 
-- [Pascal Editor review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-20.html#pascalorg-editor)
+- [Pascal Editor review](https://chopsiiev-web.github.io/unsubscribed/repo/pascal-editor.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/sketchup.html

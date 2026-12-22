@@ -30,9 +30,9 @@ Not on a server. The repos we reviewed run as: desktop app.
 
 ## Our reviews
 
-- [Handy review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-15.html#cjpais-handy)
-- [Hex review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-17.html#anomalyco-hex)
-- [Jarvis review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-16.html#isair-jarvis)
-- [SayIt review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-22.html#henjicc-say-it)
+- [Handy review](https://chopsiiev-web.github.io/unsubscribed/repo/handy.html)
+- [Hex review](https://chopsiiev-web.github.io/unsubscribed/repo/hex.html)
+- [Jarvis review](https://chopsiiev-web.github.io/unsubscribed/repo/jarvis.html)
+- [SayIt review](https://chopsiiev-web.github.io/unsubscribed/repo/sayit.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/wispr-flow.html

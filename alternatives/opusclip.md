@@ -28,7 +28,7 @@ Yes: SupoClip runs on your own server.
 
 ## Our reviews
 
-- [SupoClip review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-16.html#fujiwarachoki-supoclip)
-- [AutoClip review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-22.html#zhouxiaoka-autoclip)
+- [SupoClip review](https://chopsiiev-web.github.io/unsubscribed/repo/supoclip.html)
+- [AutoClip review](https://chopsiiev-web.github.io/unsubscribed/repo/autoclip.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/opusclip.html

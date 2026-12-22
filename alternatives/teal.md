@@ -27,6 +27,6 @@ Yes: Dossier runs on your own server.
 
 ## Our reviews
 
-- [Dossier review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-12.html#aientech-dossier)
+- [Dossier review](https://chopsiiev-web.github.io/unsubscribed/repo/dossier.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/teal.html

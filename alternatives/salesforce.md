@@ -28,7 +28,7 @@ Yes: Twenty, Odoo run on your own server.
 
 ## Our reviews
 
-- [Twenty review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-03.html#twentyhq-twenty)
-- [Odoo review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-24.html#odoo-odoo)
+- [Twenty review](https://chopsiiev-web.github.io/unsubscribed/repo/twenty.html)
+- [Odoo review](https://chopsiiev-web.github.io/unsubscribed/repo/odoo.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/salesforce.html

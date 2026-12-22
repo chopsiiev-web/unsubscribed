@@ -27,6 +27,6 @@ Yes: Cap runs on your own server.
 
 ## Our reviews
 
-- [Cap review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-17.html#capsoftware-cap)
+- [Cap review](https://chopsiiev-web.github.io/unsubscribed/repo/cap.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/loom.html

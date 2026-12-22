@@ -27,6 +27,6 @@ Yes: Appwrite runs on your own server.
 
 ## Our reviews
 
-- [Appwrite review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-23.html#appwrite-appwrite)
+- [Appwrite review](https://chopsiiev-web.github.io/unsubscribed/repo/appwrite.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/supabase.html

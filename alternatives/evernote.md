@@ -28,7 +28,7 @@ Yes: EdgeEver runs on your own server.
 
 ## Our reviews
 
-- [Joplin review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-08.html#laurent22-joplin)
-- [EdgeEver review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-27.html#tianma-if-edgeever)
+- [Joplin review](https://chopsiiev-web.github.io/unsubscribed/repo/joplin.html)
+- [EdgeEver review](https://chopsiiev-web.github.io/unsubscribed/repo/edgeever.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/evernote.html

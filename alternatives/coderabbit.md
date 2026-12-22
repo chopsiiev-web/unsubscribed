@@ -29,8 +29,8 @@ Not on a server. The repos we reviewed run as: command line.
 
 ## Our reviews
 
-- [Open Code Review review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-16.html#alibaba-open-code-review)
-- [gstack review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-12.html#garrytan-gstack)
-- [Claude Code Security Review review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-18.html#anthropics-claude-code-security-review)
+- [Open Code Review review](https://chopsiiev-web.github.io/unsubscribed/repo/open-code-review.html)
+- [gstack review](https://chopsiiev-web.github.io/unsubscribed/repo/gstack.html)
+- [Claude Code Security Review review](https://chopsiiev-web.github.io/unsubscribed/repo/claude-code-security-review.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/coderabbit.html

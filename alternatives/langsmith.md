@@ -27,6 +27,6 @@ Not on a server. The repos we reviewed run as: command line.
 
 ## Our reviews
 
-- [Promptfoo review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-17.html#promptfoo-promptfoo)
+- [Promptfoo review](https://chopsiiev-web.github.io/unsubscribed/repo/promptfoo.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/langsmith.html

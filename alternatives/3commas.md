@@ -27,6 +27,6 @@ Yes: Freqtrade runs on your own server.
 
 ## Our reviews
 
-- [Freqtrade review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-12.html#freqtrade-freqtrade)
+- [Freqtrade review](https://chopsiiev-web.github.io/unsubscribed/repo/freqtrade.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/3commas.html

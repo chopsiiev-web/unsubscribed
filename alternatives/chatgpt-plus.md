@@ -29,8 +29,8 @@ Not on a server. The repos we reviewed run as: desktop app.
 
 ## Our reviews
 
-- [Strata review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-07.html#niko1221-strata)
-- [Jan review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-03.html#janhq-jan)
-- [Locally Uncensored review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-07.html#purpledoubled-locally-uncensored)
+- [Strata review](https://chopsiiev-web.github.io/unsubscribed/repo/strata.html)
+- [Jan review](https://chopsiiev-web.github.io/unsubscribed/repo/jan.html)
+- [Locally Uncensored review](https://chopsiiev-web.github.io/unsubscribed/repo/locally-uncensored.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/chatgpt-plus.html

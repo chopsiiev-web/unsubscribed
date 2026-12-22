@@ -27,6 +27,6 @@ Yes: It's a Plan runs on your own server.
 
 ## Our reviews
 
-- [It's a Plan review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-03.html#croffasia-itsaplan)
+- [It's a Plan review](https://chopsiiev-web.github.io/unsubscribed/repo/it-s-a-plan.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/linear.html

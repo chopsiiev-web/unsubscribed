@@ -27,6 +27,6 @@ Yes: wacrm runs on your own server.
 
 ## Our reviews
 
-- [wacrm review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-06.html#arnasdon-wacrm)
+- [wacrm review](https://chopsiiev-web.github.io/unsubscribed/repo/wacrm.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/kommo.html

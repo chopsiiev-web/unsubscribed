@@ -27,6 +27,6 @@ Yes: Sellbird runs on your own server.
 
 ## Our reviews
 
-- [Sellbird review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-05.html#ethanplusai-sellbird)
+- [Sellbird review](https://chopsiiev-web.github.io/unsubscribed/repo/sellbird.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/apollo-io.html

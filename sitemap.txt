@@ -10,6 +10,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/apollo-io.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/auth0.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/botpress.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/browserstack.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/canva.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/chatgpt-plus.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/claude-code.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/coderabbit.html
@@ -30,6 +31,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/google-workspace.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/grammarly.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/granola.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/jetbrains-datagrip.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/jira.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/kommo.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/langsmith.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/linear.html
@@ -48,6 +50,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/postman.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/runway.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/salesforce.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/scribe.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/sentry.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/sketchup.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/slack.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/snyk.html
@@ -69,13 +72,16 @@ https://chopsiiev-web.github.io/unsubscribed/repo/appwrite.html
 https://chopsiiev-web.github.io/unsubscribed/repo/arcane.html
 https://chopsiiev-web.github.io/unsubscribed/repo/autoclip.html
 https://chopsiiev-web.github.io/unsubscribed/repo/cap.html
+https://chopsiiev-web.github.io/unsubscribed/repo/chatwoot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/claude-code-security-review.html
 https://chopsiiev-web.github.io/unsubscribed/repo/cline.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dbdelve.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dbx.html
 https://chopsiiev-web.github.io/unsubscribed/repo/degenview.html
+https://chopsiiev-web.github.io/unsubscribed/repo/documenso.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dograh.html
 https://chopsiiev-web.github.io/unsubscribed/repo/donut-browser.html
+https://chopsiiev-web.github.io/unsubscribed/repo/doory.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dossier.html
 https://chopsiiev-web.github.io/unsubscribed/repo/edgeever.html
 https://chopsiiev-web.github.io/unsubscribed/repo/editkin.html
@@ -84,6 +90,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/firecrawl.html
 https://chopsiiev-web.github.io/unsubscribed/repo/flectar-mail.html
 https://chopsiiev-web.github.io/unsubscribed/repo/flowsint.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freebuff.html
+https://chopsiiev-web.github.io/unsubscribed/repo/freescout.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freevideo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freqtrade.html
 https://chopsiiev-web.github.io/unsubscribed/repo/genoffice.html
@@ -119,13 +126,16 @@ https://chopsiiev-web.github.io/unsubscribed/repo/omnivoice.html
 https://chopsiiev-web.github.io/unsubscribed/repo/open-code-review.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opencode.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openhack.html
+https://chopsiiev-web.github.io/unsubscribed/repo/opensign.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pascal-editor.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pdfcraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/photocraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pi.html
+https://chopsiiev-web.github.io/unsubscribed/repo/plane.html
 https://chopsiiev-web.github.io/unsubscribed/repo/promptfoo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/rocket-chat.html
 https://chopsiiev-web.github.io/unsubscribed/repo/rustdesk.html
+https://chopsiiev-web.github.io/unsubscribed/repo/rustrak.html
 https://chopsiiev-web.github.io/unsubscribed/repo/sayit.html
 https://chopsiiev-web.github.io/unsubscribed/repo/sellbird.html
 https://chopsiiev-web.github.io/unsubscribed/repo/signudoc.html

@@ -27,6 +27,6 @@ Not on a server. The repos we reviewed run as: command line, desktop app.
 
 ## Our reviews
 
-- [GenOffice review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-10.html#genspark-ai-genoffice)
+- [GenOffice review](https://chopsiiev-web.github.io/unsubscribed/repo/genoffice.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/microsoft-365.html

@@ -27,6 +27,6 @@ Yes: Harbor runs on your own server.
 
 ## Our reviews
 
-- [Harbor review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-09.html#goharbor-harbor)
+- [Harbor review](https://chopsiiev-web.github.io/unsubscribed/repo/harbor.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/docker-hub.html

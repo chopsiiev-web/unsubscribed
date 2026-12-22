@@ -28,7 +28,7 @@ Yes: Rocket.Chat, Zulip run on your own server.
 
 ## Our reviews
 
-- [Rocket.Chat review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-20.html#rocketchat-rocket-chat)
-- [Zulip review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-09.html#zulip-zulip)
+- [Rocket.Chat review](https://chopsiiev-web.github.io/unsubscribed/repo/rocket-chat.html)
+- [Zulip review](https://chopsiiev-web.github.io/unsubscribed/repo/zulip.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/slack.html

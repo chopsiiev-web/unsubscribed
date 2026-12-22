@@ -27,6 +27,6 @@ Yes: Dograh runs on your own server.
 
 ## Our reviews
 
-- [Dograh review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-17.html#dograh-hq-dograh)
+- [Dograh review](https://chopsiiev-web.github.io/unsubscribed/repo/dograh.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/vapi.html

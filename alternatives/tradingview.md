@@ -27,6 +27,6 @@ Not on a server. The repos we reviewed run as: desktop app.
 
 ## Our reviews
 
-- [DegenView review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-18.html#degenview-degenview)
+- [DegenView review](https://chopsiiev-web.github.io/unsubscribed/repo/degenview.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/tradingview.html

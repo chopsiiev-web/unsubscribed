@@ -27,6 +27,6 @@ Yes: Invoke runs on your own server.
 
 ## Our reviews
 
-- [Invoke review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-22.html#invoke-ai-invokeai)
+- [Invoke review](https://chopsiiev-web.github.io/unsubscribed/repo/invoke.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/midjourney.html

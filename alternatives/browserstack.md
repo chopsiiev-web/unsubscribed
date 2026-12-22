@@ -27,6 +27,6 @@ Yes: tapflow runs on your own server.
 
 ## Our reviews
 
-- [tapflow review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-22.html#jo-duchan-tapflow)
+- [tapflow review](https://chopsiiev-web.github.io/unsubscribed/repo/tapflow.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/browserstack.html

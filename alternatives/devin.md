@@ -27,6 +27,6 @@ Not on a server. The repos we reviewed run as: command line.
 
 ## Our reviews
 
-- [mini-swe-agent review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-04.html#swe-agent-mini-swe-agent)
+- [mini-swe-agent review](https://chopsiiev-web.github.io/unsubscribed/repo/mini-swe-agent.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/devin.html

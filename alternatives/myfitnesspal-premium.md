@@ -27,6 +27,6 @@ Yes: SparkyFitness runs on your own server.
 
 ## Our reviews
 
-- [SparkyFitness review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-18.html#codewithcj-sparkyfitness)
+- [SparkyFitness review](https://chopsiiev-web.github.io/unsubscribed/repo/sparkyfitness.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/myfitnesspal-premium.html

@@ -30,9 +30,9 @@ Not on a server. The repos we reviewed run as: command line, desktop app.
 
 ## Our reviews
 
-- [OpenCode review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-20.html#anomalyco-opencode)
-- [Pi review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-04.html#earendil-works-pi)
-- [jcode review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-21.html#1jehuang-jcode)
-- [Mistral Vibe review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-21.html#mistralai-mistral-vibe)
+- [OpenCode review](https://chopsiiev-web.github.io/unsubscribed/repo/opencode.html)
+- [Pi review](https://chopsiiev-web.github.io/unsubscribed/repo/pi.html)
+- [jcode review](https://chopsiiev-web.github.io/unsubscribed/repo/jcode.html)
+- [Mistral Vibe review](https://chopsiiev-web.github.io/unsubscribed/repo/mistral-vibe.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/claude-code.html

@@ -27,6 +27,6 @@ Yes: Infisical runs on your own server.
 
 ## Our reviews
 
-- [Infisical review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-05.html#infisical-infisical)
+- [Infisical review](https://chopsiiev-web.github.io/unsubscribed/repo/infisical.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/doppler.html

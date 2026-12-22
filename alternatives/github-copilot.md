@@ -27,6 +27,6 @@ Not on a server. The repos we reviewed run as: command line, desktop app.
 
 ## Our reviews
 
-- [Kilo Code review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-19.html#kilo-org-kilocode)
+- [Kilo Code review](https://chopsiiev-web.github.io/unsubscribed/repo/kilo-code.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/github-copilot.html

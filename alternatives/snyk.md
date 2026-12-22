@@ -28,7 +28,7 @@ Not on a server. The repos we reviewed run as: command line, desktop app.
 
 ## Our reviews
 
-- [Trivy review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-17.html#aquasecurity-trivy)
-- [OpenHack review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-21.html#openhackai-openhack)
+- [Trivy review](https://chopsiiev-web.github.io/unsubscribed/repo/trivy.html)
+- [OpenHack review](https://chopsiiev-web.github.io/unsubscribed/repo/openhack.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/snyk.html

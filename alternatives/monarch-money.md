@@ -27,6 +27,6 @@ Not on a server. The repos we reviewed run as: desktop app, mobile app.
 
 ## Our reviews
 
-- [Wealthfolio review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-04.html#wealthfolio-wealthfolio)
+- [Wealthfolio review](https://chopsiiev-web.github.io/unsubscribed/repo/wealthfolio.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/monarch-money.html

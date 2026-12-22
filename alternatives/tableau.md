@@ -27,6 +27,6 @@ Yes: Superset runs on your own server.
 
 ## Our reviews
 
-- [Superset review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-09.html#apache-superset)
+- [Superset review](https://chopsiiev-web.github.io/unsubscribed/repo/superset.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/tableau.html

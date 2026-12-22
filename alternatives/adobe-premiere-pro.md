@@ -29,8 +29,8 @@ Not on a server. The repos we reviewed run as: desktop app.
 
 ## Our reviews
 
-- [PhotoCraft review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-07.html#storytold-photocraft)
-- [PdfCraft review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-18.html#storytold-pdfcraft)
-- [Editkin review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-06.html#hao0321-editkin)
+- [PhotoCraft review](https://chopsiiev-web.github.io/unsubscribed/repo/photocraft.html)
+- [PdfCraft review](https://chopsiiev-web.github.io/unsubscribed/repo/pdfcraft.html)
+- [Editkin review](https://chopsiiev-web.github.io/unsubscribed/repo/editkin.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-premiere-pro.html

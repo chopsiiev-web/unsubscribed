@@ -27,6 +27,6 @@ Yes: Flowsint runs on your own server.
 
 ## Our reviews
 
-- [Flowsint review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-21.html#flowsint-flowsint)
+- [Flowsint review](https://chopsiiev-web.github.io/unsubscribed/repo/flowsint.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/maltego.html

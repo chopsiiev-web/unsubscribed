@@ -27,6 +27,6 @@ Yes: Logto runs on your own server.
 
 ## Our reviews
 
-- [Logto review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-09.html#logto-io-logto)
+- [Logto review](https://chopsiiev-web.github.io/unsubscribed/repo/logto.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/auth0.html

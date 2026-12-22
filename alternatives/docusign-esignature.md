@@ -1,12 +1,14 @@
 # Open-source alternatives to DocuSign eSignature
 
-SignuDoc is our top open-source alternative to DocuSign eSignature. Verdict: Ready to switch. 4,375 stars, last commit 22 December 2026.
+Documenso is our top open-source alternative to DocuSign eSignature. Verdict: Ready to switch. 16,173 stars, last commit 22 December 2026.
 
-DocuSign eSignature costs 9 € a month on its own pricing page, read 2 December 2026.
+DocuSign eSignature costs $11 a month on its own pricing page, read 22 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [DocuSign eSignature](https://www.docusign.com/products-and-pricing) | 9 € a month | — | — | — | — | — | — |
+| [DocuSign eSignature](https://www.docusign.com/products-and-pricing) | $11 a month | — | — | — | — | — | — |
+| [Documenso](https://github.com/documenso/documenso) | No licence fee | AGPL-3.0 | Your own server | 16,173 | 197 | 22 December 2026 | Ready to switch |
+| [OpenSign](https://github.com/OpenSignLabs/OpenSign) | Read the licence | Custom | Your own server | 7,462 | 37 | 21 December 2026 | Ready to switch |
 | [SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) | No licence fee | MIT | Your own server | 4,375 | 29 | 22 December 2026 | Ready to switch |
 
 Price from DocuSign eSignature's own pricing page. Repo numbers from GitHub, refreshed 22 December 2026.
@@ -15,18 +17,20 @@ Price from DocuSign eSignature's own pricing page. Repo numbers from GitHub, ref
 
 ### How much does DocuSign eSignature cost?
 
-9 € a month for the Personal plan, on DocuSign eSignature's own pricing page, read 2 December 2026.
+$11 a month for the Personal plan, on DocuSign eSignature's own pricing page, read 22 December 2026.
 
 ### Is there a free open-source alternative to DocuSign eSignature?
 
-Yes. SignuDoc has the MIT licence: no licence fee and no paid API keys.
+Yes. Documenso has the AGPL-3.0 licence: no licence fee and no paid API keys. 2 of the 3 we reviewed are.
 
 ### Can I host it myself?
 
-Yes: SignuDoc runs on your own server.
+Yes: Documenso, OpenSign, SignuDoc run on your own server.
 
 ## Our reviews
 
-- [SignuDoc review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-02.html#nyllon-software-signudoc)
+- [Documenso review](https://chopsiiev-web.github.io/unsubscribed/repo/documenso.html)
+- [OpenSign review](https://chopsiiev-web.github.io/unsubscribed/repo/opensign.html)
+- [SignuDoc review](https://chopsiiev-web.github.io/unsubscribed/repo/signudoc.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/docusign-esignature.html

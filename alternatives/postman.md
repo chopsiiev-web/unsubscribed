@@ -27,6 +27,6 @@ Yes: Hoppscotch runs on your own server.
 
 ## Our reviews
 
-- [Hoppscotch review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-20.html#hoppscotch-hoppscotch)
+- [Hoppscotch review](https://chopsiiev-web.github.io/unsubscribed/repo/hoppscotch.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/postman.html

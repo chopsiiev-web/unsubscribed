@@ -27,6 +27,6 @@ Yes: AFFiNE runs on your own server.
 
 ## Our reviews
 
-- [AFFiNE review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-03.html#toeverything-affine)
+- [AFFiNE review](https://chopsiiev-web.github.io/unsubscribed/repo/affine.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/notion.html

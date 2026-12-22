@@ -28,7 +28,7 @@ Not on a server. The repos we reviewed run as: command line, desktop app.
 
 ## Our reviews
 
-- [HyperFrames review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-15.html#heygen-com-hyperframes)
-- [video-use review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-12.html#browser-use-video-use)
+- [HyperFrames review](https://chopsiiev-web.github.io/unsubscribed/repo/hyperframes.html)
+- [video-use review](https://chopsiiev-web.github.io/unsubscribed/repo/video-use.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/descript.html

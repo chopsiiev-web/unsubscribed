@@ -28,7 +28,7 @@ Yes: Inbox Zero runs on your own server.
 
 ## Our reviews
 
-- [Inbox Zero review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-10.html#elie222-inbox-zero)
-- [Flectar Mail review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-07.html#flectar-mail)
+- [Inbox Zero review](https://chopsiiev-web.github.io/unsubscribed/repo/inbox-zero.html)
+- [Flectar Mail review](https://chopsiiev-web.github.io/unsubscribed/repo/flectar-mail.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/superhuman.html

@@ -27,6 +27,6 @@ Not on a server. The repos we reviewed run as: desktop app.
 
 ## Our reviews
 
-- [Donut Browser review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-06.html#donutbrowser-donutbrowser)
+- [Donut Browser review](https://chopsiiev-web.github.io/unsubscribed/repo/donut-browser.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/multilogin.html

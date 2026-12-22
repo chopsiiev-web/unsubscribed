@@ -28,7 +28,7 @@ Yes: Stalwart, Mailflare run on your own server.
 
 ## Our reviews
 
-- [Stalwart review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-18.html#stalwartlabs-stalwart)
-- [Mailflare review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-30.html#hieunc229-mailflare)
+- [Stalwart review](https://chopsiiev-web.github.io/unsubscribed/repo/stalwart.html)
+- [Mailflare review](https://chopsiiev-web.github.io/unsubscribed/repo/mailflare.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/google-workspace.html

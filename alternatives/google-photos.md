@@ -27,6 +27,6 @@ Yes: Immich runs on your own server.
 
 ## Our reviews
 
-- [Immich review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-15.html#immich-app-immich)
+- [Immich review](https://chopsiiev-web.github.io/unsubscribed/repo/immich.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/google-photos.html

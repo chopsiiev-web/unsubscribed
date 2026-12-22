@@ -28,7 +28,7 @@ Yes: Firecrawl, Wigolo run on your own server.
 
 ## Our reviews
 
-- [Firecrawl review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-03.html#firecrawl-firecrawl)
-- [Wigolo review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-13.html#knockoutez-wigolo)
+- [Firecrawl review](https://chopsiiev-web.github.io/unsubscribed/repo/firecrawl.html)
+- [Wigolo review](https://chopsiiev-web.github.io/unsubscribed/repo/wigolo.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/firecrawl-cloud.html

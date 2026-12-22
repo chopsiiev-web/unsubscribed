@@ -28,7 +28,7 @@ Yes: DBX runs on your own server.
 
 ## Our reviews
 
-- [DBX review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-18.html#t8y2-dbx)
-- [DBDelve review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-12.html#shayanabbas1-dbdelve)
+- [DBX review](https://chopsiiev-web.github.io/unsubscribed/repo/dbx.html)
+- [DBDelve review](https://chopsiiev-web.github.io/unsubscribed/repo/dbdelve.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/jetbrains-datagrip.html

@@ -27,6 +27,6 @@ Not on a server. The repos we reviewed run as: browser extension, command line.
 
 ## Our reviews
 
-- [Harper review](https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-05.html#automattic-harper)
+- [Harper review](https://chopsiiev-web.github.io/unsubscribed/repo/harper.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/grammarly.html
