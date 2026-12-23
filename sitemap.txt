@@ -102,6 +102,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/freqtrade.html
 https://chopsiiev-web.github.io/unsubscribed/repo/genoffice.html
 https://chopsiiev-web.github.io/unsubscribed/repo/gstack.html
 https://chopsiiev-web.github.io/unsubscribed/repo/handy.html
+https://chopsiiev-web.github.io/unsubscribed/repo/hanko.html
 https://chopsiiev-web.github.io/unsubscribed/repo/harbor.html
 https://chopsiiev-web.github.io/unsubscribed/repo/harper.html
 https://chopsiiev-web.github.io/unsubscribed/repo/hex.html
@@ -132,6 +133,8 @@ https://chopsiiev-web.github.io/unsubscribed/repo/nocodb.html
 https://chopsiiev-web.github.io/unsubscribed/repo/odoo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/omnivoice.html
 https://chopsiiev-web.github.io/unsubscribed/repo/open-code-review.html
+https://chopsiiev-web.github.io/unsubscribed/repo/openbar.html
+https://chopsiiev-web.github.io/unsubscribed/repo/opencharts.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opencode.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openhack.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openidea.html
@@ -153,6 +156,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/sparkyfitness.html
 https://chopsiiev-web.github.io/unsubscribed/repo/stalwart.html
 https://chopsiiev-web.github.io/unsubscribed/repo/strata.html
 https://chopsiiev-web.github.io/unsubscribed/repo/superset.html
+https://chopsiiev-web.github.io/unsubscribed/repo/supertokens.html
 https://chopsiiev-web.github.io/unsubscribed/repo/supoclip.html
 https://chopsiiev-web.github.io/unsubscribed/repo/tapflow.html
 https://chopsiiev-web.github.io/unsubscribed/repo/trivy.html

@@ -2,12 +2,14 @@
 
 DegenView is our top open-source alternative to TradingView on GitHub. Verdict: Test first. 656 stars, last commit 23 December 2026.
 
-TradingView costs $12.95 a month on its own pricing page, read 18 December 2026.
+TradingView costs $12.95 a month on its own pricing page, read 23 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [TradingView](https://www.tradingview.com/pricing/) | $12.95 a month | — | — | — | — | — | — |
 | [DegenView](https://github.com/degenview/degenview) | No licence fee | GPL-3.0 | Desktop app | 656 | 31 | 23 December 2026 | Test first |
+| [OpenBar](https://github.com/margbug01/OpenBar) | No licence fee | MIT | Desktop app | 637 | 14 | 23 December 2026 | Test first |
+| [OpenCharts](https://github.com/dylanpersonguy/OpenCharts) | No licence fee | MIT | Your own server | 533 | 3 | 13 December 2026 | Test first |
 
 Price from TradingView's own pricing page. Repo numbers from GitHub, refreshed 23 December 2026.
 
@@ -15,18 +17,20 @@ Price from TradingView's own pricing page. Repo numbers from GitHub, refreshed 2
 
 ### How much does TradingView cost?
 
-$12.95 a month for the Essential plan, on TradingView's own pricing page, read 18 December 2026.
+$12.95 a month for the Essential plan, on TradingView's own pricing page, read 23 December 2026.
 
 ### Is there a free open-source alternative to TradingView?
 
-Yes. DegenView has the GPL-3.0 licence: no licence fee and no paid API keys.
+Yes. DegenView has the GPL-3.0 licence: no licence fee and no paid API keys. All 3 repos we reviewed are free like this.
 
 ### Can I host it myself?
 
-Not on a server. The repos we reviewed run as: desktop app.
+Yes: OpenCharts runs on your own server.
 
 ## Our reviews
 
 - [DegenView review](https://chopsiiev-web.github.io/unsubscribed/repo/degenview.html)
+- [OpenBar review](https://chopsiiev-web.github.io/unsubscribed/repo/openbar.html)
+- [OpenCharts review](https://chopsiiev-web.github.io/unsubscribed/repo/opencharts.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/tradingview.html
