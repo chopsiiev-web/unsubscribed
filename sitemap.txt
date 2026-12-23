@@ -66,6 +66,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/wispr-flow.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/zapier.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/zendesk.html
 https://chopsiiev-web.github.io/unsubscribed/repo/affine.html
+https://chopsiiev-web.github.io/unsubscribed/repo/agnes-video-generator.html
 https://chopsiiev-web.github.io/unsubscribed/repo/airbyte.html
 https://chopsiiev-web.github.io/unsubscribed/repo/anarlog.html
 https://chopsiiev-web.github.io/unsubscribed/repo/appwrite.html
@@ -85,6 +86,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/doory.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dossier.html
 https://chopsiiev-web.github.io/unsubscribed/repo/edgeever.html
 https://chopsiiev-web.github.io/unsubscribed/repo/editkin.html
+https://chopsiiev-web.github.io/unsubscribed/repo/effectcraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/erpnext.html
 https://chopsiiev-web.github.io/unsubscribed/repo/firecrawl.html
 https://chopsiiev-web.github.io/unsubscribed/repo/flectar-mail.html
@@ -126,6 +128,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/omnivoice.html
 https://chopsiiev-web.github.io/unsubscribed/repo/open-code-review.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opencode.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openhack.html
+https://chopsiiev-web.github.io/unsubscribed/repo/openidea.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opensign.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pascal-editor.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pdfcraft.html
@@ -184,3 +187,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-19.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-20.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-21.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-22.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-23.html

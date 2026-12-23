@@ -1,0 +1,452 @@
+[
+ {
+  "title": "OpenIDEA",
+  "intro": "A free native IDE that works like IntelliJ IDEA, for developers who already know the IntelliJ shortcuts.",
+  "kind": "try",
+  "body": "OpenIDEA keeps the IntelliJ keymap and the tool windows, and underneath it's a native app with a Rust core. The benchmark in its own README says it opens a project a lot faster. It's only 63 days old. 407 people have worked on it so far and there was a commit today. IntelliJ IDEA Ultimate you pay for per user every year. This one you install and keep running yourself, and when it breaks there's nobody to call.",
+  "verdict": "If your hands already know the IntelliJ shortcuts, run it next to IntelliJ IDEA Ultimate for a few months before you cancel anything.",
+  "other_side": "Keep paying if your team needs a tool that's been around and working for years.",
+  "facts": {
+   "repo": "l0ng-ai/openidea",
+   "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+   "language": "TypeScript",
+   "stars": 16601,
+   "starsSince": 228,
+   "created": "2026-10-21",
+   "last_commit": "2026-12-23",
+   "license": "Apache-2.0",
+   "contributors": 407,
+   "commits": 7875,
+   "days_old": 63,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 17,
+   "replaces": "IntelliJ IDEA Ultimate",
+   "plan": "IntelliJ IDEA Ultimate",
+   "price": "$719.00",
+   "per": "user per year",
+   "price_quote": "$719.00 per user, per year Freeze your price for 2–3 years",
+   "pricing_url": "https://www.jetbrains.com/idea/buy/",
+   "readme_excerpt": "              The IDE you know, rebuilt in Rust.     English ·  简体中文  ·  Türkçe  ·  Azərbaycanca  ·  Русский  ·  日本語  ·  العربية        Download   &nbsp;·&nbsp;  Website  &nbsp;·&nbsp;  Docs  &nbsp;·&nbsp;  Benchmark  &nbsp;·&nbsp;  Plugins  &nbsp;·&nbsp;  Community    https://github.com/user-attachments/assets/234dd54c-1255-4b3a-b35c-533d78d737c0 OpenIDEA brings the IntelliJ IDEA way of working — its keymap, its tool windows, its search-everything habits — to a native app with a Rust core. Editor, code insight, debugger, Git, terminal, database and HTTP clients, for 60+ languages. Builds for macOS, Windows and Linux. On macOS you can also install it with Homebrew: ```bash brew install --cask l0ng-ai/tap/openidea ``` ## Sponsors            Thanks to  HuaLongAI  for sponsoring this project! HuaLongAI is a stable, efficient API relay service for Codex, DeepSeek and Claude models, with 100% direct access to official sources, undiluted models and an average SLA above 99.2%. It offers transparent, token-level billing you can verify line by line, plus enterprise contracts and invoices.  Sign up through OpenIDEA to get $2 in free credit.       ## Benchmark Opening [freqtrade](https://github.com/freqtrade/freqtrade) (Python, ~770 files) with warm caches, median of 5 runs: | | OpenIDEA | IntelliJ IDEA 2026.2.3 | | --------------------------- | ----------------- | ---------------------- | | Window with the project | **0.9 s** | 3.1 s | | Ready (CPU settled) | **1.1 s** | 13.2 s | | Mem",
+   "url": "https://github.com/l0ng-ai/openidea",
+   "strongest_verdict": "try",
+   "stars_today": 228,
+   "stars_average_day": 264,
+   "forks_today": 20,
+   "forks_average_day_before": 23.7,
+   "commits_last_12_weeks": 7373,
+   "commits_last_full_week": 1101,
+   "issues_opened_last_days": 142,
+   "issue_window_days": 2,
+   "owner_public_repos": 14,
+   "owner_stars_all_repos": 19017,
+   "owner_other_top_repos": [
+    [
+     "tty7",
+     1620
+    ],
+    [
+     "papr",
+     620
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Developer tools",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    54.5
+   ],
+   [
+    "Rust",
+    42.4
+   ],
+   [
+    "CSS",
+    1.5
+   ],
+   [
+    "Java",
+    1.0
+   ],
+   [
+    "Python",
+    0.4
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "EffectCraft",
+  "intro": "A free, open source app for motion graphics and compositing, for anyone who animates or puts video together.",
+  "kind": "try",
+  "body": "EffectCraft is a free compositor from the people who made photocraft. It runs natively on desktop and in the browser. The repo is pretty new and already has 205 contributors.\n\nIt's still alpha, and the README says they're still working on compatibility and on how close the rendering gets. So if you do client work, keep After Effects for now, because if a render comes out wrong there's nobody to ask. After Effects is $22.99 a month on the annual plan, paid monthly.",
+  "verdict": "Try EffectCraft on a side project first, before you cancel After Effects.",
+  "other_side": "Keep paying if your client work needs files that look the same on the client's screen as they did on yours.",
+  "facts": {
+   "repo": "storytold/effectcraft",
+   "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
+   "language": "Rust",
+   "stars": 10111,
+   "starsSince": 44,
+   "created": "2026-10-01",
+   "last_commit": "2026-12-23",
+   "license": "Apache-2.0",
+   "contributors": 205,
+   "commits": 8005,
+   "days_old": 83,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 10,
+   "replaces": "Adobe After Effects",
+   "plan": "After Effects",
+   "price": "$22.99",
+   "per": "month",
+   "price_quote": "US$22.99/mo _Annual, billed monthly_",
+   "pricing_url": "https://www.adobe.com/products/aftereffects/plans.html",
+   "readme_excerpt": "                       EffectCraft    English ·  日本語       Motion graphics and visual effects; an open-source, professional motion graphics and visual effects studio, built in pure Rust.      A free, open-source compositor: compositions, layers, keyframes, 308 effects, layer styles, expressions, 3D cameras and lights, and a render queue, native on macOS, Windows and Linux, and in the browser. Young, moving fast, and already usable.                                   EffectCraft on getartcraft.com   ·  ArtCraft  ·  All Crafting Apps    ## Project status and recent highlights EffectCraft is in **alpha**. The native and browser builds support composition, animation and export workflows. Compatibility and rendering fidelity are still being refined. See [Where it stands](#where-it-stands) for the current limits. [EffectCraft v0.26.0](https://github.com/storytold/effectcraft/releases/tag/v0.26.0) brings: - Smoother playback of long-GOP footage by reusing the video decoder between frames. - More reliable shutdown and export cleanup when previews are rendering. - Better preservation of property links and frozen Object Mattes when projects are duplicated or imported. See [Releases](https://github.com/storytold/effectcraft/releases) for downloads and full release notes, and the [roadmap](ROADMAP.md) for work in development.       > [!NOTE] > **ArtCraft is a community of artists from all walks of life.** Digital, generative, music, > games &mdash; if you make things, you're one of us. **",
+   "url": "https://github.com/storytold/effectcraft",
+   "strongest_verdict": "try",
+   "stars_today": 44,
+   "stars_average_day": 122,
+   "forks_today": 5,
+   "forks_average_day_before": 8.8,
+   "commits_last_12_weeks": 5060,
+   "commits_last_full_week": 580,
+   "issues_opened_last_days": 132,
+   "issue_window_days": 5,
+   "owner_public_repos": 82,
+   "owner_stars_all_repos": 343985,
+   "owner_other_top_repos": [
+    [
+     "photocraft",
+     85640
+    ],
+    [
+     "craft-anything",
+     55123
+    ],
+    [
+     "artcraft",
+     44171
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Video & audio",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    96.2
+   ],
+   [
+    "WGSL",
+    1.8
+   ],
+   [
+    "JavaScript",
+    1.0
+   ],
+   [
+    "Python",
+    0.4
+   ],
+   [
+    "Shell",
+    0.3
+   ],
+   [
+    "PowerShell",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/storytold__effectcraft.jpg",
+   "from": "https://raw.githubusercontent.com/storytold/effectcraft/HEAD/docs/images/effectcraft-hero.png",
+   "w": 1400,
+   "h": 850
+  }
+ },
+ {
+  "title": "EdgeEver",
+  "intro": "An open-source notes and knowledge base app you host yourself, for people who want Notion without the subscription.",
+  "kind": "try",
+  "body": "Notion Plus costs €9.50 per seat a month, and for a team of ten that's €95. EdgeEver has the old three-pane layout. The README says it fits inside Cloudflare's free quotas, and there's also a Docker setup for running it on your own NAS or VPS. Setup and maintenance are on you.\n\nThe repo is active. Someone committed today.\n\nNotion sells Plus to small teams who work in the same pages. The README says EdgeEver is for personal notes, so the ten-person comparison probably doesn't hold.",
+  "verdict": "Worth a try next to Notion for notes nobody else needs to see. It deploys to Cloudflare, so you need to be fine with that.",
+  "other_side": "Keep paying if nobody on your team wants to run a server.",
+  "facts": {
+   "repo": "tianma-if/edgeever",
+   "description": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
+   "language": "TypeScript",
+   "stars": 4613,
+   "starsSince": 33,
+   "created": "2026-06-26",
+   "last_commit": "2026-12-23",
+   "license": "AGPL-3.0",
+   "contributors": 41,
+   "commits": 3927,
+   "days_old": 180,
+   "days_since_commit": 0,
+   "issues_ever": 917,
+   "stars_per_issue": 5,
+   "replaces": "Notion",
+   "plan": "Plus",
+   "price": "€9.50",
+   "per": "user per month",
+   "price_quote": "Plus €9.50 per seat / month For small teams and professionals to work together.",
+   "pricing_url": "https://www.notion.com/pricing",
+   "readme_excerpt": "      EdgeEver      AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), external connectors, web clipper & MCP. 100% free on Cloudflare or Docker.                                               简体中文  |  繁體中文  |  English  |  Español  |  Deutsch  |  Français  |  日本語  |  Polski  |  Русский  |  Tiếng Việt         Telegram Group  &nbsp;|&nbsp;  🌐 Live Demo  &nbsp;|&nbsp;  🗺️ Roadmap  &nbsp;|&nbsp;  📱 Clients & Extension  &nbsp;|&nbsp;  Feature Matrix & Capabilities  &nbsp;|&nbsp;  📥 Note Migration            EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency three-pane productivity workflow (Tree View · Note List · Editor) while offering an open data architecture and seamless AI Agent integration for complete ownership and smart productivity. > 💡 **Serverless & 100% Free Forever** > EdgeEver can run within Cloudflare's free quotas with no server purchase or VPS maintenance. Users who prefer a VPS, NAS, or home server can deploy the same application with Docker. > ⭐ If EdgeEver is useful to you, consider giving it a Star. Your support helps more people discover the project. ## Why EdgeEver Many users of **note-taking apps and personal knowledge bases** simply want a **reliable, open, and fast** personal knowledge base. However, existing mainstream solutions all present tradeoffs: * **Evernote**: Offers the smoothest, mo",
+   "url": "https://github.com/tianma-if/edgeever",
+   "strongest_verdict": "cancel",
+   "stars_today": 33,
+   "stars_average_day": 26,
+   "forks_today": 11,
+   "forks_average_day_before": 22.7,
+   "commits_last_12_weeks": 1595,
+   "commits_last_full_week": 167,
+   "issues_opened_last_days": 247,
+   "issue_window_days": 30,
+   "owner_public_repos": 29,
+   "owner_stars_all_repos": 5014,
+   "owner_other_top_repos": [
+    [
+     "yoma",
+     163
+    ],
+    [
+     "awesome_product_design",
+     120
+    ]
+   ],
+   "price_team_of_10": 95.0
+  },
+  "tags": {
+   "domain": "Notes & knowledge",
+   "audience": "Just me",
+   "runs": [
+    "Your own server",
+    "Mobile app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    56.7
+   ],
+   [
+    "JavaScript",
+    28.5
+   ],
+   [
+    "HTML",
+    5.5
+   ],
+   [
+    "Swift",
+    5.1
+   ],
+   [
+    "Astro",
+    1.6
+   ],
+   [
+    "CSS",
+    1.2
+   ]
+  ],
+  "image": {
+   "src": "img/tianma-if__edgeever.jpg",
+   "from": "https://raw.githubusercontent.com/tianma-if/edgeever/HEAD/assets/readme/edgeever-hero-v8-en.png",
+   "w": 1400,
+   "h": 787
+  }
+ },
+ {
+  "title": "Agnes Video Generator",
+  "intro": "Runs on your own server and turns a line of text or a picture into a short AI video.",
+  "kind": "try",
+  "body": "Runway Standard is $12 a month if you pay for the year. This one also adds narration and subtitles for multi-shot stories. The README says all you need is a free Agnes AI API key, and no GPU. So the whole thing depends on that one free key, and you run the app yourself. It got 75 stars today. On a normal day it gets about 7. Five people work on it and the last commit was today.",
+  "verdict": "If you make short clips and can run it yourself, try it next to Runway.",
+  "other_side": "Keep paying if you don't want all your videos hanging on one free API key.",
+  "facts": {
+   "repo": "lcy362/agnes-video-generator",
+   "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
+   "language": "Python",
+   "stars": 1333,
+   "starsSince": 75,
+   "created": "2026-06-12",
+   "last_commit": "2026-12-23",
+   "license": "MIT",
+   "contributors": 5,
+   "commits": 806,
+   "days_old": 194,
+   "days_since_commit": 0,
+   "issues_ever": 224,
+   "stars_per_issue": 6,
+   "replaces": "Runway",
+   "plan": "Standard",
+   "price": "$12",
+   "per": "month",
+   "price_quote": "Standard Billed annually. Save $36/year. For curious creators trying AI video $15 $12 /month",
+   "pricing_url": "https://runwayml.com/pricing",
+   "readme_excerpt": "# 🎬 Agnes Video Generator — Completely Free AI Video Generator [ ](README_ZH.md) [ ](https://github.com/lcy362/agnes-video-generator) [ ](https://github.com/lcy362/agnes-video-generator/blob/HEAD/LICENSE) [ ](https://www.python.org/) [ ](https://video.lichuanyang.top) [ ](https://hub.docker.com/r/lcy362/free-short-video) [ ](https://www.npmjs.com/package/free-short-video) [ ](https://sonarcloud.io/project/overview?id=lcy362_agnes-video-generator) [ ](https://sonarcloud.io/project/overview?id=lcy362_agnes-video-generator)           { \"@context\": \"https://schema.org\", \"@type\": \"SoftwareApplication\", \"name\": \"Agnes Video Generator\", \"alternateName\": [\"Free AI Video Generator\", \"Free Short Video\"], \"applicationCategory\": \"MultimediaApplication\", \"operatingSystem\": \"Linux, macOS, Windows\", \"description\": \"A completely free, open-source AI video generator (MIT) with two independent, production-ready editions: the Web Version (no install, one click) and the Downloadable Version (more features, one-command install). An agnes-video agent skill is also available for fully automated runs. Generate 4-12s 720P clips from text or images with Agnes Video 2.5 Flash, or build narrated, auto-subtitled multi-shot stories. No subscription, no credits, no watermark, no GPU: only a free Agnes AI API key is needed.\", \"url\": \"https://video.lichuanyang.top/en\", \"codeRepository\": \"https://github.com/lcy362/agnes-video-generator\", \"downloadUrl\": \"https://github.com/lcy362/agnes-video-generator\", \"softw",
+   "url": "https://github.com/lcy362/agnes-video-generator",
+   "strongest_verdict": "try",
+   "stars_today": 75,
+   "stars_average_day": 7,
+   "forks_today": 6,
+   "forks_average_day_before": 5.9,
+   "commits_last_12_weeks": 180,
+   "commits_last_full_week": 18,
+   "issues_opened_last_days": 135,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "Video & audio",
+   "audience": "Just me",
+   "runs": [
+    "Your own server",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    79.6
+   ],
+   [
+    "Vue",
+    11.1
+   ],
+   [
+    "TypeScript",
+    6.7
+   ],
+   [
+    "CSS",
+    1.2
+   ],
+   [
+    "Shell",
+    0.6
+   ],
+   [
+    "JavaScript",
+    0.4
+   ]
+  ],
+  "image": {
+   "src": "img/lcy362__agnes-video-generator.jpg",
+   "from": "https://raw.githubusercontent.com/lcy362/agnes-video-generator/HEAD/images/home.png",
+   "w": 1400,
+   "h": 889
+  }
+ },
+ {
+  "title": "Open Code Review",
+  "intro": "Alibaba's open source AI code review tool, and the reviews run on whatever model you point it at.",
+  "kind": "try",
+  "body": "CodeRabbit Essentials is listed at $5. Open Code Review reads your Git diffs and sends the changed files to an LLM agent, and the agent leaves comments on specific lines.\n\nThe README says it ran inside the company for two years and tens of thousands of developers used it there. 254 people have contributed to it and someone pushed a commit today.\n\nYou have to set up your own model endpoint and pay for the tokens yourself. With a saving this small, the token bill eats into it.",
+  "verdict": "If you already pay for an OpenAI or Anthropic key, run it next to CodeRabbit for a while. When the token bill comes out smaller than the plan, cancel the plan.",
+  "other_side": "Keep paying if you don't want to set up a CLI and look after a model endpoint yourself.",
+  "facts": {
+   "repo": "alibaba/open-code-review",
+   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "language": "Go",
+   "stars": 60156,
+   "starsSince": 63,
+   "created": "2026-05-18",
+   "last_commit": "2026-12-23",
+   "license": "Apache-2.0",
+   "contributors": 254,
+   "commits": 1003,
+   "days_old": 219,
+   "days_since_commit": 0,
+   "issues_ever": 725,
+   "stars_per_issue": 83,
+   "replaces": "CodeRabbit",
+   "plan": "Essentials",
+   "price": "$5",
+   "per": "month",
+   "price_quote": "Standard rates only. Add-ons are billed separately. | 5 Carrots ($5)",
+   "pricing_url": "https://www.coderabbit.ai/pricing",
+   "readme_excerpt": "         OpenCodeReview                                                                                            English |  简体中文  |  日本語  |  한국어  |  Русский  |  Türkçe  |  Français  |  Tiếng Việt  |  Bahasa Indonesia  |  Português (Brasil)    --- ## What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. The agent can read full file contents, search the codebase, inspect other changed files for context, and produce deep reviews — not just surface-level diff feedback. Beyond diff review, `ocr scan` reviews entire files for auditing unfamiliar codebases or directories that have no meaningful diff. Visit the [official website](https://open-codereview.ai) for more details.   ## Benchmark > We continually refine Open Code Review using its performance on the benchmark and real code review tasks from tens of thousands of developers at Alibaba. We balance review quality, token usage, and review time to make the tool practical for everyday use at sc",
+   "url": "https://github.com/alibaba/open-code-review",
+   "strongest_verdict": "cancel",
+   "stars_today": 63,
+   "stars_average_day": 275,
+   "forks_today": 9,
+   "forks_average_day_before": 15.7,
+   "commits_last_12_weeks": 211,
+   "commits_last_full_week": 17,
+   "issues_opened_last_days": 108,
+   "issue_window_days": 30,
+   "owner_public_repos": 507,
+   "owner_stars_all_repos": 858309,
+   "owner_other_top_repos": [
+    [
+     "arthas",
+     37655
+    ],
+    [
+     "nacos",
+     33596
+    ],
+    [
+     "easyexcel",
+     33483
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Developer tools",
+   "audience": "Company",
+   "runs": [
+    "Command line"
+   ],
+   "needs_paid_keys": true
+  },
+  "langs": [
+   [
+    "Go",
+    70.3
+   ],
+   [
+    "JavaScript",
+    11.4
+   ],
+   [
+    "TypeScript",
+    10.3
+   ],
+   [
+    "Kotlin",
+    5.1
+   ],
+   [
+    "CSS",
+    1.7
+   ],
+   [
+    "HTML",
+    0.6
+   ]
+  ],
+  "image": null
+ }
+]

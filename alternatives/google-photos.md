@@ -1,15 +1,15 @@
 # Open-source alternatives to Google Photos
 
-Immich is our top open-source alternative to Google Photos. Verdict: Test first. 123,516 stars, last commit 22 December 2026.
+Immich is our top open-source alternative to Google Photos. Verdict: Test first. 123,668 stars, last commit 23 December 2026.
 
 Google Photos costs $1.99 a month on its own pricing page, read 15 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Google Photos](https://one.google.com/about/plans) | $1.99 a month | — | — | — | — | — | — |
-| [Immich](https://github.com/immich-app/immich) | No licence fee | AGPL-3.0 | Your own server, Mobile app | 123,516 | 1,080 | 22 December 2026 | Test first |
+| [Immich](https://github.com/immich-app/immich) | No licence fee | AGPL-3.0 | Your own server, Mobile app | 123,668 | 1,080 | 23 December 2026 | Test first |
 
-Price from Google Photos's own pricing page. Repo numbers from GitHub, refreshed 22 December 2026.
+Price from Google Photos's own pricing page. Repo numbers from GitHub, refreshed 23 December 2026.
 
 ## Questions people ask
 

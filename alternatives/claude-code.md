@@ -1,18 +1,18 @@
 # Open-source alternatives to Claude Code
 
-OpenCode is our top open-source alternative to Claude Code. Verdict: Test first. 235,217 stars, last commit 22 December 2026.
+OpenCode is our top open-source alternative to Claude Code. Verdict: Test first. 235,461 stars, last commit 23 December 2026.
 
 Claude Code costs $17 a month on its own pricing page, read 21 December 2026. We've reviewed 4 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Claude Code](https://claude.com/pricing) | $17 a month | — | — | — | — | — | — |
-| [OpenCode](https://github.com/anomalyco/opencode) | No licence fee | MIT | Command line, Desktop app | 235,217 | 1,125 | 22 December 2026 | Test first |
-| [Pi](https://github.com/earendil-works/pi) | No licence fee | MIT | Command line | 128,235 | 324 | 22 December 2026 | Test first |
-| [jcode](https://github.com/1jehuang/jcode) | No licence fee | MIT | Command line | 23,584 | 66 | 22 December 2026 | Test first |
-| [Mistral Vibe](https://github.com/mistralai/mistral-vibe) | No licence fee | Apache-2.0 | Command line | 5,706 | 15 | 18 December 2026 | Test first |
+| [OpenCode](https://github.com/anomalyco/opencode) | No licence fee | MIT | Command line, Desktop app | 235,461 | 1,125 | 23 December 2026 | Test first |
+| [Pi](https://github.com/earendil-works/pi) | No licence fee | MIT | Command line | 128,730 | 324 | 23 December 2026 | Test first |
+| [jcode](https://github.com/1jehuang/jcode) | No licence fee | MIT | Command line | 23,835 | 66 | 23 December 2026 | Test first |
+| [Mistral Vibe](https://github.com/mistralai/mistral-vibe) | No licence fee | Apache-2.0 | Command line | 5,716 | 15 | 22 December 2026 | Test first |
 
-Price from Claude Code's own pricing page. Repo numbers from GitHub, refreshed 22 December 2026.
+Price from Claude Code's own pricing page. Repo numbers from GitHub, refreshed 23 December 2026.
 
 ## Questions people ask
 

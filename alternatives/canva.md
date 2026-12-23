@@ -1,15 +1,15 @@
 # Open-source alternatives to Canva
 
-Doory is our top open-source alternative to Canva. Verdict: Test first. 3,261 stars, last commit 22 December 2026.
+Doory is our top open-source alternative to Canva. Verdict: Test first. 3,263 stars, last commit 22 December 2026.
 
 Canva costs $18 a month on its own pricing page, read 22 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Canva](https://www.canva.com/pricing/) | $18 a month | — | — | — | — | — | — |
-| [Doory](https://github.com/shaongitbd/doory) | Read the licence | Custom | Your own server | 3,261 | 21 | 22 December 2026 | Test first |
+| [Doory](https://github.com/shaongitbd/doory) | Read the licence | Custom | Your own server | 3,263 | 21 | 22 December 2026 | Test first |
 
-Price from Canva's own pricing page. Repo numbers from GitHub, refreshed 22 December 2026.
+Price from Canva's own pricing page. Repo numbers from GitHub, refreshed 23 December 2026.
 
 ## Questions people ask
 
