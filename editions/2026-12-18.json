@@ -186,7 +186,7 @@
   "title": "DegenView",
   "intro": "A free desktop charting app for traders who want TradingView-style charts and Pine scripts and don't want to pay for a subscription.",
   "kind": "try",
-  "body": "TradingView Essential is $12.95 a month. DegenView runs Pine scripts on your own computer, according to the README, and alerts and watchlists are stored there too, so there's no server to rent. You install it and keep it updated yourself, and if something breaks there's no support to write to. The repo is 69 days old. It picked up 28 stars today, which is a lot more than it usually gets.",
+  "body": "TradingView Essential is $12.95 a month if you pay for the year. DegenView runs Pine scripts on your own computer, according to the README, and alerts and watchlists are stored there too, so there's no server to rent. You install it and keep it updated yourself, and if something breaks there's no support to write to. The repo is 69 days old. It picked up 28 stars today, which is a lot more than it usually gets.",
   "verdict": "Run DegenView alongside TradingView for a few weeks before you cancel anything.",
   "other_side": "Keep paying if you need the charts to work without you touching anything, and you want a support team to call when they break.",
   "facts": {
