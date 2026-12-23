@@ -6,6 +6,7 @@ https://chopsiiev-web.github.io/unsubscribed/privacy.html
 https://chopsiiev-web.github.io/unsubscribed/contact.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/3commas.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-premiere-pro.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/airtable.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/apollo-io.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/auth0.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/botpress.html
@@ -61,6 +62,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/teal.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/teamviewer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/topaz-gigapixel.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/tradingview.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/typeform.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/vapi.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/wispr-flow.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/zapier.html
@@ -72,6 +74,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/anarlog.html
 https://chopsiiev-web.github.io/unsubscribed/repo/appwrite.html
 https://chopsiiev-web.github.io/unsubscribed/repo/arcane.html
 https://chopsiiev-web.github.io/unsubscribed/repo/autoclip.html
+https://chopsiiev-web.github.io/unsubscribed/repo/baserow.html
 https://chopsiiev-web.github.io/unsubscribed/repo/cap.html
 https://chopsiiev-web.github.io/unsubscribed/repo/chatwoot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/claude-code-security-review.html
@@ -80,6 +83,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/dbdelve.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dbx.html
 https://chopsiiev-web.github.io/unsubscribed/repo/degenview.html
 https://chopsiiev-web.github.io/unsubscribed/repo/documenso.html
+https://chopsiiev-web.github.io/unsubscribed/repo/docuseal.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dograh.html
 https://chopsiiev-web.github.io/unsubscribed/repo/donut-browser.html
 https://chopsiiev-web.github.io/unsubscribed/repo/doory.html
@@ -115,6 +119,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/joplin.html
 https://chopsiiev-web.github.io/unsubscribed/repo/kilo-code.html
 https://chopsiiev-web.github.io/unsubscribed/repo/langbot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/libredesk.html
+https://chopsiiev-web.github.io/unsubscribed/repo/limesurvey.html
 https://chopsiiev-web.github.io/unsubscribed/repo/locally-uncensored.html
 https://chopsiiev-web.github.io/unsubscribed/repo/logto.html
 https://chopsiiev-web.github.io/unsubscribed/repo/loki.html
@@ -123,12 +128,14 @@ https://chopsiiev-web.github.io/unsubscribed/repo/mimik.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mini-swe-agent.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mistral-vibe.html
 https://chopsiiev-web.github.io/unsubscribed/repo/n8n.html
+https://chopsiiev-web.github.io/unsubscribed/repo/nocodb.html
 https://chopsiiev-web.github.io/unsubscribed/repo/odoo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/omnivoice.html
 https://chopsiiev-web.github.io/unsubscribed/repo/open-code-review.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opencode.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openhack.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openidea.html
+https://chopsiiev-web.github.io/unsubscribed/repo/openproject.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opensign.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pascal-editor.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pdfcraft.html

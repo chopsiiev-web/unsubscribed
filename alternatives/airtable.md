@@ -1,0 +1,34 @@
+# Open-source alternatives to Airtable
+
+NocoDB is our top open-source alternative to Airtable on GitHub. Verdict: Ready to switch. 65,809 stars, last commit 22 December 2026.
+
+Airtable costs $20 per user a month on its own pricing page, read 23 December 2026. We've reviewed 2 repos that replace it.
+
+| Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
+|---|---|---|---|--:|--:|---|---|
+| [Airtable](https://airtable.com/pricing) | $20 per user a month | — | — | — | — | — | — |
+| [NocoDB](https://github.com/nocodb/nocodb) | Read the licence | Custom | Your own server | 65,809 | 369 | 22 December 2026 | Ready to switch |
+| [Baserow](https://github.com/baserow/baserow) | Read the licence | Custom | Your own server | 6,592 | 80 | 23 December 2026 | Ready to switch |
+
+Price from Airtable's own pricing page. Repo numbers from GitHub, refreshed 23 December 2026.
+
+## Questions people ask
+
+### How much does Airtable cost?
+
+$20 per user a month for the Team plan, on Airtable's own pricing page, read 23 December 2026.
+
+### Is there a free open-source alternative to Airtable?
+
+Not a clear one. None of the 2 repos we reviewed has both a named licence and no paid API keys. Read each licence first.
+
+### Can I host it myself?
+
+Yes: NocoDB, Baserow run on your own server.
+
+## Our reviews
+
+- [NocoDB review](https://chopsiiev-web.github.io/unsubscribed/repo/nocodb.html)
+- [Baserow review](https://chopsiiev-web.github.io/unsubscribed/repo/baserow.html)
+
+Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/airtable.html

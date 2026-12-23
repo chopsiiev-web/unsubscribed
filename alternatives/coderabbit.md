@@ -1,14 +1,14 @@
 # Open-source alternatives to CodeRabbit
 
-gstack is our top open-source alternative to CodeRabbit. Verdict: Test first. 145,476 stars, last commit 23 December 2026.
+Open Code Review is our top open-source alternative to CodeRabbit. Verdict: Ready to switch. 60,158 stars, last commit 23 December 2026.
 
-CodeRabbit costs $5 a month on its own pricing page, read 23 December 2026. We've reviewed 3 repos that replace it.
+CodeRabbit costs $1 a month on its own pricing page, read 12 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [CodeRabbit](https://www.coderabbit.ai/pricing) | $5 a month | — | — | — | — | — | — |
+| [CodeRabbit](https://www.coderabbit.ai/pricing) | $1 a month | — | — | — | — | — | — |
+| [Open Code Review](https://github.com/alibaba/open-code-review) | No licence fee · needs paid API keys | Apache-2.0 | Command line | 60,158 | 254 | 23 December 2026 | Ready to switch |
 | [gstack](https://github.com/garrytan/gstack) | No licence fee | MIT | Command line | 145,476 | 18 | 23 December 2026 | Test first |
-| [Open Code Review](https://github.com/alibaba/open-code-review) | No licence fee · needs paid API keys | Apache-2.0 | Command line | 60,158 | 254 | 23 December 2026 | Test first |
 | [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) | No licence fee · needs paid API keys | MIT | Command line | 7,441 | 3 | 22 December 2026 | Not yet |
 
 Price from CodeRabbit's own pricing page. Repo numbers from GitHub, refreshed 23 December 2026.
@@ -17,7 +17,7 @@ Price from CodeRabbit's own pricing page. Repo numbers from GitHub, refreshed 23
 
 ### How much does CodeRabbit cost?
 
-$5 a month for the Essentials plan, on CodeRabbit's own pricing page, read 23 December 2026.
+$1 a month for the Essentials plan, on CodeRabbit's own pricing page, read 12 December 2026.
 
 ### Is there a free open-source alternative to CodeRabbit?
 
@@ -29,8 +29,8 @@ Not on a server. The repos we reviewed run as: command line.
 
 ## Our reviews
 
-- [gstack review](https://chopsiiev-web.github.io/unsubscribed/repo/gstack.html)
 - [Open Code Review review](https://chopsiiev-web.github.io/unsubscribed/repo/open-code-review.html)
+- [gstack review](https://chopsiiev-web.github.io/unsubscribed/repo/gstack.html)
 - [Claude Code Security Review review](https://chopsiiev-web.github.io/unsubscribed/repo/claude-code-security-review.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/coderabbit.html
