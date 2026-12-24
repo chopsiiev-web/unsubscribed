@@ -1,15 +1,15 @@
 # Open-source alternatives to Supabase
 
-Appwrite is our top open-source alternative to Supabase on GitHub. Verdict: Ready to switch. 59,174 stars, last commit 23 December 2026.
+Appwrite is our top open-source alternative to Supabase on GitHub. Verdict: Ready to switch. 59,334 stars, last commit 24 December 2026.
 
 Supabase costs $25 a month on its own pricing page, read 23 November 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Supabase](https://supabase.com/pricing) | $25 a month | — | — | — | — | — | — |
-| [Appwrite](https://github.com/appwrite/appwrite) | No licence fee | BSD-3-Clause | Your own server | 59,174 | 579 | 23 December 2026 | Ready to switch |
+| [Appwrite](https://github.com/appwrite/appwrite) | No licence fee | BSD-3-Clause | Your own server | 59,334 | 579 | 24 December 2026 | Ready to switch |
 
-Price from Supabase's own pricing page. Repo numbers from GitHub, refreshed 23 December 2026.
+Price from Supabase's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
 
 ## Questions people ask
 

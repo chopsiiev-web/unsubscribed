@@ -1,15 +1,15 @@
 # Open-source alternatives to Typeform
 
-LimeSurvey is our top open-source alternative to Typeform on GitHub. Verdict: Ready to switch. 3,826 stars, last commit 23 December 2026.
+LimeSurvey is our top open-source alternative to Typeform on GitHub. Verdict: Ready to switch. 3,829 stars, last commit 24 December 2026.
 
 Typeform costs 28 USD a month on its own pricing page, read 23 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Typeform](https://www.typeform.com/pricing/) | 28 USD a month | — | — | — | — | — | — |
-| [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) | Read the licence | Custom | Your own server | 3,826 | 387 | 23 December 2026 | Ready to switch |
+| [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) | Read the licence | Custom | Your own server | 3,829 | 387 | 24 December 2026 | Ready to switch |
 
-Price from Typeform's own pricing page. Repo numbers from GitHub, refreshed 23 December 2026.
+Price from Typeform's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
 
 ## Questions people ask
 

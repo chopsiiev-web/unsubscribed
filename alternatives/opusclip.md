@@ -1,16 +1,16 @@
 # Open-source alternatives to OpusClip
 
-SupoClip is our top open-source alternative to OpusClip. Verdict: Ready to switch. 4,597 stars, last commit 23 December 2026.
+SupoClip is our top open-source alternative to OpusClip. Verdict: Ready to switch. 4,608 stars, last commit 24 December 2026.
 
 OpusClip costs $15 a month on its own pricing page, read 22 November 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [OpusClip](https://www.opus.pro/pricing) | $15 a month | — | — | — | — | — | — |
-| [SupoClip](https://github.com/FujiwaraChoki/supoclip) | No licence fee · needs paid API keys | AGPL-3.0 | Your own server | 4,597 | 9 | 23 December 2026 | Ready to switch |
-| [AutoClip](https://github.com/zhouxiaoka/autoclip) | No licence fee | MIT | Desktop app, Command line | 24,888 | 32 | 23 December 2026 | Test first |
+| [SupoClip](https://github.com/FujiwaraChoki/supoclip) | No licence fee · needs paid API keys | AGPL-3.0 | Your own server | 4,608 | 9 | 24 December 2026 | Ready to switch |
+| [AutoClip](https://github.com/zhouxiaoka/autoclip) | No licence fee | MIT | Desktop app, Command line | 24,975 | 32 | 24 December 2026 | Test first |
 
-Price from OpusClip's own pricing page. Repo numbers from GitHub, refreshed 23 December 2026.
+Price from OpusClip's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
 
 ## Questions people ask
 

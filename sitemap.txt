@@ -24,6 +24,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/docusign-esignature.ht
 https://chopsiiev-web.github.io/unsubscribed/alternatives/doppler.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/elevenlabs.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/evernote.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/figma.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/firecrawl-cloud.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/fivetran.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/github-copilot.html
@@ -82,6 +83,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/cline.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dbdelve.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dbx.html
 https://chopsiiev-web.github.io/unsubscribed/repo/degenview.html
+https://chopsiiev-web.github.io/unsubscribed/repo/deskcommcrm.html
 https://chopsiiev-web.github.io/unsubscribed/repo/documenso.html
 https://chopsiiev-web.github.io/unsubscribed/repo/docuseal.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dograh.html
@@ -118,6 +120,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/jarvis.html
 https://chopsiiev-web.github.io/unsubscribed/repo/jcode.html
 https://chopsiiev-web.github.io/unsubscribed/repo/joplin.html
 https://chopsiiev-web.github.io/unsubscribed/repo/kilo-code.html
+https://chopsiiev-web.github.io/unsubscribed/repo/kortix-companyos.html
 https://chopsiiev-web.github.io/unsubscribed/repo/langbot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/libredesk.html
 https://chopsiiev-web.github.io/unsubscribed/repo/limesurvey.html
@@ -132,6 +135,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/n8n.html
 https://chopsiiev-web.github.io/unsubscribed/repo/nocodb.html
 https://chopsiiev-web.github.io/unsubscribed/repo/odoo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/omnivoice.html
+https://chopsiiev-web.github.io/unsubscribed/repo/op-studio.html
 https://chopsiiev-web.github.io/unsubscribed/repo/open-code-review.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openbar.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opencharts.html
@@ -165,6 +169,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/upscayl.html
 https://chopsiiev-web.github.io/unsubscribed/repo/video-use.html
 https://chopsiiev-web.github.io/unsubscribed/repo/voicebox.html
 https://chopsiiev-web.github.io/unsubscribed/repo/voicestudio.html
+https://chopsiiev-web.github.io/unsubscribed/repo/voxcpm.html
 https://chopsiiev-web.github.io/unsubscribed/repo/wacrm.html
 https://chopsiiev-web.github.io/unsubscribed/repo/wealthfolio.html
 https://chopsiiev-web.github.io/unsubscribed/repo/wigolo.html
@@ -199,3 +204,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-20.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-21.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-22.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-23.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-24.html

@@ -1,16 +1,16 @@
 # Open-source alternatives to Jira
 
-Plane is our top open-source alternative to Jira on GitHub. Verdict: Ready to switch. 64,586 stars, last commit 23 December 2026.
+Plane is our top open-source alternative to Jira on GitHub. Verdict: Ready to switch. 64,647 stars, last commit 24 December 2026.
 
 Jira costs $8.48 per user a month on its own pricing page, read 23 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Jira](https://www.atlassian.com/software/jira/pricing) | $8.48 per user a month | — | — | — | — | — | — |
-| [Plane](https://github.com/makeplane/plane) | No licence fee | AGPL-3.0 | Your own server | 64,586 | 212 | 23 December 2026 | Ready to switch |
-| [OpenProject](https://github.com/opf/openproject) | No licence fee | GPL-3.0 | Your own server | 18,547 | 433 | 23 December 2026 | Ready to switch |
+| [Plane](https://github.com/makeplane/plane) | No licence fee | AGPL-3.0 | Your own server | 64,647 | 213 | 24 December 2026 | Ready to switch |
+| [OpenProject](https://github.com/opf/openproject) | No licence fee | GPL-3.0 | Your own server | 18,562 | 433 | 24 December 2026 | Ready to switch |
 
-Price from Jira's own pricing page. Repo numbers from GitHub, refreshed 23 December 2026.
+Price from Jira's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
 
 ## Questions people ask
 

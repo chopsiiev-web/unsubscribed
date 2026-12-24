@@ -1,0 +1,437 @@
+[
+ {
+  "title": "DeskcommCRM",
+  "intro": "Self-hosted CRM for businesses that sell over WhatsApp, where AI agents answer customers and close the sale in the chat.",
+  "kind": "try",
+  "body": "Kommo Base costs $25 per user a month, and with a whole team on it that adds up.\n\nThe README says there's no monthly fee and the data stays with you. It runs on your own VPS, so you still pay for the server. There's a HostGator kit that sets it up with one command.\n\nThere's no support line, so if something breaks you fix it yourself. 358 people have contributed and the last commit was today.",
+  "verdict": "Worth running next to Kommo if your team sells on WhatsApp and someone can look after a VPS.",
+  "other_side": "Keep paying if your sales team can't lose a day to downtime with nobody to call.",
+  "facts": {
+   "repo": "melgarafael/DeskcommCRM",
+   "description": "Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk & Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.",
+   "language": "TypeScript",
+   "stars": 5807,
+   "starsSince": 14,
+   "created": "2026-04-28",
+   "last_commit": "2026-12-24",
+   "license": "MIT",
+   "contributors": 358,
+   "commits": 26250,
+   "days_old": 240,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 6,
+   "replaces": "Kommo",
+   "plan": "Base",
+   "price": "$25",
+   "per": "user per month",
+   "price_quote": "$25 USD per user/month",
+   "pricing_url": "https://www.kommo.com/pricing/",
+   "readme_excerpt": "  🇧🇷 Português · [🇺🇸 English](README.en.md) · [🇪🇸 Español](README.es.md)         # 🛠️ DeskcommCRM — o Sistema Operacional de Vendas com IA, open source, pro WhatsApp **Agentes de IA que atendem, qualificam e vendem no WhatsApp — dentro de um CRM open source rodando no seu servidor.** **Sem mensalidade, sem feature travada, seus dados com você. A alternativa aberta a Kommo, Octadesk e Intercom.** [ ](https://nextjs.org) [ ](https://www.typescriptlang.org) [ ](https://supabase.com) [ ](hostgator-setup-kit/) [ ](https://github.com/melgarafael/DeskcommCRM/actions/workflows/ci.yml) [ ](LICENSE) [ ](https://github.com/sponsors/melgarafael)   [ ](#contributors-)   [**⚡ Instalar**](#-instalar-na-sua-vps-o-caminho-principal) · [**📖 Curso visual**](https://deskcomm.com.br/curso) · [**🔄 Atualizar**](#-atualizar) · [**🧭 Visão**](VISION.md) · [**🏗️ Arquitetura**](ARCHITECTURE.md) · [**🤝 Contribuir**](CONTRIBUTING.md) · [**🗺️ Roadmap**](#%EF%B8%8F-roadmap)   ⭐ **Se o DeskcommCRM te ajuda, deixe uma estrela:** é o botão **Star**, no topo desta página (com a sua conta do GitHub logada). É grátis, leva um segundo e é o que faz o projeto aparecer para mais gente.   --- > ### ☁️ Rode este CRM em produção com 1 comando > > O DeskcommCRM foi desenvolvido em **parceria com a HostGator**: o [`hostgator-setup-kit/`](hostgator-setup-kit/) > instala o CRM completo (app + WhatsApp + banco) numa VPS com um único comando, e o > [runbook de produção](docs/runbooks/waha-hostgator.md) já assume esse ambient",
+   "url": "https://github.com/melgarafael/DeskcommCRM",
+   "strongest_verdict": "cancel",
+   "stars_today": 14,
+   "stars_average_day": 24,
+   "forks_today": 3,
+   "forks_average_day_before": 6.9,
+   "commits_last_12_weeks": 23732,
+   "commits_last_full_week": 2064,
+   "issues_opened_last_days": 113,
+   "issue_window_days": 7,
+   "price_team_of_10": 250.0
+  },
+  "tags": {
+   "domain": "Sales & CRM",
+   "audience": "Small team",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    91.9
+   ],
+   [
+    "PLpgSQL",
+    5.1
+   ],
+   [
+    "Shell",
+    2.2
+   ],
+   [
+    "JavaScript",
+    0.4
+   ],
+   [
+    "Python",
+    0.2
+   ],
+   [
+    "CSS",
+    0.1
+   ]
+  ],
+  "image": {
+   "src": "img/melgarafael__deskcommcrm.jpg",
+   "from": "https://raw.githubusercontent.com/melgarafael/DeskcommCRM/HEAD/docs/assets/demo-deskcomm.gif",
+   "w": 1400,
+   "h": 850
+  }
+ },
+ {
+  "title": "n8n",
+  "intro": "It runs on your own server, and you connect your apps and AI by dragging boxes and lines on a screen.",
+  "kind": "cancel",
+  "body": "Zapier Professional costs $19.99 a month if you pay for the year. n8n is the same kind of thing, and you build the automations on a canvas the way you would in Zapier. The README has a long list of apps it connects to. You run it on your own server with Docker, so anything that breaks is on you. For the AI steps you put in your own model keys. Someone pushed a commit today.",
+  "verdict": "It needs a Docker container that stays up, and a team that can handle that can stop paying for Zapier.",
+  "other_side": "Keep paying if you don't want to ever think about a server.",
+  "facts": {
+   "repo": "n8n-io/n8n",
+   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+   "language": "TypeScript",
+   "stars": 215342,
+   "starsSince": 139,
+   "created": "2019-06-22",
+   "last_commit": "2026-12-24",
+   "license": "NOASSERTION",
+   "contributors": 924,
+   "commits": 30399,
+   "days_old": 2742,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 215,
+   "replaces": "Zapier",
+   "plan": "Professional",
+   "price": "$19.99",
+   "per": "month",
+   "price_quote": "Starting from $19.99/month, billed annually",
+   "pricing_url": "https://zapier.com/pricing",
+   "readme_excerpt": "  # n8n – The Platform for AI Agents and Workflow Automation Fair-code platform to build and deploy AI agents and workflows. Combine a visual canvas with custom code, run it self-hosted or in the [cloud](https://app.n8n.cloud/login), and connect to 1500+ integrations. AI automation you can trust with real work, from prototype to production.   ## Key Capabilities - **AI-Native Automation Platform**: Build and operationalize AI workflows and multi-step agents using your own data, models, and tools - **Model Flexibility, No Lock-In**: Connect to OpenAI, Anthropic, Google, or open-source models and switch providers without changing your architecture - **From Prototype to Production**: Design multi-step AI workflows with logic, tool use, human approvals, and full observability - **Code When You Need It**: Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows - **Enterprise-Ready AI**: Self-host or deploy securely with role-based access, audit trails, and support for sensitive data - **Leverage What Already Exists**: 1500+ integrations and 9,000+ workflow [templates](https://n8n.io/workflows) to connect AI with your existing systems ## Quick Start Try n8n instantly with our install script (requires [Docker](https://www.docker.com/)): ```sh curl -fsSL https://get.n8n.io | sh ``` Or deploy manually with [Docker](https://docs.n8n.io/hosting/installation/docker/): ``` docker volume create n8n_data docker run -it --rm --name n8n -p 5678:5678 -v n8n_",
+   "url": "https://github.com/n8n-io/n8n",
+   "strongest_verdict": "cancel",
+   "stars_today": 139,
+   "stars_average_day": 79,
+   "forks_today": 20,
+   "forks_average_day_before": 28.1,
+   "commits_last_12_weeks": 7782,
+   "commits_last_full_week": 958,
+   "issues_opened_last_days": 44,
+   "issue_window_days": 6,
+   "owner_public_repos": 48,
+   "owner_stars_all_repos": 246239,
+   "owner_other_top_repos": [
+    [
+     "self-hosted-ai-starter-kit",
+     15456
+    ],
+    [
+     "nod",
+     7984
+    ],
+    [
+     "n8n-docs",
+     1899
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Automation",
+   "audience": "Small team",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    92.2
+   ],
+   [
+    "Vue",
+    6.2
+   ],
+   [
+    "JavaScript",
+    0.8
+   ],
+   [
+    "Python",
+    0.4
+   ],
+   [
+    "SCSS",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/n8n-io__n8n.jpg",
+   "from": "https://raw.githubusercontent.com/n8n-io/n8n/master/assets/n8n-screenshot-readme.png",
+   "w": 1400,
+   "h": 841
+  }
+ },
+ {
+  "title": "Kortix CompanyOS",
+  "intro": "An open-source workspace that keeps a company's AI agents and their memory in one git repo of your own.",
+  "kind": "try",
+  "body": "Claude Cowork on the Pro plan is $20 a month. Paid yearly it comes to $17.\n\nCompanyOS is an open source version of the same thing. It's built for teams, and you can run several agents at once. You pay for your own model key, and you either host it yourself or use their cloud.\n\nThe last commit was today.",
+  "verdict": "Worth trying next to Cowork if your team wants agents on its own infra and can handle the API bills.",
+  "other_side": "Keep paying if you want one fixed price and don't want to run anything yourself.",
+  "facts": {
+   "repo": "kortix-ai/CompanyOS",
+   "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
+   "language": "TypeScript",
+   "stars": 20959,
+   "starsSince": 10,
+   "created": "2024-10-05",
+   "last_commit": "2026-12-24",
+   "license": "NOASSERTION",
+   "contributors": 96,
+   "commits": 25689,
+   "days_old": 810,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 21,
+   "replaces": "Claude Cowork",
+   "plan": "Pro",
+   "price": "$17",
+   "per": "month",
+   "price_quote": "$17 Per month with annual subscription discount ($200 billed up front). $20 if billed monthly.",
+   "pricing_url": "https://claude.com/pricing",
+   "readme_excerpt": "          # Kortix CompanyOS **The open-source CompanyOS: the operating system for the AI-native company.** The leading open-source alternative to Claude Cowork and ChatGPT Work. Open Source &nbsp;·&nbsp; Extensible &nbsp;·&nbsp; Multiplayer &nbsp;·&nbsp; Sovereign Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one place, shared across your whole team. Build custom agents on pi and ship them from your workspace's Git repo. Schedules, webhooks, your tools' events and your team's messages start them. My Kortix routes the work, and swarms of agents run it in parallel, each on its own cloud computer with state that persists. Agents connect to 3,000+ apps, build and host the apps your company needs, and land every change through a review your team approves. Open source, any model (BYOK), managed in our cloud or self-hosted on your infra. [ ](https://github.com/kortix-ai/CompanyOS/stargazers) [ ](https://github.com/kortix-ai/CompanyOS/releases/latest) [ ](https://kortix.com/docs/guide) [ ](#contributing) [Website](https://kortix.com) · [Guide](https://kortix.com/docs/guide) · [Cloud](https://kortix.com/auth) · [AI Transformation](https://kortix.com/services) · [Manifesto](MANIFESTO.md)       --- ## A new kind of system An agent today is one chat session on one machine. It waits for a person to type. It blocks while a long job runs. Every task it takes on shares one context. It stops when the laptop sleeps. A person can follow only a f",
+   "url": "https://github.com/kortix-ai/CompanyOS",
+   "strongest_verdict": "cancel",
+   "stars_today": 10,
+   "stars_average_day": 26,
+   "forks_today": 0,
+   "forks_average_day_before": 1.3,
+   "commits_last_12_weeks": 5612,
+   "commits_last_full_week": 331,
+   "issues_opened_last_days": 4,
+   "issue_window_days": 10,
+   "owner_public_repos": 28,
+   "owner_stars_all_repos": 21535,
+   "owner_other_top_repos": [
+    [
+     "fast-apply",
+     413
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Company",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": true
+  },
+  "langs": [
+   [
+    "TypeScript",
+    93.0
+   ],
+   [
+    "Rust",
+    1.6
+   ],
+   [
+    "MDX",
+    1.2
+   ],
+   [
+    "Python",
+    1.0
+   ],
+   [
+    "JavaScript",
+    0.9
+   ],
+   [
+    "Shell",
+    0.7
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "OP Studio",
+  "intro": "An open-source app for designing screens and making clickable prototypes, for people who work in Figma.",
+  "kind": "try",
+  "body": "A Collab seat in Figma is $3 a month per user. OP Studio is a free desktop app under the MIT license, and according to the README it can design screens and make clickable prototypes. Twenty-six people have contributed to it and somebody pushed a commit today. Nobody offers support for it.",
+  "verdict": "If your team pays for a lot of seats, try it next to Figma.",
+  "other_side": "Keep paying if your team already works in Figma and the seat price doesn't bother you.",
+  "facts": {
+   "repo": "ZSeven-W/op-studio",
+   "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+   "language": "Rust",
+   "stars": 7981,
+   "starsSince": 52,
+   "created": "2026-02-17",
+   "last_commit": "2026-12-24",
+   "license": "MIT",
+   "contributors": 26,
+   "commits": 4236,
+   "days_old": 310,
+   "days_since_commit": 0,
+   "issues_ever": 143,
+   "stars_per_issue": 56,
+   "replaces": "Figma",
+   "plan": "Professional (Collab seat)",
+   "price": "$3",
+   "per": "user per month",
+   "price_quote": "Collab seat $3/mo",
+   "pricing_url": "https://www.figma.com/pricing/",
+   "readme_excerpt": "       OP Studio    Download Cloudspire · 云阙  &nbsp;·&nbsp;  Install  &nbsp;·&nbsp;  CLI / MCP      Design interfaces, prototype interactions and build 3D models you can edit part by part.    Rust · Jian · Native desktop and WebAssembly · Built-in MCP server        English   ·  简体中文  ·  繁體中文  ·  日本語  ·  한국어  ·  Français  ·  Español  ·  Deutsch  ·  Português  ·  Русский  ·  हिन्दी  ·  Türkçe  ·  ไทย  ·  Tiếng Việt  ·  Bahasa Indonesia                                              3D Stage  ·  native-3d.op  ·  MCP   **OP Studio is the new name for OpenPencil.** Your existing `.op` files still open. A document can hold interface layouts, screen transitions, slides and editable 3D parts together. Save the source once and choose a different export for each use. [Install](#install) · [Try a model](#build-a-model-in-op-studio) · [Work with an agent](#ai-native-design) · [CLI and MCP](#automation) · [Embed the editor](#embed) · [Build from source](#development) ## Why OP Studio | What you want to make | Start here | What you can hand off | | --- | --- | --- | | An interface from a sketch or screenshot | Attach the reference to an agent, then edit layers, components and variables | An `.op` file, assets or [frontend code](#features) | | A clickable prototype | Connect a button to a destination screen, enter Preview and follow the flow | A working prototype or an HTML export | | A 3D asset | Open the [golden pavilion](./docs/examples/native-3d.op), select the roof and rotate it | A GLB ",
+   "url": "https://github.com/ZSeven-W/op-studio",
+   "strongest_verdict": "cancel",
+   "stars_today": 52,
+   "stars_average_day": 26,
+   "forks_today": 2,
+   "forks_average_day_before": 1.9,
+   "commits_last_12_weeks": 708,
+   "commits_last_full_week": 34,
+   "issues_opened_last_days": 18,
+   "issue_window_days": 30,
+   "owner_public_repos": 45,
+   "owner_stars_all_repos": 12316,
+   "owner_other_top_repos": [
+    [
+     "dsh-game-studio",
+     1310
+    ],
+    [
+     "dsh-ios",
+     499
+    ],
+    [
+     "craft-flow",
+     471
+    ]
+   ],
+   "price_team_of_10": 30.0
+  },
+  "tags": {
+   "domain": "Design & images",
+   "audience": "Small team",
+   "runs": [
+    "Desktop app",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    86.6
+   ],
+   [
+    "JavaScript",
+    4.2
+   ],
+   [
+    "Python",
+    2.8
+   ],
+   [
+    "TypeScript",
+    2.2
+   ],
+   [
+    "Shell",
+    1.7
+   ],
+   [
+    "Swift",
+    0.7
+   ]
+  ],
+  "image": {
+   "src": "img/zseven-w__op-studio.jpg",
+   "from": "https://raw.githubusercontent.com/ZSeven-W/op-studio/HEAD/screenshot/stage.png",
+   "w": 1400,
+   "h": 787
+  }
+ },
+ {
+  "title": "VoxCPM",
+  "intro": "An open-source text to speech model that can clone a voice or make a new one, for people who make voiceovers.",
+  "kind": "try",
+  "body": "ElevenLabs Starter is $6 a month, billed monthly. The first month is $1.\n\nThe README says VoxCPM2 works in 30 languages and can make a new voice from a written description. You run it yourself and you keep it working.\n\nIt's from the team behind ChatDev, and commits have slowed lately.\n\nIf you don't want a server to look after, ElevenLabs is still the easier pick.",
+  "verdict": "If you don't mind running the model yourself, try it next to ElevenLabs.",
+  "other_side": "Keep paying if you want the voices to work without anyone on your team having to maintain them.",
+  "facts": {
+   "repo": "OpenBMB/VoxCPM",
+   "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+   "language": "Python",
+   "stars": 44597,
+   "starsSince": 104,
+   "created": "2025-09-16",
+   "last_commit": "2026-11-09",
+   "license": "Apache-2.0",
+   "contributors": 31,
+   "commits": 185,
+   "days_old": 464,
+   "days_since_commit": 45,
+   "issues_ever": 357,
+   "stars_per_issue": 125,
+   "replaces": "ElevenLabs",
+   "plan": "Starter",
+   "price": "$6",
+   "per": "month",
+   "price_quote": "Billed monthly $1 first month Then $6 per month",
+   "pricing_url": "https://elevenlabs.io/pricing",
+   "readme_excerpt": " VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning     English  |  中文                                                     👋 Join our community for discussion and support!       Feishu   &nbsp;|&nbsp;     Discord   &nbsp;|&nbsp;   📚 MiniCPM Wiki     VoxCPM is a **tokenizer-free** Text-to-Speech system that directly generates continuous speech representations via an end-to-end **diffusion autoregressive architecture**, bypassing discrete tokenization to achieve highly natural and expressive synthesis. **VoxCPM2** is the latest major release — a **2B** parameter model trained on **over 2 million hours** of multilingual speech data, now supporting **30 languages**, **Voice Design**, **Controllable Voice Cloning**, and **48kHz** studio-quality audio output. Built on a [MiniCPM-4](https://github.com/OpenBMB/MiniCPM) backbone. ### ✨ Highlights - 🌍 **30-Language Multilingual** — Input text in any of the 30 supported languages and synthesize directly, no language tag needed - 🎨 **Voice Design** — Create a brand-new voice from a natural-language description alone (gender, age, tone, emotion, pace …), no reference audio required - 🎛️ **Controllable Cloning** — Clone any voice from a short reference clip, with optional style guidance to steer emotion, pace, and expression while preserving the original timbre - 🎙️ **Ultimate Cloning** — Reproduce every vocal nuance: provide both reference audio and its transcript, and the model",
+   "url": "https://github.com/OpenBMB/VoxCPM",
+   "strongest_verdict": "try",
+   "stars_today": 104,
+   "stars_average_day": 96,
+   "forks_today": 7,
+   "forks_average_day_before": 7.2,
+   "commits_last_12_weeks": 3,
+   "commits_last_full_week": 0,
+   "issues_opened_last_days": 11,
+   "issue_window_days": 30,
+   "owner_public_repos": 93,
+   "owner_stars_all_repos": 176525,
+   "owner_other_top_repos": [
+    [
+     "ChatDev",
+     35009
+    ],
+    [
+     "MiniCPM-o",
+     27354
+    ],
+    [
+     "MiniCPM",
+     12215
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Voice & speech",
+   "audience": "Just me",
+   "runs": [
+    "Command line",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    99.5
+   ],
+   [
+    "Dockerfile",
+    0.5
+   ]
+  ],
+  "image": null
+ }
+]
