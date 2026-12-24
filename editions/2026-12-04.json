@@ -126,7 +126,8 @@
      "pi-review",
      597
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "AI assistants & agents",
@@ -200,7 +201,8 @@
    "forks_today": 0,
    "forks_average_day_before": 2.8,
    "issues_opened_last_days": 133,
-   "issue_window_days": 30
+   "issue_window_days": 30,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Personal finance",

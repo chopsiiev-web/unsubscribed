@@ -232,7 +232,8 @@
      "pdf-inspector",
      20189
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "AI assistants & agents",
@@ -318,7 +319,8 @@
      199
     ]
    ],
-   "price_team_of_10": 100.0
+   "price_team_of_10": 100.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Project management",

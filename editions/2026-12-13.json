@@ -38,7 +38,8 @@
    "commits_last_full_week": 18,
    "issues_opened_last_days": 17,
    "issue_window_days": 30,
-   "price_team_of_10": 190.0
+   "price_team_of_10": 190.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Customer support",
@@ -119,7 +120,8 @@
    "commits_last_12_weeks": 614,
    "commits_last_full_week": 160,
    "issues_opened_last_days": 153,
-   "issue_window_days": 30
+   "issue_window_days": 30,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "AI assistants & agents",

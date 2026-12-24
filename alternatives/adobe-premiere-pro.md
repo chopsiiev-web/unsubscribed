@@ -2,11 +2,11 @@
 
 PhotoCraft is our top open-source alternative to Adobe Premiere Pro on GitHub. Verdict: Test first. 85,809 stars, last commit 24 December 2026.
 
-Adobe Premiere Pro costs $22.99 a month on its own pricing page, read 23 December 2026. We've reviewed 4 repos that replace it.
+Adobe Premiere Pro costs $22.99 a month, yearly contract, read on its pricing page 23 December 2026. We've reviewed 4 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Adobe Premiere Pro](https://www.adobe.com/products/aftereffects/plans.html) | $22.99 a month | — | — | — | — | — | — |
+| [Adobe Premiere Pro](https://www.adobe.com/products/aftereffects/plans.html) | $22.99 a month, yearly contract | — | — | — | — | — | — |
 | [PhotoCraft](https://github.com/storytold/photocraft) | No licence fee | Apache-2.0 | Desktop app | 85,809 | 767 | 24 December 2026 | Test first |
 | [PdfCraft](https://github.com/storytold/pdfcraft) | No licence fee | Apache-2.0 | Desktop app | 24,363 | 443 | 24 December 2026 | Test first |
 | [EffectCraft](https://github.com/storytold/effectcraft) | No licence fee | Apache-2.0 | Desktop app | 10,144 | 205 | 24 December 2026 | Test first |
@@ -18,7 +18,7 @@ Price from Adobe Premiere Pro's own pricing page. Repo numbers from GitHub, refr
 
 ### How much does Adobe Premiere Pro cost?
 
-$22.99 a month for the After Effects plan, on Adobe Premiere Pro's own pricing page, read 23 December 2026.
+$22.99 a month, yearly contract, for the After Effects plan, on Adobe Premiere Pro's own pricing page, read 23 December 2026.
 
 ### Is there a free open-source alternative to Adobe Premiere Pro?
 

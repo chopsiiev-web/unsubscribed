@@ -53,7 +53,8 @@
      "joplin-android",
      594
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Notes & knowledge",

@@ -37,7 +37,8 @@
    "commits_last_12_weeks": 1638,
    "commits_last_full_week": 196,
    "issues_opened_last_days": 74,
-   "issue_window_days": 30
+   "issue_window_days": 30,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Developer tools",
@@ -273,7 +274,8 @@
      127
     ]
    ],
-   "price_team_of_10": 120.0
+   "price_team_of_10": 120.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Voice & speech",

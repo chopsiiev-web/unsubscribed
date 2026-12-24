@@ -2,11 +2,11 @@
 
 Documenso is our top open-source alternative to DocuSign eSignature. Verdict: Ready to switch. 16,177 stars, last commit 23 December 2026.
 
-DocuSign eSignature costs 9 € a month on its own pricing page, read 23 December 2026. We've reviewed 4 repos that replace it.
+DocuSign eSignature costs 9 € a month, billed yearly, read on its pricing page 23 December 2026. We've reviewed 4 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [DocuSign eSignature](https://www.docusign.com/products-and-pricing) | 9 € a month | — | — | — | — | — | — |
+| [DocuSign eSignature](https://www.docusign.com/products-and-pricing) | 9 € a month, billed yearly | — | — | — | — | — | — |
 | [Documenso](https://github.com/documenso/documenso) | No licence fee | AGPL-3.0 | Your own server | 16,177 | 197 | 23 December 2026 | Ready to switch |
 | [OpenSign](https://github.com/OpenSignLabs/OpenSign) | Read the licence | Custom | Your own server | 7,468 | 37 | 21 December 2026 | Ready to switch |
 | [SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) | No licence fee | MIT | Your own server | 4,394 | 30 | 23 December 2026 | Ready to switch |
@@ -18,7 +18,7 @@ Price from DocuSign eSignature's own pricing page. Repo numbers from GitHub, ref
 
 ### How much does DocuSign eSignature cost?
 
-9 € a month for the Personal plan, on DocuSign eSignature's own pricing page, read 23 December 2026.
+9 € a month, billed yearly, for the Personal plan, on DocuSign eSignature's own pricing page, read 23 December 2026.
 
 ### Is there a free open-source alternative to DocuSign eSignature?
 

@@ -224,7 +224,8 @@
      "rustdesk-server-demo",
      763
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Hosting & DevOps",

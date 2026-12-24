@@ -210,7 +210,8 @@
      13835
     ]
    ],
-   "price_team_of_10": 120.0
+   "price_team_of_10": 120.0,
+   "billing": "yearly"
   },
   "intro": "A dictation app that runs locally and types what you say into any text field, on Mac, Windows or Linux.",
   "tags": {

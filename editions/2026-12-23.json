@@ -137,7 +137,8 @@
      "artcraft",
      44171
     ]
-   ]
+   ],
+   "billing": "contract"
   },
   "tags": {
    "domain": "Video & audio",
@@ -313,7 +314,8 @@
    "commits_last_12_weeks": 180,
    "commits_last_full_week": 18,
    "issues_opened_last_days": 135,
-   "issue_window_days": 30
+   "issue_window_days": 30,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Video & audio",

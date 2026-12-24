@@ -2,11 +2,11 @@
 
 Handy is our top open-source alternative to Wispr Flow. Verdict: Ready to switch. 43,733 stars, last commit 22 December 2026.
 
-Wispr Flow costs $12 per user a month on its own pricing page, read 22 December 2026. We've reviewed 4 repos that replace it.
+Wispr Flow costs $12 per user a month, billed yearly, read on its pricing page 22 December 2026. We've reviewed 4 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Wispr Flow](https://wisprflow.ai/pricing) | $12 per user a month | — | — | — | — | — | — |
+| [Wispr Flow](https://wisprflow.ai/pricing) | $12 per user a month, billed yearly | — | — | — | — | — | — |
 | [Handy](https://github.com/cjpais/Handy) | No licence fee | MIT | Desktop app | 43,733 | 200 | 22 December 2026 | Ready to switch |
 | [Hex](https://github.com/anomalyco/hex) | No licence fee | MIT | Desktop app | 11,754 | 32 | 24 December 2026 | Test first |
 | [Jarvis](https://github.com/isair/jarvis) | Read the licence | Custom | Desktop app | 2,522 | 13 | 21 December 2026 | Test first |
@@ -18,7 +18,7 @@ Price from Wispr Flow's own pricing page. Repo numbers from GitHub, refreshed 24
 
 ### How much does Wispr Flow cost?
 
-$12 per user a month for the Pro plan, on Wispr Flow's own pricing page, read 22 December 2026.
+$12 per user a month, billed yearly, for the Pro plan, on Wispr Flow's own pricing page, read 22 December 2026.
 
 ### Is there a free open-source alternative to Wispr Flow?
 

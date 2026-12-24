@@ -134,7 +134,8 @@
      "pyroscope",
      11751
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Hosting & DevOps",
@@ -227,7 +228,8 @@
      44771
     ]
    ],
-   "price_team_of_10": 150.0
+   "price_team_of_10": 150.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Analytics & data",
@@ -418,7 +420,8 @@
      890
     ]
    ],
-   "price_team_of_10": 72.5
+   "price_team_of_10": 72.5,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Team chat",

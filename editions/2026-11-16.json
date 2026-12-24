@@ -27,7 +27,8 @@
    "pricing_url": "https://www.coderabbit.ai/pricing",
    "readme_excerpt": "         OpenCodeReview                                                                                        English |  简体中文  |  日本語  |  한국어  |  Русский    --- ## What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. The agent can read full file contents, search the codebase, inspect other changed files for context, and produce deep reviews — not just surface-level diff feedback. Beyond diff review, `ocr scan` reviews entire files for auditing unfamiliar codebases or directories that have no meaningful diff. Visit the [official website](https://open-codereview.ai) for more details.   ## Benchmark > Compared to general-purpose agents (Claude Code), Open Code Review achieves significantly higher **Precision** and **F1** with the same underlying model, while consuming only **~1/9 of the tokens** and completing reviews faster. Note that its Recall is lower than general-purpose agents — a deliberate trade-off favoring precision over noise. A r",
    "url": "https://github.com/alibaba/open-code-review",
-   "price_team_of_10": 240.0
+   "price_team_of_10": 240.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Developer tools",
@@ -94,7 +95,8 @@
    "pricing_url": "https://wisprflow.ai/pricing",
    "readme_excerpt": "  # Jarvis ### Your intelligence. Your hardware. A private, local-first AI assistant with voice and text chat.  Talk naturally, as if Jarvis were a third person in the room. **Voice-first · Local AI · Personal memory · No subscription** [**Download Jarvis →**](https://github.com/isair/jarvis/releases) &nbsp; · &nbsp; [Website](https://barissencan.com/jarvis/) &nbsp; · &nbsp; [Get started](#quick-install) &nbsp; · &nbsp; [Explore the app](#inside-jarvis) &nbsp; · &nbsp; [Support the project](#support)   --- ## An assistant that lives with you, not in the cloud Jarvis is built to be part of the conversation. Talk through an idea, discuss plans with a friend, then ask “Jarvis, what do you think?” While listening, it keeps a short, temporary rolling transcript of nearby speech so it can join an ongoing conversation using what was just discussed. Address Jarvis by name anywhere in a sentence and follow up naturally. Speech recognition, language models and speech synthesis run on hardware you control. Your diary and knowledge graph stay on your computer. Speech and chat models run locally when you use a local model server. Sensitive information is redacted before reaching model context or the saved diary. Web search, weather and connected tools use the network for those requests.         A voice, a face, and a place in the conversation.   ## Quick Install **1. Download the app.** Choose your platform from [GitHub Releases](https://github.com/isair/jarvis/releases). | Platform | Pac",
    "url": "https://github.com/isair/jarvis",
-   "price_team_of_10": 120.0
+   "price_team_of_10": 120.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "AI assistants & agents",
@@ -233,7 +235,8 @@
    "pricing_url": "https://workspace.google.com/pricing",
    "readme_excerpt": "  # Mailflare A self-hosted alternative to Google Workspace. Setup **custom domain Emails**, **Calendar, Drive, Booking** and **built-in AI agents**. Run it on Cloudflare or Docker. Send and receive with Cloudflare, Resend or Amazon SES. Store files in R2, Backblaze B2 or AWS S3. Use D1, Postgres, MySQL or Turso for the database. [ ](https://deploy.workers.cloudflare.com/?url=https://github.com/hieunc229/mailflare) ## Screenshots        Inbox     Domains     Mailboxes         Calendar     Booking     Drive      ### Sponsors     &nbsp;     Want to support Mailflare? [Become a sponsor](https://store.paymug.co/buy/mailflare-sponsor). ## Features ### Apps - **Email**: Custom domain mailboxes, personal or shared, with access you control. Send and receive with Cloudflare Email, Resend or Amazon SES. - **Routing rules**: Store, forward, reject or sort incoming mail. - **Calendar**: Repeating events with time zones. Attendees get email invitations. - **Booking**: Share a public link so anyone can book a free time on your calendar. - **Drive**: Store and share files. - **AI agents**: Search mail, draft replies and manage events. Connect other AI tools over MCP. ### Technical - **Databases**: Cloudflare D1 (default), PostgreSQL, MySQL, Turso / libSQL, or a local SQLite file. Set `DATABASE_URL` to switch. Works with Supabase, Neon, PlanetScale, TiDB and more. See [Databases](docs/databases.md). - **File storage**: Cloudflare R2, Backblaze B2 or AWS S3. - **Hosting**: Cloudflare Workers ",
    "url": "https://github.com/hieunc229/mailflare",
-   "price_team_of_10": 68.0
+   "price_team_of_10": 68.0,
+   "billing": "contract"
   },
   "tags": {
    "domain": "Email & calendar",

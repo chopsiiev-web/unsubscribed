@@ -134,7 +134,8 @@
      "cookbook",
      2380
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "AI assistants & agents",
@@ -202,7 +203,8 @@
      "mermaid-rs-renderer",
      1849
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "AI assistants & agents",

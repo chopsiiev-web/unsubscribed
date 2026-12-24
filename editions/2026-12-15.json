@@ -54,7 +54,8 @@
      100
     ]
    ],
-   "price_team_of_10": 120.0
+   "price_team_of_10": 120.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Voice & speech",
@@ -147,7 +148,8 @@
      346
     ]
    ],
-   "price_team_of_10": 160.0
+   "price_team_of_10": 160.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Video & audio",

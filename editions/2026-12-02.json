@@ -139,7 +139,8 @@
      "ember-cloudflare",
      1376
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Legal & e-signature",

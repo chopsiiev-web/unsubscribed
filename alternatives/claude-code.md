@@ -2,11 +2,11 @@
 
 OpenCode is our top open-source alternative to Claude Code. Verdict: Test first. 235,852 stars, last commit 24 December 2026.
 
-Claude Code costs $17 a month on its own pricing page, read 24 December 2026. We've reviewed 5 repos that replace it.
+Claude Code costs $17 a month, billed yearly, read on its pricing page 24 December 2026. We've reviewed 5 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Claude Code](https://claude.com/pricing) | $17 a month | — | — | — | — | — | — |
+| [Claude Code](https://claude.com/pricing) | $17 a month, billed yearly | — | — | — | — | — | — |
 | [OpenCode](https://github.com/anomalyco/opencode) | No licence fee | MIT | Command line, Desktop app | 235,852 | 1,125 | 24 December 2026 | Test first |
 | [Pi](https://github.com/earendil-works/pi) | No licence fee | MIT | Command line | 129,195 | 324 | 24 December 2026 | Test first |
 | [jcode](https://github.com/1jehuang/jcode) | No licence fee | MIT | Command line | 23,993 | 66 | 24 December 2026 | Test first |
@@ -19,7 +19,7 @@ Price from Claude Code's own pricing page. Repo numbers from GitHub, refreshed 2
 
 ### How much does Claude Code cost?
 
-$17 a month for the Pro plan, on Claude Code's own pricing page, read 24 December 2026.
+$17 a month, billed yearly, for the Pro plan, on Claude Code's own pricing page, read 24 December 2026.
 
 ### Is there a free open-source alternative to Claude Code?
 

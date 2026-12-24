@@ -45,7 +45,8 @@
      "langbot-docs",
      104
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "AI assistants & agents",
@@ -135,7 +136,8 @@
      374
     ]
    ],
-   "price_team_of_10": 120.0
+   "price_team_of_10": 120.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Email & calendar",
@@ -193,7 +195,7 @@
    "stars_per_issue": 14,
    "replaces": "Microsoft 365",
    "plan": "Microsoft 365 Personal",
-   "price": "$6.99",
+   "price": "$9.99",
    "per": "month",
    "price_quote": "$9.99 $6.99/first month",
    "pricing_url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",

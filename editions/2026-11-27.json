@@ -53,7 +53,8 @@
      "rustdesk-server-demo",
      762
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Hosting & DevOps",
@@ -147,7 +148,8 @@
      "awesome_product_design",
      112
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Notes & knowledge",

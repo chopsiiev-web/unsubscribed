@@ -2,11 +2,11 @@
 
 GenOffice is our top open-source alternative to Microsoft 365. Verdict: Test first. 15,835 stars, last commit 24 December 2026.
 
-Microsoft 365 costs $6.99 a month on its own pricing page, read 10 December 2026.
+Microsoft 365 costs $9.99 a month on its own pricing page, read 10 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Microsoft 365](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products) | $6.99 a month | — | — | — | — | — | — |
+| [Microsoft 365](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products) | $9.99 a month | — | — | — | — | — | — |
 | [GenOffice](https://github.com/genspark-ai/genoffice) | No licence fee · needs paid API keys | Apache-2.0 | Desktop app, Command line | 15,835 | 119 | 24 December 2026 | Test first |
 
 Price from Microsoft 365's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
@@ -15,7 +15,7 @@ Price from Microsoft 365's own pricing page. Repo numbers from GitHub, refreshed
 
 ### How much does Microsoft 365 cost?
 
-$6.99 a month for the Microsoft 365 Personal plan, on Microsoft 365's own pricing page, read 10 December 2026.
+$9.99 a month for the Microsoft 365 Personal plan, on Microsoft 365's own pricing page, read 10 December 2026.
 
 ### Is there a free open-source alternative to Microsoft 365?
 

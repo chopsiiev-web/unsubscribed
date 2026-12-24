@@ -102,7 +102,8 @@
    "commits_last_12_weeks": 426,
    "commits_last_full_week": 21,
    "issues_opened_last_days": 19,
-   "issue_window_days": 30
+   "issue_window_days": 30,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Security & privacy",
@@ -289,7 +290,8 @@
      "ai-media-generator",
      283
     ]
-   ]
+   ],
+   "billing": "contract"
   },
   "tags": {
    "domain": "Video & audio",

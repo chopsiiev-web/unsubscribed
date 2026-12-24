@@ -2,11 +2,11 @@
 
 Donut Browser is our top open-source alternative to Multilogin. Verdict: Test first. 5,105 stars, last commit 23 December 2026.
 
-Multilogin costs $7.67 a month on its own pricing page, read 6 December 2026.
+Multilogin costs $7.67 a month, billed yearly, read on its pricing page 6 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Multilogin](https://multilogin.com/pricing/) | $7.67 a month | — | — | — | — | — | — |
+| [Multilogin](https://multilogin.com/pricing/) | $7.67 a month, billed yearly | — | — | — | — | — | — |
 | [Donut Browser](https://github.com/donutbrowser/donutbrowser) | No licence fee | AGPL-3.0 | Desktop app | 5,105 | 15 | 23 December 2026 | Test first |
 
 Price from Multilogin's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
@@ -15,7 +15,7 @@ Price from Multilogin's own pricing page. Repo numbers from GitHub, refreshed 24
 
 ### How much does Multilogin cost?
 
-$7.67 a month for the Pro plan, on Multilogin's own pricing page, read 6 December 2026.
+$7.67 a month, billed yearly, for the Pro plan, on Multilogin's own pricing page, read 6 December 2026.
 
 ### Is there a free open-source alternative to Multilogin?
 

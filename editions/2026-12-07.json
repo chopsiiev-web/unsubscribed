@@ -295,7 +295,8 @@
      "pdfcraft",
      22695
     ]
-   ]
+   ],
+   "billing": "contract"
   },
   "tags": {
    "domain": "Design & images",
@@ -373,7 +374,8 @@
    "commits_last_full_week": 151,
    "issues_opened_last_days": 118,
    "issue_window_days": 30,
-   "price_team_of_10": 120.0
+   "price_team_of_10": 120.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Email & calendar",

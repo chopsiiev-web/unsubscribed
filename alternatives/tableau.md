@@ -2,11 +2,11 @@
 
 Superset is our top open-source alternative to Tableau. Verdict: Ready to switch. 76,108 stars, last commit 24 December 2026.
 
-Tableau costs $15 per user a month on its own pricing page, read 9 December 2026.
+Tableau costs $15 per user a month, billed yearly, read on its pricing page 9 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Tableau](https://www.tableau.com/pricing) | $15 per user a month | — | — | — | — | — | — |
+| [Tableau](https://www.tableau.com/pricing) | $15 per user a month, billed yearly | — | — | — | — | — | — |
 | [Superset](https://github.com/apache/superset) | No licence fee | Apache-2.0 | Your own server | 76,108 | 1,973 | 24 December 2026 | Ready to switch |
 
 Price from Tableau's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
@@ -15,7 +15,7 @@ Price from Tableau's own pricing page. Repo numbers from GitHub, refreshed 24 De
 
 ### How much does Tableau cost?
 
-$15 per user a month for the Tableau Standard plan, on Tableau's own pricing page, read 9 December 2026.
+$15 per user a month, billed yearly, for the Tableau Standard plan, on Tableau's own pricing page, read 9 December 2026.
 
 ### Is there a free open-source alternative to Tableau?
 

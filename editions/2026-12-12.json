@@ -53,7 +53,8 @@
      "technical",
      1050
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Personal finance",
@@ -307,7 +308,8 @@
      19457
     ]
    ],
-   "price_team_of_10": 160.0
+   "price_team_of_10": 160.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Video & audio",

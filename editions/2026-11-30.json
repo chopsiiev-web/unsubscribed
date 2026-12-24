@@ -54,7 +54,8 @@
      124
     ]
    ],
-   "price_team_of_10": 68.0
+   "price_team_of_10": 68.0,
+   "billing": "contract"
   },
   "tags": {
    "domain": "Email & calendar",

@@ -53,7 +53,8 @@
      "rune",
      13135
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "AI assistants & agents",
@@ -140,7 +141,8 @@
      1021
     ]
    ],
-   "price_team_of_10": 130.0
+   "price_team_of_10": 130.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Docs & office",
@@ -222,7 +224,8 @@
      105
     ]
    ],
-   "price_team_of_10": 107.5
+   "price_team_of_10": 107.5,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Design & images",
@@ -300,7 +303,8 @@
      "hopp-cli",
      179
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Developer tools",
@@ -399,7 +403,8 @@
      1036
     ]
    ],
-   "price_team_of_10": 72.5
+   "price_team_of_10": 72.5,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Team chat",

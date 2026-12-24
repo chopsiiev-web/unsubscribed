@@ -53,7 +53,8 @@
      "n8n-docs",
      1855
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Automation",
@@ -147,7 +148,8 @@
      481
     ]
    ],
-   "price_team_of_10": 68.0
+   "price_team_of_10": 68.0,
+   "billing": "contract"
   },
   "tags": {
    "domain": "Email & calendar",
@@ -241,7 +243,8 @@
      54832
     ]
    ],
-   "price_team_of_10": 240.0
+   "price_team_of_10": 240.0,
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Security & privacy",

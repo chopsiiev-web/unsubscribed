@@ -2,11 +2,11 @@
 
 Joplin is our top open-source alternative to Evernote on GitHub. Verdict: Ready to switch. 57,805 stars, last commit 23 December 2026.
 
-Evernote costs $8.25 a month on its own pricing page, read 8 December 2026.
+Evernote costs $8.25 a month, billed yearly, read on its pricing page 8 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Evernote](https://evernote.com/compare-plans) | $8.25 a month | — | — | — | — | — | — |
+| [Evernote](https://evernote.com/compare-plans) | $8.25 a month, billed yearly | — | — | — | — | — | — |
 | [Joplin](https://github.com/laurent22/joplin) | Read the licence | Custom | Desktop app, Mobile app | 57,805 | 840 | 23 December 2026 | Ready to switch |
 
 Price from Evernote's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
@@ -15,7 +15,7 @@ Price from Evernote's own pricing page. Repo numbers from GitHub, refreshed 24 D
 
 ### How much does Evernote cost?
 
-$8.25 a month for the Starter plan, on Evernote's own pricing page, read 8 December 2026.
+$8.25 a month, billed yearly, for the Starter plan, on Evernote's own pricing page, read 8 December 2026.
 
 ### Is there a free open-source alternative to Evernote?
 

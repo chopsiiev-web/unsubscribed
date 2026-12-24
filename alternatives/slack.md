@@ -2,11 +2,11 @@
 
 Rocket.Chat is our top open-source alternative to Slack on GitHub. Verdict: Ready to switch. 46,781 stars, last commit 24 December 2026.
 
-Slack costs $7.25 per user a month on its own pricing page, read 20 December 2026. We've reviewed 2 repos that replace it.
+Slack costs $7.25 per user a month, billed yearly, read on its pricing page 20 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Slack](https://slack.com/pricing) | $7.25 per user a month | — | — | — | — | — | — |
+| [Slack](https://slack.com/pricing) | $7.25 per user a month, billed yearly | — | — | — | — | — | — |
 | [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Read the licence | Custom | Your own server, Mobile app | 46,781 | 1,114 | 24 December 2026 | Ready to switch |
 | [Zulip](https://github.com/zulip/zulip) | No licence fee | Apache-2.0 | Your own server | 26,550 | 1,388 | 24 December 2026 | Ready to switch |
 
@@ -16,7 +16,7 @@ Price from Slack's own pricing page. Repo numbers from GitHub, refreshed 24 Dece
 
 ### How much does Slack cost?
 
-$7.25 per user a month for the Pro plan, on Slack's own pricing page, read 20 December 2026.
+$7.25 per user a month, billed yearly, for the Pro plan, on Slack's own pricing page, read 20 December 2026.
 
 ### Is there a free open-source alternative to Slack?
 

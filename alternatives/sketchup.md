@@ -2,11 +2,11 @@
 
 Pascal Editor is our top open-source alternative to SketchUp on GitHub. Verdict: Test first. 26,833 stars, last commit 24 December 2026.
 
-SketchUp costs 10.75 USD per user a month on its own pricing page, read 20 December 2026.
+SketchUp costs 10.75 USD per user a month, billed yearly, read on its pricing page 20 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [SketchUp](https://www.sketchup.com/en/plans-and-pricing) | 10.75 USD per user a month | — | — | — | — | — | — |
+| [SketchUp](https://www.sketchup.com/en/plans-and-pricing) | 10.75 USD per user a month, billed yearly | — | — | — | — | — | — |
 | [Pascal Editor](https://github.com/pascalorg/editor) | No licence fee | MIT | Command line, Your own server | 26,833 | 69 | 24 December 2026 | Test first |
 
 Price from SketchUp's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
@@ -15,7 +15,7 @@ Price from SketchUp's own pricing page. Repo numbers from GitHub, refreshed 24 D
 
 ### How much does SketchUp cost?
 
-10.75 USD per user a month for the Go plan, on SketchUp's own pricing page, read 20 December 2026.
+10.75 USD per user a month, billed yearly, for the Go plan, on SketchUp's own pricing page, read 20 December 2026.
 
 ### Is there a free open-source alternative to SketchUp?
 

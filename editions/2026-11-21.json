@@ -146,7 +146,8 @@
      "hex",
      7870
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "AI assistants & agents",
@@ -326,7 +327,8 @@
      "flashlib",
      604
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Video & audio",

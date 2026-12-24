@@ -135,7 +135,8 @@
      "n8n-docs",
      1899
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "Automation",
@@ -220,7 +221,8 @@
      "fast-apply",
      413
     ]
-   ]
+   ],
+   "billing": "yearly"
   },
   "tags": {
    "domain": "AI assistants & agents",
