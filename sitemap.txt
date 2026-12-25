@@ -5,6 +5,9 @@ https://chopsiiev-web.github.io/unsubscribed/about.html
 https://chopsiiev-web.github.io/unsubscribed/privacy.html
 https://chopsiiev-web.github.io/unsubscribed/contact.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/3commas.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-acrobat.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-after-effects.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-photoshop.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-premiere-pro.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/airtable.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/apollo-io.html
