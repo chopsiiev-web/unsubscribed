@@ -1,15 +1,15 @@
 # Open-source alternatives to Scribe
 
-Mimik is our top open-source alternative to Scribe on GitHub. Verdict: Test first. 2,902 stars, last commit 23 December 2026.
+Mimik is our top open-source alternative to Scribe on GitHub. Verdict: Test first. 2,911 stars, last commit 23 December 2026.
 
 Scribe costs $13 per user a month, billed yearly, read on its pricing page 20 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Scribe](https://scribehow.com/pricing) | $13 per user a month, billed yearly | — | — | — | — | — | — |
-| [Mimik](https://github.com/westpoint-io/mimik) | No licence fee | MIT | Browser extension, Desktop app | 2,902 | 13 | 23 December 2026 | Test first |
+| [Mimik](https://github.com/westpoint-io/mimik) | No licence fee | MIT | Browser extension, Desktop app | 2,911 | 13 | 23 December 2026 | Test first |
 
-Price from Scribe's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
+Price from Scribe's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
 
 ## Questions people ask
 

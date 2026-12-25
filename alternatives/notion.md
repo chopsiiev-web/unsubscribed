@@ -1,16 +1,16 @@
 # Open-source alternatives to Notion
 
-AFFiNE is our top open-source alternative to Notion. Verdict: Ready to switch. 83,264 stars, last commit 24 December 2026.
+AFFiNE is our top open-source alternative to Notion. Verdict: Ready to switch. 83,293 stars, last commit 25 December 2026.
 
 Notion costs €9.50 per user a month on its own pricing page, read 23 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Notion](https://www.notion.com/pricing) | €9.50 per user a month | — | — | — | — | — | — |
-| [AFFiNE](https://github.com/toeverything/AFFiNE) | Read the licence | Custom | Desktop app, Your own server | 83,264 | 304 | 24 December 2026 | Ready to switch |
-| [EdgeEver](https://github.com/tianma-if/edgeever) | No licence fee | AGPL-3.0 | Your own server, Mobile app | 4,630 | 44 | 24 December 2026 | Test first |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | Read the licence | Custom | Desktop app, Your own server | 83,293 | 305 | 25 December 2026 | Ready to switch |
+| [EdgeEver](https://github.com/tianma-if/edgeever) | No licence fee | AGPL-3.0 | Your own server, Mobile app | 4,645 | 45 | 25 December 2026 | Test first |
 
-Price from Notion's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
+Price from Notion's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
 
 ## Questions people ask
 

@@ -1,15 +1,15 @@
 # Open-source alternatives to Fivetran
 
-Airbyte is our top open-source alternative to Fivetran. Verdict: Test first. 22,562 stars, last commit 24 December 2026.
+Airbyte is our top open-source alternative to Fivetran. Verdict: Test first. 22,564 stars, last commit 24 December 2026.
 
 Fivetran costs $5 a month on its own pricing page, read 5 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Fivetran](https://www.fivetran.com/pricing) | $5 a month | — | — | — | — | — | — |
-| [Airbyte](https://github.com/airbytehq/airbyte) | Read the licence | Custom | Your own server | 22,562 | 1,280 | 24 December 2026 | Test first |
+| [Airbyte](https://github.com/airbytehq/airbyte) | Read the licence | Custom | Your own server | 22,564 | 1,280 | 24 December 2026 | Test first |
 
-Price from Fivetran's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
+Price from Fivetran's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
 
 ## Questions people ask
 

@@ -1,15 +1,15 @@
 # Open-source alternatives to LangSmith
 
-Promptfoo is our top open-source alternative to LangSmith. Verdict: Test first. 28,801 stars, last commit 24 December 2026.
+Promptfoo is our top open-source alternative to LangSmith. Verdict: Test first. 28,841 stars, last commit 25 December 2026.
 
 LangSmith costs $39 per user a month on its own pricing page, read 17 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [LangSmith](https://www.langchain.com/pricing) | $39 per user a month | — | — | — | — | — | — |
-| [Promptfoo](https://github.com/promptfoo/promptfoo) | No licence fee · needs paid API keys | MIT | Command line | 28,801 | 469 | 24 December 2026 | Test first |
+| [Promptfoo](https://github.com/promptfoo/promptfoo) | No licence fee · needs paid API keys | MIT | Command line | 28,841 | 469 | 25 December 2026 | Test first |
 
-Price from LangSmith's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
+Price from LangSmith's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
 
 ## Questions people ask
 

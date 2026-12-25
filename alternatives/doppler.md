@@ -1,15 +1,15 @@
 # Open-source alternatives to Doppler
 
-Infisical is our top open-source alternative to Doppler. Verdict: Ready to switch. 34,464 stars, last commit 24 December 2026.
+Infisical is our top open-source alternative to Doppler. Verdict: Ready to switch. 34,480 stars, last commit 24 December 2026.
 
 Doppler costs $21 per user a month on its own pricing page, read 5 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Doppler](https://www.doppler.com/pricing) | $21 per user a month | — | — | — | — | — | — |
-| [Infisical](https://github.com/Infisical/infisical) | Read the licence | Custom | Your own server, Command line | 34,464 | 305 | 24 December 2026 | Ready to switch |
+| [Infisical](https://github.com/Infisical/infisical) | Read the licence | Custom | Your own server, Command line | 34,480 | 305 | 24 December 2026 | Ready to switch |
 
-Price from Doppler's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
+Price from Doppler's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
 
 ## Questions people ask
 

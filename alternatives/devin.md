@@ -1,32 +1,34 @@
 # Open-source alternatives to Devin
 
-mini-swe-agent is our top open-source alternative to Devin on GitHub. Verdict: Test first. 10,860 stars, last commit 21 December 2026.
+Orca is our top open-source alternative to Devin on GitHub. Verdict: Ready to switch. 212,201 stars, last commit 25 December 2026.
 
-Devin costs $80 a month on its own pricing page, read 4 December 2026.
+Devin costs $20 a month on its own pricing page, read 25 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Devin](https://devin.ai/pricing) | $80 a month | — | — | — | — | — | — |
-| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | No licence fee | MIT | Command line | 10,860 | 47 | 21 December 2026 | Test first |
+| [Devin](https://devin.ai/pricing) | $20 a month | — | — | — | — | — | — |
+| [Orca](https://github.com/stablyai/orca) | No licence fee | MIT | Desktop app, Mobile app | 212,201 | 1,392 | 25 December 2026 | Ready to switch |
+| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | No licence fee | MIT | Command line | 10,893 | 47 | 21 December 2026 | Test first |
 
-Price from Devin's own pricing page. Repo numbers from GitHub, refreshed 24 December 2026.
+Price from Devin's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
 
 ## Questions people ask
 
 ### How much does Devin cost?
 
-$80 a month for the Teams plan, on Devin's own pricing page, read 4 December 2026.
+$20 a month for the Pro plan, on Devin's own pricing page, read 25 December 2026.
 
 ### Is there a free open-source alternative to Devin?
 
-Yes. mini-swe-agent has the MIT licence: no licence fee and no paid API keys.
+Yes. Orca has the MIT licence: no licence fee and no paid API keys. Both repos we reviewed are free like this.
 
 ### Can I host it myself?
 
-Not on a server. The repos we reviewed run as: command line.
+Not on a server. The repos we reviewed run as: command line, desktop app, mobile app.
 
 ## Our reviews
 
+- [Orca review](https://chopsiiev-web.github.io/unsubscribed/repo/orca.html)
 - [mini-swe-agent review](https://chopsiiev-web.github.io/unsubscribed/repo/mini-swe-agent.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/devin.html

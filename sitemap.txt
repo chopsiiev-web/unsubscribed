@@ -150,6 +150,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/openhack.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openidea.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openproject.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opensign.html
+https://chopsiiev-web.github.io/unsubscribed/repo/orca.html
 https://chopsiiev-web.github.io/unsubscribed/repo/paca.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pascal-editor.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pdfcraft.html
@@ -213,3 +214,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-21.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-22.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-23.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-24.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-25.html
