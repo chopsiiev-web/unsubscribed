@@ -27,6 +27,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/doppler.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/elevenlabs.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/evernote.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/figma.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/firebase.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/firecrawl-cloud.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/fivetran.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/github-copilot.html
@@ -103,7 +104,9 @@ https://chopsiiev-web.github.io/unsubscribed/repo/erpnext.html
 https://chopsiiev-web.github.io/unsubscribed/repo/firecrawl.html
 https://chopsiiev-web.github.io/unsubscribed/repo/flectar-mail.html
 https://chopsiiev-web.github.io/unsubscribed/repo/flowsint.html
+https://chopsiiev-web.github.io/unsubscribed/repo/fluidvoice.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freebuff.html
+https://chopsiiev-web.github.io/unsubscribed/repo/freeflow.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freescout.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freevideo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freqtrade.html
@@ -138,6 +141,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/mimik.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mini-swe-agent.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mistral-vibe.html
 https://chopsiiev-web.github.io/unsubscribed/repo/n8n.html
+https://chopsiiev-web.github.io/unsubscribed/repo/nhost.html
 https://chopsiiev-web.github.io/unsubscribed/repo/nocodb.html
 https://chopsiiev-web.github.io/unsubscribed/repo/odoo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/omnivoice.html
