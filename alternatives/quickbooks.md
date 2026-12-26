@@ -1,15 +1,15 @@
 # Open-source alternatives to QuickBooks
 
-Bigcapital is our top open-source alternative to QuickBooks on GitHub. Verdict: Test first. 4,352 stars, last commit 24 December 2026.
+Bigcapital is our top open-source alternative to QuickBooks on GitHub. Verdict: Test first. 4,354 stars, last commit 26 December 2026.
 
 QuickBooks costs $38 a month on its own pricing page, read 24 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [QuickBooks](https://quickbooks.intuit.com/pricing/) | $38 a month | — | — | — | — | — | — |
-| [Bigcapital](https://github.com/bigcapitalhq/bigcapital) | No licence fee | AGPL-3.0 | Your own server | 4,352 | 72 | 24 December 2026 | Test first |
+| [Bigcapital](https://github.com/bigcapitalhq/bigcapital) | No licence fee | AGPL-3.0 | Your own server | 4,354 | 72 | 26 December 2026 | Test first |
 
-Price from QuickBooks's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from QuickBooks's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 

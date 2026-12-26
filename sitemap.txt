@@ -27,6 +27,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/devin.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/docker-hub.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/docusign-esignature.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/doppler.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/e2b.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/elevenlabs.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/evernote.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/figma.html
@@ -38,6 +39,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/google-photos.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/google-workspace.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/grammarly.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/granola.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/http-toolkit-pro.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/jetbrains-datagrip.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/jira.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/kommo.html
@@ -113,6 +115,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/freeflow.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freescout.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freevideo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freqtrade.html
+https://chopsiiev-web.github.io/unsubscribed/repo/future-agi.html
 https://chopsiiev-web.github.io/unsubscribed/repo/genoffice.html
 https://chopsiiev-web.github.io/unsubscribed/repo/gstack.html
 https://chopsiiev-web.github.io/unsubscribed/repo/handy.html
@@ -143,6 +146,9 @@ https://chopsiiev-web.github.io/unsubscribed/repo/mailflare.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mimik.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mini-swe-agent.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mistral-vibe.html
+https://chopsiiev-web.github.io/unsubscribed/repo/mitmproxy.html
+https://chopsiiev-web.github.io/unsubscribed/repo/mlflow.html
+https://chopsiiev-web.github.io/unsubscribed/repo/monty.html
 https://chopsiiev-web.github.io/unsubscribed/repo/n8n.html
 https://chopsiiev-web.github.io/unsubscribed/repo/nhost.html
 https://chopsiiev-web.github.io/unsubscribed/repo/nocodb.html
@@ -222,3 +228,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-22.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-23.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-24.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-25.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-26.html

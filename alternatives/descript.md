@@ -1,16 +1,16 @@
 # Open-source alternatives to Descript
 
-HyperFrames is our top open-source alternative to Descript on GitHub. Verdict: Test first. 113,578 stars, last commit 25 December 2026.
+HyperFrames is our top open-source alternative to Descript on GitHub. Verdict: Test first. 114,054 stars, last commit 26 December 2026.
 
 Descript costs $16 per user a month, billed yearly, read on its pricing page 15 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Descript](https://www.descript.com/pricing) | $16 per user a month, billed yearly | — | — | — | — | — | — |
-| [HyperFrames](https://github.com/heygen-com/hyperframes) | No licence fee | Apache-2.0 | Command line, Desktop app | 113,578 | 194 | 25 December 2026 | Test first |
-| [video-use](https://github.com/browser-use/video-use) | No licence fee · needs paid API keys | MIT | Command line | 32,740 | 8 | 8 October 2026 | Not yet |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | No licence fee | Apache-2.0 | Command line, Desktop app | 114,054 | 194 | 26 December 2026 | Test first |
+| [video-use](https://github.com/browser-use/video-use) | No licence fee · needs paid API keys | MIT | Command line | 32,770 | 8 | 8 October 2026 | Not yet |
 
-Price from Descript's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from Descript's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 

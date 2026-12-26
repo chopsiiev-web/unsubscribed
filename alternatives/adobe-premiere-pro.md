@@ -1,15 +1,15 @@
 # Open-source alternatives to Adobe Premiere Pro
 
-Editkin is our top open-source alternative to Adobe Premiere Pro on GitHub. Verdict: Not yet. 1,485 stars, last commit 22 December 2026.
+Editkin is our top open-source alternative to Adobe Premiere Pro on GitHub. Verdict: Not yet. 1,488 stars, last commit 22 December 2026.
 
 Adobe Premiere Pro costs $22.99 a month, yearly contract, read on its pricing page 6 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Adobe Premiere Pro](https://www.adobe.com/products/premiere/plans.html) | $22.99 a month, yearly contract | — | — | — | — | — | — |
-| [Editkin](https://github.com/Hao0321/Editkin) | No licence fee | GPL-3.0 | Desktop app | 1,485 | 2 | 22 December 2026 | Not yet |
+| [Editkin](https://github.com/Hao0321/Editkin) | No licence fee | GPL-3.0 | Desktop app | 1,488 | 2 | 22 December 2026 | Not yet |
 
-Price from Adobe Premiere Pro's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from Adobe Premiere Pro's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 

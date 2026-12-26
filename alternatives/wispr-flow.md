@@ -1,20 +1,20 @@
 # Open-source alternatives to Wispr Flow
 
-Handy is our top open-source alternative to Wispr Flow. Verdict: Ready to switch. 43,815 stars, last commit 22 December 2026.
+Handy is our top open-source alternative to Wispr Flow. Verdict: Ready to switch. 43,905 stars, last commit 22 December 2026.
 
 Wispr Flow costs $12 per user a month, billed yearly, read on its pricing page 25 December 2026. We've reviewed 6 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Wispr Flow](https://wisprflow.ai/pricing) | $12 per user a month, billed yearly | — | — | — | — | — | — |
-| [Handy](https://github.com/cjpais/Handy) | No licence fee | MIT | Desktop app | 43,815 | 200 | 22 December 2026 | Ready to switch |
-| [FluidVoice](https://github.com/altic-dev/FluidVoice) | No licence fee | GPL-3.0 | Desktop app, Mobile app | 13,781 | 66 | 25 December 2026 | Ready to switch |
-| [FreeFlow](https://github.com/zachlatta/freeflow) | No licence fee | MIT | Desktop app | 3,244 | 33 | 21 December 2026 | Ready to switch |
-| [Hex](https://github.com/anomalyco/hex) | No licence fee | MIT | Desktop app | 11,827 | 32 | 25 December 2026 | Test first |
-| [Jarvis](https://github.com/isair/jarvis) | Read the licence | Custom | Desktop app | 2,523 | 13 | 21 December 2026 | Test first |
-| [SayIt](https://github.com/henjicc/say-it) | No licence fee | GPL-3.0 | Desktop app | 680 | 6 | 24 December 2026 | Test first |
+| [Handy](https://github.com/cjpais/Handy) | No licence fee | MIT | Desktop app | 43,905 | 200 | 22 December 2026 | Ready to switch |
+| [FluidVoice](https://github.com/altic-dev/FluidVoice) | No licence fee | GPL-3.0 | Desktop app, Mobile app | 13,803 | 66 | 26 December 2026 | Ready to switch |
+| [FreeFlow](https://github.com/zachlatta/freeflow) | No licence fee | MIT | Desktop app | 3,245 | 33 | 21 December 2026 | Ready to switch |
+| [Hex](https://github.com/anomalyco/hex) | No licence fee | MIT | Desktop app | 11,910 | 32 | 26 December 2026 | Test first |
+| [Jarvis](https://github.com/isair/jarvis) | Read the licence | Custom | Desktop app | 2,525 | 13 | 21 December 2026 | Test first |
+| [SayIt](https://github.com/henjicc/say-it) | No licence fee | GPL-3.0 | Desktop app | 693 | 6 | 25 December 2026 | Test first |
 
-Price from Wispr Flow's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from Wispr Flow's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 

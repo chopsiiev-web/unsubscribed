@@ -1,19 +1,19 @@
 # Open-source alternatives to Claude Code
 
-OpenCode is our top open-source alternative to Claude Code. Verdict: Test first. 236,137 stars, last commit 25 December 2026.
+OpenCode is our top open-source alternative to Claude Code. Verdict: Test first. 236,443 stars, last commit 26 December 2026.
 
 Claude Code costs $17 a month, billed yearly, read on its pricing page 24 December 2026. We've reviewed 5 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Claude Code](https://claude.com/pricing) | $17 a month, billed yearly | — | — | — | — | — | — |
-| [OpenCode](https://github.com/anomalyco/opencode) | No licence fee | MIT | Command line, Desktop app | 236,137 | 1,125 | 25 December 2026 | Test first |
-| [Pi](https://github.com/earendil-works/pi) | No licence fee | MIT | Command line | 129,576 | 324 | 25 December 2026 | Test first |
-| [jcode](https://github.com/1jehuang/jcode) | No licence fee | MIT | Command line | 24,030 | 66 | 25 December 2026 | Test first |
-| [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | Read the licence · needs paid API keys | Custom | Your own server | 20,971 | 96 | 25 December 2026 | Test first |
-| [Mistral Vibe](https://github.com/mistralai/mistral-vibe) | No licence fee | Apache-2.0 | Command line | 5,755 | 15 | 23 December 2026 | Test first |
+| [OpenCode](https://github.com/anomalyco/opencode) | No licence fee | MIT | Command line, Desktop app | 236,443 | 1,127 | 26 December 2026 | Test first |
+| [Pi](https://github.com/earendil-works/pi) | No licence fee | MIT | Command line | 129,758 | 325 | 26 December 2026 | Test first |
+| [jcode](https://github.com/1jehuang/jcode) | No licence fee | MIT | Command line | 24,111 | 66 | 26 December 2026 | Test first |
+| [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | Read the licence · needs paid API keys | Custom | Your own server | 20,974 | 96 | 26 December 2026 | Test first |
+| [Mistral Vibe](https://github.com/mistralai/mistral-vibe) | No licence fee | Apache-2.0 | Command line | 5,774 | 15 | 23 December 2026 | Test first |
 
-Price from Claude Code's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from Claude Code's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 

@@ -1,15 +1,15 @@
 # Open-source alternatives to Grammarly
 
-Harper is our top open-source alternative to Grammarly on GitHub. Verdict: Ready to switch. 18,610 stars, last commit 25 December 2026.
+Harper is our top open-source alternative to Grammarly on GitHub. Verdict: Ready to switch. 18,620 stars, last commit 26 December 2026.
 
 Grammarly costs $12 a month on its own pricing page, read 5 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Grammarly](https://www.grammarly.com/plans) | $12 a month | — | — | — | — | — | — |
-| [Harper](https://github.com/Automattic/harper) | No licence fee | Apache-2.0 | Browser extension, Command line | 18,610 | 187 | 25 December 2026 | Ready to switch |
+| [Harper](https://github.com/Automattic/harper) | No licence fee | Apache-2.0 | Browser extension, Command line | 18,620 | 187 | 26 December 2026 | Ready to switch |
 
-Price from Grammarly's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from Grammarly's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 

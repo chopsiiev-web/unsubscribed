@@ -1,32 +1,36 @@
 # Open-source alternatives to LangSmith
 
-Promptfoo is our top open-source alternative to LangSmith. Verdict: Test first. 28,841 stars, last commit 25 December 2026.
+MLflow is our top open-source alternative to LangSmith. Verdict: Ready to switch. 30,433 stars, last commit 26 December 2026.
 
-LangSmith costs $39 per user a month on its own pricing page, read 17 December 2026.
+LangSmith costs $39 per user a month on its own pricing page, read 26 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [LangSmith](https://www.langchain.com/pricing) | $39 per user a month | — | — | — | — | — | — |
-| [Promptfoo](https://github.com/promptfoo/promptfoo) | No licence fee · needs paid API keys | MIT | Command line | 28,841 | 469 | 25 December 2026 | Test first |
+| [MLflow](https://github.com/mlflow/mlflow) | No licence fee | Apache-2.0 | Your own server, Command line | 30,433 | 1,323 | 26 December 2026 | Ready to switch |
+| [Promptfoo](https://github.com/promptfoo/promptfoo) | No licence fee · needs paid API keys | MIT | Command line | 28,885 | 469 | 26 December 2026 | Test first |
+| [Future AGI](https://github.com/future-agi/future-agi) | No licence fee | Apache-2.0 | Your own server | 6,064 | 363 | 26 December 2026 | Test first |
 
-Price from LangSmith's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from LangSmith's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 
 ### How much does LangSmith cost?
 
-$39 per user a month for the Plus plan, on LangSmith's own pricing page, read 17 December 2026.
+$39 per user a month for the Plus plan, on LangSmith's own pricing page, read 26 December 2026.
 
 ### Is there a free open-source alternative to LangSmith?
 
-Not a clear one. Promptfoo needs paid API keys to work.
+Yes. MLflow has the Apache-2.0 licence: no licence fee and no paid API keys. 2 of the 3 we reviewed are.
 
 ### Can I host it myself?
 
-Not on a server. The repos we reviewed run as: command line.
+Yes: MLflow, Future AGI run on your own server.
 
 ## Our reviews
 
+- [MLflow review](https://chopsiiev-web.github.io/unsubscribed/repo/mlflow.html)
 - [Promptfoo review](https://chopsiiev-web.github.io/unsubscribed/repo/promptfoo.html)
+- [Future AGI review](https://chopsiiev-web.github.io/unsubscribed/repo/future-agi.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/langsmith.html

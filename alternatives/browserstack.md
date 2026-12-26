@@ -1,15 +1,15 @@
 # Open-source alternatives to BrowserStack
 
-tapflow is our top open-source alternative to BrowserStack. Verdict: Test first. 2,665 stars, last commit 25 December 2026.
+tapflow is our top open-source alternative to BrowserStack. Verdict: Test first. 2,666 stars, last commit 25 December 2026.
 
 BrowserStack costs $12.50 a month, billed yearly, read on its pricing page 22 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [BrowserStack](https://www.browserstack.com/pricing) | $12.50 a month, billed yearly | — | — | — | — | — | — |
-| [tapflow](https://github.com/jo-duchan/tapflow) | No licence fee | MIT | Your own server | 2,665 | 52 | 25 December 2026 | Test first |
+| [tapflow](https://github.com/jo-duchan/tapflow) | No licence fee | MIT | Your own server | 2,666 | 52 | 25 December 2026 | Test first |
 
-Price from BrowserStack's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from BrowserStack's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 

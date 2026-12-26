@@ -1,15 +1,15 @@
 # Open-source alternatives to Datadog Log Management
 
-Loki is our top open-source alternative to Datadog Log Management. Verdict: Test first. 29,679 stars, last commit 25 December 2026.
+Loki is our top open-source alternative to Datadog Log Management. Verdict: Test first. 29,685 stars, last commit 26 December 2026.
 
 Datadog Log Management costs $15 a month, billed yearly, read on its pricing page 9 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Datadog Log Management](https://www.datadoghq.com/pricing/) | $15 a month, billed yearly | — | — | — | — | — | — |
-| [Loki](https://github.com/grafana/loki) | No licence fee | AGPL-3.0 | Your own server | 29,679 | 1,404 | 25 December 2026 | Test first |
+| [Loki](https://github.com/grafana/loki) | No licence fee | AGPL-3.0 | Your own server | 29,685 | 1,404 | 26 December 2026 | Test first |
 
-Price from Datadog Log Management's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from Datadog Log Management's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 

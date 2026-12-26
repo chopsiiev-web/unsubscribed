@@ -1,16 +1,16 @@
 # Open-source alternatives to Kommo
 
-wacrm is our top open-source alternative to Kommo on GitHub. Verdict: Ready to switch. 5,193 stars, last commit 24 December 2026.
+wacrm is our top open-source alternative to Kommo on GitHub. Verdict: Ready to switch. 5,217 stars, last commit 24 December 2026.
 
 Kommo costs $25 per user a month on its own pricing page, read 24 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Kommo](https://www.kommo.com/pricing/) | $25 per user a month | — | — | — | — | — | — |
-| [wacrm](https://github.com/ArnasDon/wacrm) | No licence fee | MIT | Your own server | 5,193 | 29 | 24 December 2026 | Ready to switch |
-| [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | No licence fee | MIT | Your own server | 5,819 | 363 | 25 December 2026 | Test first |
+| [wacrm](https://github.com/ArnasDon/wacrm) | No licence fee | MIT | Your own server | 5,217 | 29 | 24 December 2026 | Ready to switch |
+| [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | No licence fee | MIT | Your own server | 5,829 | 366 | 25 December 2026 | Test first |
 
-Price from Kommo's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from Kommo's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 

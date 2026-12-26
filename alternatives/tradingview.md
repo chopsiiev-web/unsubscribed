@@ -1,17 +1,17 @@
 # Open-source alternatives to TradingView
 
-OpenBar is our top open-source alternative to TradingView on GitHub. Verdict: Test first. 851 stars, last commit 25 December 2026.
+OpenBar is our top open-source alternative to TradingView on GitHub. Verdict: Test first. 922 stars, last commit 25 December 2026.
 
 TradingView costs $12.95 a month, billed yearly, read on its pricing page 23 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [TradingView](https://www.tradingview.com/pricing/) | $12.95 a month, billed yearly | — | — | — | — | — | — |
-| [OpenBar](https://github.com/margbug01/OpenBar) | No licence fee | MIT | Desktop app | 851 | 19 | 25 December 2026 | Test first |
-| [DegenView](https://github.com/degenview/degenview) | No licence fee | GPL-3.0 | Desktop app | 682 | 31 | 25 December 2026 | Test first |
-| [OpenCharts](https://github.com/dylanpersonguy/OpenCharts) | No licence fee | MIT | Your own server | 539 | 3 | 13 December 2026 | Test first |
+| [OpenBar](https://github.com/margbug01/OpenBar) | No licence fee | MIT | Desktop app | 922 | 19 | 25 December 2026 | Test first |
+| [DegenView](https://github.com/degenview/degenview) | No licence fee | GPL-3.0 | Desktop app | 702 | 31 | 26 December 2026 | Test first |
+| [OpenCharts](https://github.com/dylanpersonguy/OpenCharts) | No licence fee | MIT | Your own server | 541 | 3 | 13 December 2026 | Test first |
 
-Price from TradingView's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from TradingView's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 

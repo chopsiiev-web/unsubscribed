@@ -1,16 +1,16 @@
 # Open-source alternatives to Cursor
 
-Cline is our top open-source alternative to Cursor. Verdict: Test first. 72,345 stars, last commit 23 December 2026.
+Cline is our top open-source alternative to Cursor. Verdict: Test first. 72,364 stars, last commit 23 December 2026.
 
 Cursor costs $8 a month on its own pricing page, read 22 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Cursor](https://cursor.com/pricing) | $8 a month | — | — | — | — | — | — |
-| [Cline](https://github.com/cline/cline) | No licence fee | Apache-2.0 | Desktop app, Command line | 72,345 | 357 | 23 December 2026 | Test first |
-| [Freebuff](https://github.com/CodebuffAI/freebuff) | No licence fee | Apache-2.0 | Desktop app, Command line | 15,135 | 36 | 25 December 2026 | Test first |
+| [Cline](https://github.com/cline/cline) | No licence fee | Apache-2.0 | Desktop app, Command line | 72,364 | 357 | 23 December 2026 | Test first |
+| [Freebuff](https://github.com/CodebuffAI/freebuff) | No licence fee | Apache-2.0 | Desktop app, Command line | 15,149 | 36 | 26 December 2026 | Test first |
 
-Price from Cursor's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from Cursor's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 

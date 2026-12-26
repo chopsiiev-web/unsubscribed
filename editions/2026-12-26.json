@@ -1,0 +1,372 @@
+[
+ {
+  "title": "Monty",
+  "intro": "A Python sandbox written in Rust, for people building agents who need to safely run the code their AI writes.",
+  "kind": "try",
+  "body": "E2B Pro is $150 a month, and you pay for usage on top. Monty is a package that runs inside your own app, so keeping it running is on you. The README says the sandbox has no filesystem and no network, and the code can only call the functions you pass in. If your agent needs files or the internet, that's a fair reason to stay on E2B. It's made by the team behind pydantic. It got 294 stars today, and on a normal day it gets about 8.",
+  "verdict": "If your agent only needs to run short Python snippets, try Monty next to E2B.",
+  "other_side": "Keep paying if your agent needs to touch files or reach the network from inside the sandbox.",
+  "facts": {
+   "repo": "pydantic/monty",
+   "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+   "language": "Rust",
+   "stars": 10336,
+   "starsSince": 294,
+   "created": "2023-05-28",
+   "last_commit": "2026-12-25",
+   "license": "MIT",
+   "contributors": 102,
+   "commits": 1245,
+   "days_old": 1308,
+   "days_since_commit": 1,
+   "issues_ever": 282,
+   "stars_per_issue": 37,
+   "replaces": "E2B",
+   "plan": "Pro",
+   "price": "$150",
+   "per": "month",
+   "price_quote": "pro $150 /month (+usage costs)",
+   "pricing_url": "https://e2b.dev/pricing",
+   "readme_excerpt": "   Monty       A secure Python sandbox, written in Rust, for code written by AI.                                        ______________________________________________________________________ Monty avoids the latency, complexity and cost of a container based sandbox for running LLM generated code. It comes in two forms: **OSS Monty**, the MIT licensed Python 3.15 sandbox you install as a package, and [**Agent Sandboxes**](https://pydantic.dev/logfire/agent-sandboxes), the same sandbox hosted in Pydantic Logfire. A new OSS Monty sandbox takes under **1ms** from a running pool (Agent Sandboxes: about **20ms**, over the network) [compared to](https://pydantic.dev/docs/monty/reference/alternatives/) around **1500ms** for a sandbox service. Filesystem, environment variables and network do not exist inside the sandbox: it reaches the host only through the functions and mounts you pass in. **Documentation: [pydantic.dev/docs/monty](https://pydantic.dev/docs/monty/)** ## Install ```bash uv add pydantic-monty # Python npm install @pydantic/monty # JavaScript / TypeScript cargo add monty # Rust ``` [Agent Sandboxes](https://pydantic.dev/logfire/agent-sandboxes) runs the same workers in Pydantic Logfire, with every run traced. ## Example The `code` string is what a model writes when asked how long a bar of chocolate could power a lightbulb: ```python from pydantic_monty import Monty code = \"\"\" kcal = nutrition('chocolate bar')['kcal'] hours = kcal * 4184 / (bulb_watts * 3600) print(f'a c",
+   "url": "https://github.com/pydantic/monty",
+   "strongest_verdict": "cancel",
+   "stars_today": 294,
+   "stars_average_day": 8,
+   "forks_today": 12,
+   "forks_average_day_before": 3.5,
+   "commits_last_12_weeks": 406,
+   "commits_last_full_week": 37,
+   "issues_opened_last_days": 29,
+   "issue_window_days": 30,
+   "owner_public_repos": 64,
+   "owner_stars_all_repos": 86582,
+   "owner_other_top_repos": [
+    [
+     "pydantic",
+     30469
+    ],
+    [
+     "pydantic-ai",
+     21951
+    ],
+    [
+     "FastUI",
+     8908
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Developer tools",
+   "audience": "Company",
+   "runs": [
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    69.8
+   ],
+   [
+    "Python",
+    25.8
+   ],
+   [
+    "TypeScript",
+    4.2
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "MLflow",
+  "intro": "An open source tool that records what your AI agents and LLM apps do and lets you test them before you ship a change.",
+  "kind": "cancel",
+  "body": "LangSmith Plus costs $39 a seat per month and usage is billed on top of that. MLflow does the same job of tracking and testing AI apps, and the README says all of it can be self-hosted. It picked up 69 stars today, which is a lot more than it usually gets, and the last commit was also today.",
+  "verdict": "If your team can run its own servers, you can cancel LangSmith.",
+  "other_side": "Keep paying if you don't want to run your own server and fix it when it breaks.",
+  "facts": {
+   "repo": "mlflow/mlflow",
+   "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "language": "Python",
+   "stars": 30429,
+   "starsSince": 69,
+   "created": "2018-06-05",
+   "last_commit": "2026-12-26",
+   "license": "Apache-2.0",
+   "contributors": 1323,
+   "commits": 15518,
+   "days_old": 3126,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 30,
+   "replaces": "LangSmith",
+   "plan": "Plus",
+   "price": "$39",
+   "per": "user per month",
+   "price_quote": "Plus For teams building and deploying agents. $39 / seat per month then pay as you go",
+   "pricing_url": "https://www.langchain.com/pricing",
+   "readme_excerpt": "           The Open Source AI Engineering Platform for Agents, LLMs & Models  MLflow is the largest open source **AI engineering platform for agents, LLMs, and ML models**. MLflow enables teams of all sizes to [debug](https://mlflow.org/llm-tracing), [evaluate](https://mlflow.org/llm-evaluation), [monitor](https://mlflow.org/ai-monitoring), and [optimize](https://mlflow.org/prompt-optimization) production-quality AI applications while controlling costs and managing access to models and data. With over **60 million monthly downloads**, thousands of organizations rely on MLflow each day to ship AI to production with confidence. Because MLflow is fully open source, you can also [self-host](https://mlflow.org/docs/latest/self-hosting/) the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud. MLflow's comprehensive feature set for agents and LLM applications includes production-grade [observability](https://mlflow.org/docs/latest/genai/tracing), [evaluation](https://mlflow.org/docs/latest/genai/eval-monitor), [prompt management](https://mlflow.org/docs/latest/genai/prompt-registry), [prompt optimization](https://mlflow.org/prompt-optimization) and an [AI Gateway](https://mlflow.org/docs/latest/genai/governance/ai-gateway) for managing costs and model access. Learn more at [MLflow for LLMs and Agents](https://mlflow.org/docs/latest/genai).   [ ](https://pypi.org/project/mlflow/) [ ](https:",
+   "url": "https://github.com/mlflow/mlflow",
+   "strongest_verdict": "cancel",
+   "stars_today": 69,
+   "stars_average_day": 10,
+   "forks_today": 9,
+   "forks_average_day_before": 7.9,
+   "commits_last_12_weeks": 2403,
+   "commits_last_full_week": 301,
+   "issues_opened_last_days": 63,
+   "issue_window_days": 9,
+   "owner_public_repos": 19,
+   "owner_stars_all_repos": 31589,
+   "owner_other_top_repos": [
+    [
+     "mlflow-example",
+     300
+    ],
+    [
+     "mlflow-export-import",
+     244
+    ],
+    [
+     "mlflow-torchserve",
+     112
+    ]
+   ],
+   "price_team_of_10": 390.0
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Company",
+   "runs": [
+    "Your own server",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    57.7
+   ],
+   [
+    "TypeScript",
+    35.8
+   ],
+   [
+    "JavaScript",
+    5.3
+   ],
+   [
+    "Java",
+    0.3
+   ],
+   [
+    "R",
+    0.3
+   ],
+   [
+    "Shell",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/mlflow__mlflow.jpg",
+   "from": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/readme-tracing.png",
+   "w": 1400,
+   "h": 945
+  }
+ },
+ {
+  "title": "Future AGI",
+  "intro": "Open-source software for teams that build AI agents, to trace what the agents do and test them.",
+  "kind": "try",
+  "body": "LangSmith Plus is $39 a seat per month, and after that you pay as you go. Future AGI does tracing and evals, and the README says it can also test your agent against fake users. It got 1,180 stars today. On a normal day it gets about 25. There are 363 contributors and the last commit was today. The catch is you run the server yourself, and when it breaks nobody picks up.",
+  "verdict": "If your team can run its own server, try Future AGI next to LangSmith.",
+  "other_side": "Keep paying if you don't want to be the one who keeps it running.",
+  "facts": {
+   "repo": "future-agi/future-agi",
+   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "language": "Python",
+   "stars": 6058,
+   "starsSince": 1180,
+   "created": "2026-04-23",
+   "last_commit": "2026-12-26",
+   "license": "Apache-2.0",
+   "contributors": 363,
+   "commits": 28259,
+   "days_old": 247,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 6,
+   "replaces": "LangSmith",
+   "plan": "Plus",
+   "price": "$39",
+   "per": "user per month",
+   "price_quote": "Plus For teams building and deploying agents. $39 / seat per month then pay as you go",
+   "pricing_url": "https://www.langchain.com/pricing",
+   "readme_excerpt": "              # The infrastructure for self-improving AI agents Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable.                                                   Start on Cloud (free)   ·   Self-host   ·   Docs   ·   Discord        SDKs:   Python  ·  TypeScript  ·  Java  ·  Go  ·  C#  ·  Platform SDK  ·  Gateway SDK         English  ·  简体中文  ·  日本語  ·  한국어  ·  Español  ·  Português  ·  Français  ·  Deutsch            ## How it works A better model helps every agent. But a model alone doesn't know which of last week's answers were wrong, can't test a fix before your users see it, and can't tell whether the fix broke something else. Future AGI does that work for you, in a loop around your agent.         1. **[Trace](#trace-and-monitor)** every run of your agent, step by step.  Tracing · Sessions and users · Live evals · Instant eval · Dashboards · Alerts · Error Feed · Insights  2. **[Evaluate](#evaluate-and-label)** each run and see why it passed or failed.  Agent, LLM and code evals · Jev · Composite evals · Datasets · Experiments · Annotations · Evals in CI  3. **[Simulate](#simulate-and-test)** realistic users against your agent in a test world built around it.  Environments · Scenarios and personas · Text and voice · Scenarios from real traffic · Debug failures  4. **[Improve](#improve)** the agent: find a change that fixes the failures and prove it before it ships.  Epoch · Prompt optimi",
+   "url": "https://github.com/future-agi/future-agi",
+   "strongest_verdict": "cancel",
+   "stars_today": 1180,
+   "stars_average_day": 25,
+   "forks_today": 4,
+   "forks_average_day_before": 2.7,
+   "commits_last_12_weeks": 11262,
+   "commits_last_full_week": 1046,
+   "issues_opened_last_days": 75,
+   "issue_window_days": 1,
+   "owner_public_repos": 21,
+   "owner_stars_all_repos": 13045,
+   "owner_other_top_repos": [
+    [
+     "omega",
+     6068
+    ],
+    [
+     "traceAI",
+     277
+    ],
+    [
+     "trajectdb",
+     204
+    ]
+   ],
+   "price_team_of_10": 390.0
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Company",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    48.4
+   ],
+   [
+    "JavaScript",
+    32.1
+   ],
+   [
+    "Go",
+    11.5
+   ],
+   [
+    "TypeScript",
+    6.8
+   ],
+   [
+    "Shell",
+    0.6
+   ],
+   [
+    "Bru",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/future-agi__future-agi.jpg",
+   "from": "https://raw.githubusercontent.com/future-agi/future-agi/HEAD/.github/assets/readme/trace.gif",
+   "w": 1400,
+   "h": 875
+  }
+ },
+ {
+  "title": "mitmproxy",
+  "intro": "Open source proxy you put between the app and the server to read its HTTP and TLS traffic, for developers and pentesters.",
+  "kind": "cancel",
+  "body": "mitmproxy is a proxy you put between your app and the server. You see every request it sends and you can edit them before they go on. MIT licence, you host it yourself, and it has a console version and a web one.\n\nCompared here with HTTP Toolkit Pro, which is €8 a month plus local tax.\n\n46 stars today, and on a normal day it gets about 8.\n\nSupport is GitHub Discussions, that's what the README says.",
+  "verdict": "If you don't mind installing a proxy yourself and reading the docs, cancel HTTP Toolkit Pro.",
+  "other_side": "Keep paying if you want a vendor to pick up the phone when something breaks.",
+  "facts": {
+   "repo": "mitmproxy/mitmproxy",
+   "description": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+   "language": "Python",
+   "stars": 48093,
+   "starsSince": 46,
+   "created": "2010-02-16",
+   "last_commit": "2026-12-18",
+   "license": "MIT",
+   "contributors": 646,
+   "commits": 11320,
+   "days_old": 6157,
+   "days_since_commit": 8,
+   "issues_ever": 1000,
+   "stars_per_issue": 48,
+   "replaces": "HTTP Toolkit Pro",
+   "plan": "Professional",
+   "price": "€8",
+   "per": "month",
+   "price_quote": "Professional €8 per month plus local tax, paid monthly",
+   "pricing_url": "https://httptoolkit.com/pricing/",
+   "readme_excerpt": "# mitmproxy [ ](https://github.com/mitmproxy/mitmproxy/actions?query=branch%3Amain) [ ](https://autofix.ci) [ ](https://codecov.io/gh/mitmproxy/mitmproxy) [ ](https://pypi.python.org/pypi/mitmproxy) [ ](https://pypi.python.org/pypi/mitmproxy) ``mitmproxy`` is an interactive, SSL/TLS-capable intercepting proxy with a console interface for HTTP/1, HTTP/2, and WebSockets. ``mitmdump`` is the command-line version of mitmproxy. Think tcpdump for HTTP. ``mitmweb`` is a web-based interface for mitmproxy. ## Installation The installation instructions are [here](https://docs.mitmproxy.org/stable/overview-installation). If you want to install from source, see [CONTRIBUTING.md](./CONTRIBUTING.md). ## Documentation & Help General information, tutorials, and precompiled binaries can be found on the mitmproxy website. [ ](https://mitmproxy.org/) The documentation for mitmproxy is available on our website: [ ](https://docs.mitmproxy.org/stable/) [ ](https://docs.mitmproxy.org/dev/) If you have questions on how to use mitmproxy, please use GitHub Discussions! [ ](https://github.com/mitmproxy/mitmproxy/discussions) ## Contributing As an open source project, mitmproxy welcomes contributions of all forms. [ ](./CONTRIBUTING.md) ",
+   "url": "https://github.com/mitmproxy/mitmproxy",
+   "strongest_verdict": "cancel",
+   "stars_today": 46,
+   "stars_average_day": 8,
+   "forks_today": 3,
+   "forks_average_day_before": 7.2,
+   "commits_last_12_weeks": 134,
+   "commits_last_full_week": 10,
+   "issues_opened_last_days": 9,
+   "issue_window_days": 30,
+   "owner_public_repos": 19,
+   "owner_stars_all_repos": 52714,
+   "owner_other_top_repos": [
+    [
+     "pdoc",
+     2530
+    ],
+    [
+     "android-unpinner",
+     1074
+    ],
+    [
+     "mitmproxy_rs",
+     482
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Developer tools",
+   "audience": "Just me",
+   "runs": [
+    "Command line",
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    80.0
+   ],
+   [
+    "TypeScript",
+    16.9
+   ],
+   [
+    "Less",
+    1.6
+   ],
+   [
+    "JavaScript",
+    0.8
+   ],
+   [
+    "HTML",
+    0.3
+   ],
+   [
+    "Kaitai Struct",
+    0.1
+   ]
+  ],
+  "image": null
+ }
+]

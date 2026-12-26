@@ -1,15 +1,15 @@
 # Open-source alternatives to Botpress
 
-LangBot is our top open-source alternative to Botpress on GitHub. Verdict: Ready to switch. 27,006 stars, last commit 25 December 2026.
+LangBot is our top open-source alternative to Botpress on GitHub. Verdict: Ready to switch. 27,195 stars, last commit 26 December 2026.
 
 Botpress costs $150 a month, billed yearly, read on its pricing page 10 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Botpress](https://botpress.com/pricing) | $150 a month, billed yearly | — | — | — | — | — | — |
-| [LangBot](https://github.com/langbot-app/LangBot) | No licence fee | Apache-2.0 | Your own server | 27,006 | 170 | 25 December 2026 | Ready to switch |
+| [LangBot](https://github.com/langbot-app/LangBot) | No licence fee | Apache-2.0 | Your own server | 27,195 | 170 | 26 December 2026 | Ready to switch |
 
-Price from Botpress's own pricing page. Repo numbers from GitHub, refreshed 25 December 2026.
+Price from Botpress's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
 ## Questions people ask
 
