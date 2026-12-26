@@ -2,12 +2,13 @@
 
 Sellbird is our top open-source alternative to Apollo.io. Verdict: Test first. 12,757 stars, last commit 25 December 2026.
 
-Apollo.io costs $49 per user a month, billed yearly, read on its pricing page 5 December 2026.
+Apollo.io costs $49 per user a month, billed yearly, read on its pricing page 26 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Apollo.io](https://www.apollo.io/pricing) | $49 per user a month, billed yearly | — | — | — | — | — | — |
 | [Sellbird](https://github.com/ethanplusai/sellbird) | No licence fee | AGPL-3.0 | Your own server, Command line | 12,757 | 33 | 25 December 2026 | Test first |
+| [OpenOutreach](https://github.com/eracle/OpenOutreach) | No licence fee · needs paid API keys | Apache-2.0 | Command line, Your own server | 4,139 | 7 | 24 December 2026 | Test first |
 
 Price from Apollo.io's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
@@ -15,18 +16,19 @@ Price from Apollo.io's own pricing page. Repo numbers from GitHub, refreshed 26 
 
 ### How much does Apollo.io cost?
 
-$49 per user a month, billed yearly, for the Basic plan, on Apollo.io's own pricing page, read 5 December 2026.
+$49 per user a month, billed yearly, for the Basic plan, on Apollo.io's own pricing page, read 26 December 2026.
 
 ### Is there a free open-source alternative to Apollo.io?
 
-Yes. Sellbird has the AGPL-3.0 licence: no licence fee and no paid API keys.
+Yes. Sellbird has the AGPL-3.0 licence: no licence fee and no paid API keys. It's the only one of the 2 we reviewed.
 
 ### Can I host it myself?
 
-Yes: Sellbird runs on your own server.
+Yes: Sellbird, OpenOutreach run on your own server.
 
 ## Our reviews
 
 - [Sellbird review](https://chopsiiev-web.github.io/unsubscribed/repo/sellbird.html)
+- [OpenOutreach review](https://chopsiiev-web.github.io/unsubscribed/repo/openoutreach.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/apollo-io.html

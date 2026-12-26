@@ -78,6 +78,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/vapi.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/wispr-flow.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/zapier.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/zendesk.html
+https://chopsiiev-web.github.io/unsubscribed/repo/actual.html
 https://chopsiiev-web.github.io/unsubscribed/repo/affine.html
 https://chopsiiev-web.github.io/unsubscribed/repo/agnes-video-generator.html
 https://chopsiiev-web.github.io/unsubscribed/repo/airbyte.html
@@ -94,6 +95,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/cap.html
 https://chopsiiev-web.github.io/unsubscribed/repo/chatwoot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/claude-code-security-review.html
 https://chopsiiev-web.github.io/unsubscribed/repo/cline.html
+https://chopsiiev-web.github.io/unsubscribed/repo/crossdesk.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dbdelve.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dbx.html
 https://chopsiiev-web.github.io/unsubscribed/repo/degenview.html
@@ -147,6 +149,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/locally-uncensored.html
 https://chopsiiev-web.github.io/unsubscribed/repo/logto.html
 https://chopsiiev-web.github.io/unsubscribed/repo/loki.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mailflare.html
+https://chopsiiev-web.github.io/unsubscribed/repo/meshcentral.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mimik.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mini-swe-agent.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mistral-vibe.html
@@ -166,6 +169,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/opencode.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openhack.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openidea.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openobserve.html
+https://chopsiiev-web.github.io/unsubscribed/repo/openoutreach.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openproject.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opensign.html
 https://chopsiiev-web.github.io/unsubscribed/repo/orca.html
@@ -189,6 +193,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/strata.html
 https://chopsiiev-web.github.io/unsubscribed/repo/superset.html
 https://chopsiiev-web.github.io/unsubscribed/repo/supertokens.html
 https://chopsiiev-web.github.io/unsubscribed/repo/supoclip.html
+https://chopsiiev-web.github.io/unsubscribed/repo/sure.html
 https://chopsiiev-web.github.io/unsubscribed/repo/tapflow.html
 https://chopsiiev-web.github.io/unsubscribed/repo/trivy.html
 https://chopsiiev-web.github.io/unsubscribed/repo/twenty.html
