@@ -2,12 +2,13 @@
 
 Loki is our top open-source alternative to Datadog Log Management. Verdict: Test first. 29,685 stars, last commit 26 December 2026.
 
-Datadog Log Management costs $15 a month, billed yearly, read on its pricing page 9 December 2026.
+Datadog Log Management costs $15 a month, billed yearly, read on its pricing page 26 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Datadog Log Management](https://www.datadoghq.com/pricing/) | $15 a month, billed yearly | — | — | — | — | — | — |
 | [Loki](https://github.com/grafana/loki) | No licence fee | AGPL-3.0 | Your own server | 29,685 | 1,404 | 26 December 2026 | Test first |
+| [OpenObserve](https://github.com/openobserve/openobserve) | No licence fee | AGPL-3.0 | Your own server | 23,515 | 194 | 26 December 2026 | Test first |
 
 Price from Datadog Log Management's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
 
@@ -15,18 +16,19 @@ Price from Datadog Log Management's own pricing page. Repo numbers from GitHub, 
 
 ### How much does Datadog Log Management cost?
 
-$15 a month, billed yearly, for the Infrastructure Pro plan, on Datadog Log Management's own pricing page, read 9 December 2026.
+$15 a month, billed yearly, for the Infrastructure Pro plan, on Datadog Log Management's own pricing page, read 26 December 2026.
 
 ### Is there a free open-source alternative to Datadog Log Management?
 
-Yes. Loki has the AGPL-3.0 licence: no licence fee and no paid API keys.
+Yes. Loki has the AGPL-3.0 licence: no licence fee and no paid API keys. Both repos we reviewed are free like this.
 
 ### Can I host it myself?
 
-Yes: Loki runs on your own server.
+Yes: Loki, OpenObserve run on your own server.
 
 ## Our reviews
 
 - [Loki review](https://chopsiiev-web.github.io/unsubscribed/repo/loki.html)
+- [OpenObserve review](https://chopsiiev-web.github.io/unsubscribed/repo/openobserve.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/datadog-log-management.html

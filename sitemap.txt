@@ -72,6 +72,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/teal.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/teamviewer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/topaz-gigapixel.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/tradingview.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/trello.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/typeform.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/vapi.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/wispr-flow.html
@@ -80,11 +81,13 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/zendesk.html
 https://chopsiiev-web.github.io/unsubscribed/repo/affine.html
 https://chopsiiev-web.github.io/unsubscribed/repo/agnes-video-generator.html
 https://chopsiiev-web.github.io/unsubscribed/repo/airbyte.html
+https://chopsiiev-web.github.io/unsubscribed/repo/alexandrie.html
 https://chopsiiev-web.github.io/unsubscribed/repo/anarlog.html
 https://chopsiiev-web.github.io/unsubscribed/repo/appwrite.html
 https://chopsiiev-web.github.io/unsubscribed/repo/arcane.html
 https://chopsiiev-web.github.io/unsubscribed/repo/autoclip.html
 https://chopsiiev-web.github.io/unsubscribed/repo/baserow.html
+https://chopsiiev-web.github.io/unsubscribed/repo/bettershot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/bigcapital.html
 https://chopsiiev-web.github.io/unsubscribed/repo/bknd.html
 https://chopsiiev-web.github.io/unsubscribed/repo/cap.html
@@ -134,6 +137,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/jan.html
 https://chopsiiev-web.github.io/unsubscribed/repo/jarvis.html
 https://chopsiiev-web.github.io/unsubscribed/repo/jcode.html
 https://chopsiiev-web.github.io/unsubscribed/repo/joplin.html
+https://chopsiiev-web.github.io/unsubscribed/repo/kan.html
 https://chopsiiev-web.github.io/unsubscribed/repo/kilo-code.html
 https://chopsiiev-web.github.io/unsubscribed/repo/kortix-companyos.html
 https://chopsiiev-web.github.io/unsubscribed/repo/langbot.html
@@ -161,6 +165,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/opencharts.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opencode.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openhack.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openidea.html
+https://chopsiiev-web.github.io/unsubscribed/repo/openobserve.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openproject.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opensign.html
 https://chopsiiev-web.github.io/unsubscribed/repo/orca.html
@@ -190,6 +195,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/twenty.html
 https://chopsiiev-web.github.io/unsubscribed/repo/upscayl.html
 https://chopsiiev-web.github.io/unsubscribed/repo/video-use.html
 https://chopsiiev-web.github.io/unsubscribed/repo/voicebox.html
+https://chopsiiev-web.github.io/unsubscribed/repo/voiceink.html
 https://chopsiiev-web.github.io/unsubscribed/repo/voicestudio.html
 https://chopsiiev-web.github.io/unsubscribed/repo/voxcpm.html
 https://chopsiiev-web.github.io/unsubscribed/repo/wacrm.html
