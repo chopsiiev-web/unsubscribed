@@ -1,16 +1,16 @@
 # Open-source alternatives to Devin
 
-Orca is our top open-source alternative to Devin on GitHub. Verdict: Ready to switch. 214,142 stars, last commit 26 December 2026.
+Orca is our top open-source alternative to Devin on GitHub. Verdict: Ready to switch. 215,900 stars, last commit 27 December 2026.
 
 Devin costs $20 a month on its own pricing page, read 25 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Devin](https://devin.ai/pricing) | $20 a month | — | — | — | — | — | — |
-| [Orca](https://github.com/stablyai/orca) | No licence fee | MIT | Desktop app, Mobile app | 214,142 | 1,452 | 26 December 2026 | Ready to switch |
-| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | No licence fee | MIT | Command line | 10,916 | 47 | 21 December 2026 | Test first |
+| [Orca](https://github.com/stablyai/orca) | No licence fee | MIT | Desktop app, Mobile app | 215,900 | 1,492 | 27 December 2026 | Ready to switch |
+| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | No licence fee | MIT | Command line | 10,934 | 47 | 21 December 2026 | Test first |
 
-Price from Devin's own pricing page. Repo numbers from GitHub, refreshed 26 December 2026.
+Price from Devin's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 
 ## Questions people ask
 

@@ -7,6 +7,7 @@ https://chopsiiev-web.github.io/unsubscribed/contact.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/3commas.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-acrobat.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-after-effects.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-lightroom.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-photoshop.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/adobe-premiere-pro.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/airtable.html
@@ -58,6 +59,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/opusclip.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/portainer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/postman.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/quickbooks.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/resume-io.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/runway.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/salesforce.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/scribe.html
@@ -68,6 +70,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/snyk.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/supabase.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/superhuman.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/tableau.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/teachable.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/teal.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/teamviewer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/topaz-gigapixel.html
@@ -75,6 +78,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/tradingview.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/trello.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/typeform.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/vapi.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/vercel.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/wispr-flow.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/zapier.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/zendesk.html
@@ -104,6 +108,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/docmost.html
 https://chopsiiev-web.github.io/unsubscribed/repo/documenso.html
 https://chopsiiev-web.github.io/unsubscribed/repo/docuseal.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dograh.html
+https://chopsiiev-web.github.io/unsubscribed/repo/dokploy.html
 https://chopsiiev-web.github.io/unsubscribed/repo/donut-browser.html
 https://chopsiiev-web.github.io/unsubscribed/repo/doory.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dossier.html
@@ -115,6 +120,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/firecrawl.html
 https://chopsiiev-web.github.io/unsubscribed/repo/flectar-mail.html
 https://chopsiiev-web.github.io/unsubscribed/repo/flowsint.html
 https://chopsiiev-web.github.io/unsubscribed/repo/fluidvoice.html
+https://chopsiiev-web.github.io/unsubscribed/repo/frappe-learning.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freebuff.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freeflow.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freescout.html
@@ -144,6 +150,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/kilo-code.html
 https://chopsiiev-web.github.io/unsubscribed/repo/kortix-companyos.html
 https://chopsiiev-web.github.io/unsubscribed/repo/langbot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/libredesk.html
+https://chopsiiev-web.github.io/unsubscribed/repo/lightcraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/limesurvey.html
 https://chopsiiev-web.github.io/unsubscribed/repo/locally-uncensored.html
 https://chopsiiev-web.github.io/unsubscribed/repo/logto.html
@@ -180,6 +187,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/photocraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pi.html
 https://chopsiiev-web.github.io/unsubscribed/repo/plane.html
 https://chopsiiev-web.github.io/unsubscribed/repo/promptfoo.html
+https://chopsiiev-web.github.io/unsubscribed/repo/reactive-resume.html
 https://chopsiiev-web.github.io/unsubscribed/repo/rocket-chat.html
 https://chopsiiev-web.github.io/unsubscribed/repo/rustdesk.html
 https://chopsiiev-web.github.io/unsubscribed/repo/rustrak.html
@@ -240,3 +248,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-23.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-24.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-25.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-26.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-27.html

@@ -1,0 +1,355 @@
+[
+ {
+  "title": "Reactive Resume",
+  "intro": "A free, open-source resume builder for people looking for a job who need to write a resume and a cover letter.",
+  "kind": "cancel",
+  "body": "Resume.io's Quarterly plan renews itself at €49.95 unless you cancel. Reactive Resume makes resumes and cover letters and there's no paid version at all. Someone pushed a commit to it today. You can sign up on their site or put it on your own server. The AI part only works if you connect your own provider, and that provider might charge you for it.",
+  "verdict": "Cancel Resume.io and use the free hosted version, or run your own if you like servers.",
+  "other_side": "Keep paying if you like Resume.io's premium templates and the quarterly bill doesn't bother you.",
+  "facts": {
+   "repo": "reactive-resume/reactive-resume",
+   "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
+   "language": "TypeScript",
+   "stars": 46988,
+   "starsSince": 18,
+   "created": "2020-03-25",
+   "last_commit": "2026-12-27",
+   "license": "MIT",
+   "contributors": 290,
+   "commits": 7485,
+   "days_old": 2468,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 47,
+   "replaces": "Resume.io",
+   "plan": "Quarterly",
+   "price": "€49.95",
+   "per": "month",
+   "price_quote": "Quarterly Unlimited resumes and cover letters All premium templates and colors Unlimited PDF downloads Auto-renews to €49.95 billed every 3 months",
+   "pricing_url": "https://resume.io/pricing",
+   "readme_excerpt": "         Reactive Resume   Reactive Resume is a free and open-source resume builder for writing resumes and cover letters, checking your work, and tracking job applications.      Get Started   ·   Learn More                                               Sponsored by                                                                       --- Create a free account, import an existing resume or start fresh, and see the finished page as you write. Download a PDF, Word, Markdown, or JSON file, or share your resume with a public link. You can also run the whole application on your own infrastructure. You own your data. The codebase is open source under the MIT license, with no tracking, no ads, and no paid tier. Optional AI features use a provider you connect; hosting and provider usage may have their own costs.   ## Build a better resume, together [Join the Reactive Resume community on Discord](https://discord.gg/u9pAd3za9t) to exchange resume feedback, get help using or self-hosting the app, and share ideas with other users and contributors. - **Resume feedback:** post a redacted resume and one specific question, or help someone improve theirs. - **Help:** find troubleshooting discussions and ask questions in dedicated forum threads. - **Contribute:** discuss ideas, translations, and code with the people building Reactive Resume. Feedback comes from fellow community members. Remove contact details and other private information before posting. ## Features **Write, Design, and Check*",
+   "url": "https://github.com/reactive-resume/reactive-resume",
+   "strongest_verdict": "cancel",
+   "stars_today": 18,
+   "stars_average_day": 19,
+   "forks_today": 1,
+   "forks_average_day_before": 4.2,
+   "commits_last_12_weeks": 1092,
+   "commits_last_full_week": 37,
+   "issues_opened_last_days": 29,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "HR & payroll",
+   "audience": "Just me",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    97.8
+   ],
+   [
+    "JavaScript",
+    1.1
+   ],
+   [
+    "CSS",
+    0.4
+   ],
+   [
+    "PLpgSQL",
+    0.2
+   ],
+   [
+    "Ruby",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/reactive-resume__reactive-resume.jpg",
+   "from": "https://raw.githubusercontent.com/reactive-resume/reactive-resume/HEAD/docs/images/getting-started/editor-overview.webp",
+   "w": 1400,
+   "h": 972
+  }
+ },
+ {
+  "title": "Frappe Learning",
+  "intro": "Open source software for people who want to run online courses on their own platform.",
+  "kind": "try",
+  "body": "Teachable's Starter plan is $29 a month, and they want the whole year paid at once. Frappe Learning lets you build courses out of chapters and lessons and add quizzes to them. It's self-hosted, so the server is yours and keeping it running is on you too. It's made by the team behind ERPNext and the last commit was yesterday. Today it got 23 stars. On a normal day it gets about two. If nobody on your side wants to fix a broken server, Teachable still makes sense.",
+  "verdict": "If you can run a server, set it up next to Teachable for a while and move your courses over when it holds up.",
+  "other_side": "Keep paying if you'd rather have someone else run the platform and you only want to teach.",
+  "facts": {
+   "repo": "frappe/lms",
+   "description": "Easy to Use, 100% Open Source Learning Management System",
+   "language": "Python",
+   "stars": 3571,
+   "starsSince": 23,
+   "created": "2021-02-15",
+   "last_commit": "2026-12-26",
+   "license": "AGPL-3.0",
+   "contributors": 112,
+   "commits": 9031,
+   "days_old": 2141,
+   "days_since_commit": 1,
+   "issues_ever": 984,
+   "stars_per_issue": 4,
+   "replaces": "Teachable",
+   "plan": "Starter",
+   "price": "$29",
+   "per": "month",
+   "price_quote": "$39 $29/mo Billed annually Save $120",
+   "billing": "yearly",
+   "pricing_url": "https://teachable.com/pricing",
+   "readme_excerpt": "     Frappe Learning  **Easy to use, open source, Learning Management System**              Website  -  Documentation                      ## Frappe Learning Frappe Learning is an easy-to-use learning system that helps you bring structure to your content. ### Motivation In 2021, we were looking for a Learning Management System to launch Mon.School for FOSS United. We checked out Moodle, but it didn’t feel right. The forms were unnecessarily lengthy and the UI was confusing. It shouldn't be this hard to create a course right? So I started making a learning system for Mon.School which soon became a product in itself. The aim is to have a simple platform that anyone can use to launch a course of their own and make knowledge sharing easier. ### Key Features - **Structured Learning**: Design a course with a 3-level hierarchy, where your courses have chapters and you can group your lessons within these chapters. This ensures that the context of the lesson is set by the chapter. - **Live Classes**: Group learners into batches based on courses and duration. You can then create Zoom live class for these batches right from the app. Learners get to see the list of live classes they have to take as a part of this batch. - **Quizzes and Assignments**: Create quizzes where questions can have single-choice, multiple-choice options, or can be open ended. Instructors can also add assignments which learners can submit as PDF's or Documents. - **Getting Certified**: Once a learner has completed",
+   "url": "https://github.com/frappe/lms",
+   "strongest_verdict": "cancel",
+   "stars_today": 23,
+   "stars_average_day": 2,
+   "forks_today": 1,
+   "forks_average_day_before": 2.2,
+   "commits_last_12_weeks": 1121,
+   "commits_last_full_week": 37,
+   "issues_opened_last_days": 18,
+   "issue_window_days": 30,
+   "owner_public_repos": 221,
+   "owner_stars_all_repos": 122799,
+   "owner_other_top_repos": [
+    [
+     "erpnext",
+     42530
+    ],
+    [
+     "charts",
+     15119
+    ],
+    [
+     "frappe",
+     11307
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Other",
+   "audience": "Company",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    39.0
+   ],
+   [
+    "Vue",
+    35.0
+   ],
+   [
+    "TypeScript",
+    22.3
+   ],
+   [
+    "JavaScript",
+    2.7
+   ],
+   [
+    "HTML",
+    0.6
+   ],
+   [
+    "CSS",
+    0.4
+   ]
+  ],
+  "image": {
+   "src": "img/frappe__lms.jpg",
+   "from": "https://raw.githubusercontent.com/frappe/lms/HEAD/.github/hero.png?v=5",
+   "w": 1400,
+   "h": 913
+  }
+ },
+ {
+  "title": "Dokploy",
+  "intro": "A self-hosted way to deploy apps and databases, for developers who want to host them on their own server.",
+  "kind": "cancel",
+  "body": "Vercel Pro is $20 a month. Dokploy, going by its README, deploys from GitHub or GitLab every time you push, and every pull request gets its own preview deployment. The AI assistant in it works with your own AI provider. The last commit was two days ago. The catch is that you rent the server yourself and you have to keep it running.",
+  "verdict": "Cancel Vercel if you're fine running your own server and looking after it yourself.",
+  "other_side": "Keep paying if you don't want to deal with a server at all.",
+  "facts": {
+   "repo": "Dokploy/dokploy",
+   "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
+   "language": "TypeScript",
+   "stars": 39226,
+   "starsSince": 10,
+   "created": "2024-04-19",
+   "last_commit": "2026-12-25",
+   "license": "NOASSERTION",
+   "contributors": 458,
+   "commits": 8381,
+   "days_old": 982,
+   "days_since_commit": 2,
+   "issues_ever": 1000,
+   "stars_per_issue": 39,
+   "replaces": "Vercel",
+   "plan": "Pro",
+   "price": "$20",
+   "per": "month",
+   "price_quote": "$20 /mo. All the tokens and infrastructure you need to ship your idea to production.",
+   "pricing_url": "https://vercel.com/pricing",
+   "readme_excerpt": "             Join us on Discord for help, feedback, and discussions!            Dokploy is a free, self-hostable Platform as a Service (PaaS) that simplifies the deployment and management of applications, databases, and servers, for your team and for your AI agents. ## ✨ Features Dokploy includes multiple features to make your life easier. - **Applications**: Deploy any type of application (Node.js, PHP, Python, Go, Ruby, etc.) using Nixpacks, Railpack, Heroku or Paketo Buildpacks, a Dockerfile, or as a static site. - **Git & Image Sources**: Deploy from GitHub, GitLab, Bitbucket, Gitea, any Git repository, a Docker image, or a drag-and-drop upload, with automatic deploys on push. - **Preview Deployments**: Get an isolated preview deployment for every GitHub pull request. - **Rollbacks**: Roll back an application to a previous deployment in one click. - **Databases**: Create and manage databases with support for PostgreSQL, MySQL, MariaDB, MongoDB, Redis, and libSQL. - **Backups**: Schedule backups of databases, Docker volumes, and Dokploy itself to S3-compatible destinations, with optional encryption and restore. - **Docker Compose**: Native support for Docker Compose and Docker Swarm stacks to manage complex applications. - **Templates**: Deploy open-source templates (Plausible, Pocketbase, Calcom, etc.) with a single click +700 Templates. - **AI Assistant**: Describe what you want to run and get a ready-to-deploy setup, or let AI analyze your logs, using your own AI provid",
+   "url": "https://github.com/Dokploy/dokploy",
+   "strongest_verdict": "cancel",
+   "stars_today": 10,
+   "stars_average_day": 40,
+   "forks_today": 1,
+   "forks_average_day_before": 5.0,
+   "commits_last_12_weeks": 789,
+   "commits_last_full_week": 67,
+   "issues_opened_last_days": 108,
+   "issue_window_days": 30,
+   "owner_public_repos": 17,
+   "owner_stars_all_repos": 40327,
+   "owner_other_top_repos": [
+    [
+     "mcp",
+     461
+    ],
+    [
+     "templates",
+     242
+    ],
+    [
+     "cli",
+     181
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Hosting & DevOps",
+   "audience": "Small team",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    99.0
+   ],
+   [
+    "PLpgSQL",
+    0.6
+   ],
+   [
+    "CSS",
+    0.2
+   ],
+   [
+    "Go",
+    0.2
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "LightCraft",
+  "intro": "An open-source photo editor and raw developer for photographers who don't want to pay a subscription for their editing software.",
+  "kind": "try",
+  "body": "Lightroom is US$11.99 a month and you have to sign up for a full year. This one runs on your own machine, so you set it up and keep it updated yourself. The README says edits never touch your originals. It's from the people who made photocraft. It's also less than three months old, and if something breaks you're on your own.",
+  "verdict": "Give LightCraft a try next to Lightroom before your yearly plan runs out.",
+  "other_side": "Keep paying if you need a tool that's been around for years and real support behind it.",
+  "facts": {
+   "repo": "storytold/lightcraft",
+   "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
+   "language": "Rust",
+   "stars": 17308,
+   "starsSince": 34,
+   "created": "2026-09-30",
+   "last_commit": "2026-12-27",
+   "license": "Apache-2.0",
+   "contributors": 366,
+   "commits": 12983,
+   "days_old": 88,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 17,
+   "replaces": "Adobe Lightroom",
+   "plan": "Lightroom",
+   "price": "$11.99",
+   "per": "month",
+   "price_quote": "Lightroom US$11.99/mo _Annual, billed monthly_",
+   "billing": "contract",
+   "pricing_url": "https://www.adobe.com/products/photoshop-lightroom/plans.html",
+   "readme_excerpt": "                       LightCraft   Your photos. Your pixels. Your machine.     English  ·  简体中文  ·  繁體中文       Photo library and raw development; an open-source, non-destructive photo library and raw developer, built in pure Rust.   Native on macOS, Windows and Linux. In the browser via WebAssembly. Drivable end to end by AI agents over MCP.                                         LightCraft on getartcraft.com   ·  ArtCraft  ·  All Crafting Apps              Ansel Adams, \"The Tetons and the Snake River\" (1942). Public domain, U.S. National Archives. Developed in LightCraft.     > [!NOTE] > **ArtCraft is a community of artists from all walks of life.** Digital, generative, music, > games &mdash; if you make things, you're one of us. **[Come say hi on Discord](https://discord.gg/artcraft).**    Editing  ·  Color grading  ·  Before &amp; after  ·  Masking  ·  Presets  ·  Library  ·  Agents &amp; MCP  ·  Performance  ·  Status  ·  Quick start  ·  Roadmap  ·  Downloads  ·  Crafting Apps      ## Edit like you mean it LightCraft is a complete darkroom in a single native app. Every adjustment is **non-destructive**, so your originals are never touched. Every slider renders through a **scene-referred, wide-gamut, 32-bit float pipeline**: highlights roll off like film, shadows open up without halos, and colour stays clean from capture to export.       ### ☀️ Light **Exposure, Contrast, Highlights, Shadows, Whites, Blacks**, with edge-aware local tone mapping (a guided filter on log-lu",
+   "url": "https://github.com/storytold/lightcraft",
+   "strongest_verdict": "try",
+   "stars_today": 34,
+   "stars_average_day": 197,
+   "forks_today": 3,
+   "forks_average_day_before": 9.7,
+   "commits_last_12_weeks": 16084,
+   "commits_last_full_week": 2233,
+   "issues_opened_last_days": 140,
+   "issue_window_days": 4,
+   "owner_public_repos": 82,
+   "owner_stars_all_repos": 347962,
+   "owner_other_top_repos": [
+    [
+     "photocraft",
+     86219
+    ],
+    [
+     "craft-anything",
+     56272
+    ],
+    [
+     "artcraft",
+     44376
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Design & images",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    98.2
+   ],
+   [
+    "Python",
+    0.8
+   ],
+   [
+    "WGSL",
+    0.5
+   ],
+   [
+    "Shell",
+    0.3
+   ],
+   [
+    "PowerShell",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/storytold__lightcraft.jpg",
+   "from": "https://raw.githubusercontent.com/storytold/lightcraft/HEAD/docs/images/hero-tetons.jpg",
+   "w": 1400,
+   "h": 875
+  }
+ }
+]
