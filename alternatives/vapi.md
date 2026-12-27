@@ -7,7 +7,7 @@ Vapi costs $29 a month on its own pricing page, read 17 November 2026.
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Vapi](https://vapi.ai/pricing) | $29 a month | — | — | — | — | — | — |
-| [Dograh](https://github.com/dograh-hq/dograh) | No licence fee · needs paid API keys | BSD-2-Clause | Your own server | 6,473 | 85 | 27 December 2026 | Test first |
+| [Dograh](https://github.com/dograh-hq/dograh) | No licence fee | BSD-2-Clause | Your own server | 6,473 | 85 | 27 December 2026 | Test first |
 
 Price from Vapi's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 
@@ -19,7 +19,7 @@ $29 a month for the Core plan, on Vapi's own pricing page, read 17 November 2026
 
 ### Is there a free open-source alternative to Vapi?
 
-Not a clear one. Dograh needs paid API keys to work.
+Yes. Dograh has the BSD-2-Clause licence: no licence fee and no paid API keys.
 
 ### Can I host it myself?
 

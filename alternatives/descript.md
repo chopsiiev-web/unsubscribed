@@ -8,7 +8,7 @@ Descript costs $16 per user a month, billed yearly, read on its pricing page 15 
 |---|---|---|---|--:|--:|---|---|
 | [Descript](https://www.descript.com/pricing) | $16 per user a month, billed yearly | — | — | — | — | — | — |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | No licence fee | Apache-2.0 | Command line, Desktop app | 114,625 | 215 | 27 December 2026 | Test first |
-| [video-use](https://github.com/browser-use/video-use) | No licence fee · needs paid API keys | MIT | Command line | 32,789 | 8 | 8 October 2026 | Not yet |
+| [video-use](https://github.com/browser-use/video-use) | No licence fee · bring your own key or account | MIT | Command line | 32,789 | 8 | 8 October 2026 | Not yet |
 
 Price from Descript's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 

@@ -20,7 +20,7 @@ $20 per user a month, billed yearly, for the Team plan, on Airtable's own pricin
 
 ### Is there a free open-source alternative to Airtable?
 
-Not a clear one. None of the 2 repos we reviewed has both a named licence and no paid API keys. Read each licence first.
+Not a clear one. Each of the 2 repos we reviewed needs your own key or account, or has no standard licence. The table above shows which.
 
 ### Can I host it myself?
 

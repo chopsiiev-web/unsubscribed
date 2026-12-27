@@ -20,7 +20,7 @@ $25 per user a month for the Starter Suite plan, on Salesforce Sales Cloud's own
 
 ### Is there a free open-source alternative to Salesforce Sales Cloud?
 
-Not a clear one. None of the 2 repos we reviewed has both a named licence and no paid API keys. Read each licence first.
+Not a clear one. Each of the 2 repos we reviewed needs your own key or account, or has no standard licence. The table above shows which.
 
 ### Can I host it myself?
 

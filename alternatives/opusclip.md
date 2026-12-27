@@ -7,9 +7,9 @@ OpusClip costs $15 a month on its own pricing page, read 27 December 2026. We've
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [OpusClip](https://www.opus.pro/pricing) | $15 a month | — | — | — | — | — | — |
-| [SupoClip](https://github.com/FujiwaraChoki/supoclip) | No licence fee · needs paid API keys | AGPL-3.0 | Your own server | 4,642 | 9 | 27 December 2026 | Ready to switch |
-| [AutoClip](https://github.com/zhouxiaoka/autoclip) | No licence fee | MIT | Desktop app, Command line | 25,358 | 33 | 27 December 2026 | Test first |
-| [AI YouTube Shorts Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) | No licence fee · needs paid API keys | MIT | Command line | 6,890 | 3 | 18 December 2026 | Test first |
+| [SupoClip](https://github.com/FujiwaraChoki/supoclip) | No licence fee · bring your own key or account | AGPL-3.0 | Your own server | 4,642 | 9 | 27 December 2026 | Ready to switch |
+| [AutoClip](https://github.com/zhouxiaoka/autoclip) | No licence fee · bring your own key or account | MIT | Desktop app, Command line | 25,358 | 33 | 27 December 2026 | Test first |
+| [AI YouTube Shorts Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) | No licence fee · bring your own key or account | MIT | Command line | 6,890 | 3 | 18 December 2026 | Test first |
 
 Price from OpusClip's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 
@@ -21,7 +21,7 @@ $15 a month for the Starter plan, on OpusClip's own pricing page, read 27 Decemb
 
 ### Is there a free open-source alternative to OpusClip?
 
-Yes. AutoClip has the MIT licence: no licence fee and no paid API keys. It's the only one of the 3 we reviewed.
+Not a clear one. Each of the 3 repos we reviewed needs your own key or account, or has no standard licence. The table above shows which.
 
 ### Can I host it myself?
 

@@ -8,7 +8,7 @@ Google Workspace costs €6.80 per user a month, yearly contract, read on its pr
 |---|---|---|---|--:|--:|---|---|
 | [Google Workspace](https://workspace.google.com/pricing) | €6.80 per user a month, yearly contract | — | — | — | — | — | — |
 | [Stalwart](https://github.com/stalwartlabs/stalwart) | Read the licence | None found | Your own server | 17,289 | 59 | 22 December 2026 | Test first |
-| [Mailflare](https://github.com/hieunc229/mailflare) | No licence fee | AGPL-3.0 | Your own server | 9,531 | 67 | 21 December 2026 | Test first |
+| [Mailflare](https://github.com/hieunc229/mailflare) | No licence fee · bring your own key or account | AGPL-3.0 | Your own server | 9,531 | 67 | 21 December 2026 | Test first |
 
 Price from Google Workspace's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 
@@ -20,7 +20,7 @@ Price from Google Workspace's own pricing page. Repo numbers from GitHub, refres
 
 ### Is there a free open-source alternative to Google Workspace?
 
-Yes. Mailflare has the AGPL-3.0 licence: no licence fee and no paid API keys. It's the only one of the 2 we reviewed.
+Not a clear one. Each of the 2 repos we reviewed needs your own key or account, or has no standard licence. The table above shows which.
 
 ### Can I host it myself?
 

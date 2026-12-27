@@ -8,7 +8,7 @@ LangSmith costs $39 per user a month on its own pricing page, read 26 December 2
 |---|---|---|---|--:|--:|---|---|
 | [LangSmith](https://www.langchain.com/pricing) | $39 per user a month | — | — | — | — | — | — |
 | [MLflow](https://github.com/mlflow/mlflow) | No licence fee | Apache-2.0 | Your own server, Command line | 30,575 | 1,323 | 27 December 2026 | Ready to switch |
-| [Promptfoo](https://github.com/promptfoo/promptfoo) | No licence fee · needs paid API keys | MIT | Command line | 28,912 | 470 | 27 December 2026 | Test first |
+| [Promptfoo](https://github.com/promptfoo/promptfoo) | No licence fee · bring your own key or account | MIT | Command line | 28,912 | 470 | 27 December 2026 | Test first |
 | [Future AGI](https://github.com/future-agi/future-agi) | No licence fee | Apache-2.0 | Your own server | 6,724 | 363 | 27 December 2026 | Test first |
 
 Price from LangSmith's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.

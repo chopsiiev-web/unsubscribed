@@ -8,7 +8,7 @@ Snyk costs $25 a month on its own pricing page, read 21 December 2026. We've rev
 |---|---|---|---|--:|--:|---|---|
 | [Snyk](https://snyk.io/plans/) | $25 a month | — | — | — | — | — | — |
 | [Trivy](https://github.com/aquasecurity/trivy) | No licence fee | Apache-2.0 | Command line | 41,422 | 591 | 25 December 2026 | Ready to switch |
-| [OpenHack](https://github.com/openhackai/OpenHack) | No licence fee · needs paid API keys | AGPL-3.0 | Command line, Desktop app | 6,053 | 5 | 27 December 2026 | Test first |
+| [OpenHack](https://github.com/openhackai/OpenHack) | No licence fee · bring your own key or account | AGPL-3.0 | Command line, Desktop app | 6,053 | 5 | 27 December 2026 | Test first |
 
 Price from Snyk's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 

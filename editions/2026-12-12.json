@@ -222,7 +222,7 @@
     "Your own server",
     "Desktop app"
    ],
-   "needs_paid_keys": false
+   "needs_paid_keys": true
   },
   "langs": [
    [
@@ -402,7 +402,7 @@
    "runs": [
     "Command line"
    ],
-   "needs_paid_keys": false
+   "needs_paid_keys": true
   },
   "langs": [
    [

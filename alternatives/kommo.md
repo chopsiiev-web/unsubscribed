@@ -7,8 +7,8 @@ Kommo costs $25 per user a month on its own pricing page, read 24 December 2026.
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Kommo](https://www.kommo.com/pricing/) | $25 per user a month | — | — | — | — | — | — |
-| [wacrm](https://github.com/ArnasDon/wacrm) | No licence fee | MIT | Your own server | 5,232 | 29 | 24 December 2026 | Ready to switch |
-| [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | No licence fee | MIT | Your own server | 5,837 | 366 | 26 December 2026 | Test first |
+| [wacrm](https://github.com/ArnasDon/wacrm) | No licence fee · bring your own key or account | MIT | Your own server | 5,232 | 29 | 24 December 2026 | Ready to switch |
+| [DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | No licence fee · bring your own key or account | MIT | Your own server | 5,837 | 366 | 26 December 2026 | Test first |
 
 Price from Kommo's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 
@@ -20,7 +20,7 @@ $25 per user a month for the Base plan, on Kommo's own pricing page, read 24 Dec
 
 ### Is there a free open-source alternative to Kommo?
 
-Yes. wacrm has the MIT licence: no licence fee and no paid API keys. Both repos we reviewed are free like this.
+Not a clear one. Each of the 2 repos we reviewed needs your own key or account, or has no standard licence. The table above shows which.
 
 ### Can I host it myself?
 

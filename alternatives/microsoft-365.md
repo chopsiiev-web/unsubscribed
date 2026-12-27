@@ -7,7 +7,7 @@ Microsoft 365 costs $9.99 a month on its own pricing page, read 10 December 2026
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Microsoft 365](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products) | $9.99 a month | — | — | — | — | — | — |
-| [GenOffice](https://github.com/genspark-ai/genoffice) | No licence fee · needs paid API keys | Apache-2.0 | Desktop app, Command line | 16,008 | 125 | 27 December 2026 | Test first |
+| [GenOffice](https://github.com/genspark-ai/genoffice) | No licence fee | Apache-2.0 | Desktop app, Command line | 16,008 | 125 | 27 December 2026 | Test first |
 
 Price from Microsoft 365's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 
@@ -19,7 +19,7 @@ $9.99 a month for the Microsoft 365 Personal plan, on Microsoft 365's own pricin
 
 ### Is there a free open-source alternative to Microsoft 365?
 
-Not a clear one. GenOffice needs paid API keys to work.
+Yes. GenOffice has the Apache-2.0 licence: no licence fee and no paid API keys.
 
 ### Can I host it myself?
 

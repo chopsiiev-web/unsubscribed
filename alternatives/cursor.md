@@ -7,7 +7,7 @@ Cursor costs $8 a month on its own pricing page, read 22 December 2026. We've re
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Cursor](https://cursor.com/pricing) | $8 a month | — | — | — | — | — | — |
-| [Cline](https://github.com/cline/cline) | No licence fee | Apache-2.0 | Desktop app, Command line | 72,386 | 357 | 23 December 2026 | Test first |
+| [Cline](https://github.com/cline/cline) | No licence fee · bring your own key or account | Apache-2.0 | Desktop app, Command line | 72,386 | 357 | 23 December 2026 | Test first |
 | [Freebuff](https://github.com/CodebuffAI/freebuff) | No licence fee | Apache-2.0 | Desktop app, Command line | 15,172 | 36 | 27 December 2026 | Test first |
 
 Price from Cursor's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
@@ -20,7 +20,7 @@ $8 a month for the Plus plan, on Cursor's own pricing page, read 22 December 202
 
 ### Is there a free open-source alternative to Cursor?
 
-Yes. Cline has the Apache-2.0 licence: no licence fee and no paid API keys. Both repos we reviewed are free like this.
+Yes. Freebuff has the Apache-2.0 licence: no licence fee and no paid API keys. It's the only one of the 2 we reviewed.
 
 ### Can I host it myself?
 

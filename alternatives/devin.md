@@ -7,8 +7,8 @@ Devin costs $20 a month on its own pricing page, read 25 December 2026. We've re
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Devin](https://devin.ai/pricing) | $20 a month | — | — | — | — | — | — |
-| [Orca](https://github.com/stablyai/orca) | No licence fee | MIT | Desktop app, Mobile app | 215,900 | 1,492 | 27 December 2026 | Ready to switch |
-| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | No licence fee | MIT | Command line | 10,934 | 47 | 21 December 2026 | Test first |
+| [Orca](https://github.com/stablyai/orca) | No licence fee · bring your own key or account | MIT | Desktop app, Mobile app | 215,900 | 1,492 | 27 December 2026 | Ready to switch |
+| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | No licence fee · bring your own key or account | MIT | Command line | 10,934 | 47 | 21 December 2026 | Test first |
 
 Price from Devin's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 
@@ -20,7 +20,7 @@ $20 a month for the Pro plan, on Devin's own pricing page, read 25 December 2026
 
 ### Is there a free open-source alternative to Devin?
 
-Yes. Orca has the MIT licence: no licence fee and no paid API keys. Both repos we reviewed are free like this.
+Not a clear one. Each of the 2 repos we reviewed needs your own key or account, or has no standard licence. The table above shows which.
 
 ### Can I host it myself?
 

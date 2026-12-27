@@ -8,10 +8,10 @@ Claude Code costs $17 a month, billed yearly, read on its pricing page 24 Decemb
 |---|---|---|---|--:|--:|---|---|
 | [Claude Code](https://claude.com/pricing) | $17 a month, billed yearly | — | — | — | — | — | — |
 | [OpenCode](https://github.com/anomalyco/opencode) | No licence fee | MIT | Command line, Desktop app | 236,711 | 1,127 | 27 December 2026 | Test first |
-| [Pi](https://github.com/earendil-works/pi) | No licence fee | MIT | Command line | 129,894 | 325 | 26 December 2026 | Test first |
-| [jcode](https://github.com/1jehuang/jcode) | No licence fee | MIT | Command line | 24,158 | 66 | 27 December 2026 | Test first |
-| [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | Read the licence · needs paid API keys | Custom | Your own server | 20,976 | 96 | 27 December 2026 | Test first |
-| [Mistral Vibe](https://github.com/mistralai/mistral-vibe) | No licence fee | Apache-2.0 | Command line | 5,782 | 15 | 23 December 2026 | Test first |
+| [Pi](https://github.com/earendil-works/pi) | No licence fee · bring your own key or account | MIT | Command line | 129,894 | 325 | 26 December 2026 | Test first |
+| [jcode](https://github.com/1jehuang/jcode) | No licence fee · bring your own key or account | MIT | Command line | 24,158 | 66 | 27 December 2026 | Test first |
+| [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | Read the licence · bring your own key or account | Custom | Your own server | 20,976 | 96 | 27 December 2026 | Test first |
+| [Mistral Vibe](https://github.com/mistralai/mistral-vibe) | No licence fee · bring your own key or account | Apache-2.0 | Command line | 5,782 | 15 | 23 December 2026 | Test first |
 
 Price from Claude Code's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 
@@ -23,7 +23,7 @@ $17 a month, billed yearly, for the Pro plan, on Claude Code's own pricing page,
 
 ### Is there a free open-source alternative to Claude Code?
 
-Yes. OpenCode has the MIT licence: no licence fee and no paid API keys. 4 of the 5 we reviewed are.
+Yes. OpenCode has the MIT licence: no licence fee and no paid API keys. It's the only one of the 5 we reviewed.
 
 ### Can I host it myself?
 

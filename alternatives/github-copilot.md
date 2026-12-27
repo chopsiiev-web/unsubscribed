@@ -7,7 +7,7 @@ GitHub Copilot costs $10 per user a month on its own pricing page, read 19 Decem
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [GitHub Copilot](https://github.com/features/copilot/plans) | $10 per user a month | — | — | — | — | — | — |
-| [Kilo Code](https://github.com/Kilo-Org/kilocode) | No licence fee | MIT | Desktop app, Command line | 28,413 | 1,279 | 27 December 2026 | Ready to switch |
+| [Kilo Code](https://github.com/Kilo-Org/kilocode) | No licence fee · bring your own key or account | MIT | Desktop app, Command line | 28,413 | 1,279 | 27 December 2026 | Ready to switch |
 
 Price from GitHub Copilot's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 
@@ -19,7 +19,7 @@ $10 per user a month for the Pro plan, on GitHub Copilot's own pricing page, rea
 
 ### Is there a free open-source alternative to GitHub Copilot?
 
-Yes. Kilo Code has the MIT licence: no licence fee and no paid API keys.
+Not a clear one. Kilo Code needs your own key or account to work.
 
 ### Can I host it myself?
 

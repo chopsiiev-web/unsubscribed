@@ -7,9 +7,9 @@ CodeRabbit costs $5 a month on its own pricing page, read 23 December 2026. We'v
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [CodeRabbit](https://www.coderabbit.ai/pricing) | $5 a month | — | — | — | — | — | — |
-| [gstack](https://github.com/garrytan/gstack) | No licence fee | MIT | Command line | 145,980 | 18 | 27 December 2026 | Test first |
-| [Open Code Review](https://github.com/alibaba/open-code-review) | No licence fee · needs paid API keys | Apache-2.0 | Command line | 62,050 | 260 | 27 December 2026 | Test first |
-| [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) | No licence fee · needs paid API keys | MIT | Command line | 7,511 | 3 | 22 December 2026 | Not yet |
+| [gstack](https://github.com/garrytan/gstack) | No licence fee · bring your own key or account | MIT | Command line | 145,980 | 18 | 27 December 2026 | Test first |
+| [Open Code Review](https://github.com/alibaba/open-code-review) | No licence fee · bring your own key or account | Apache-2.0 | Command line | 62,050 | 260 | 27 December 2026 | Test first |
+| [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) | No licence fee · bring your own key or account | MIT | Command line | 7,511 | 3 | 22 December 2026 | Not yet |
 
 Price from CodeRabbit's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 
@@ -21,7 +21,7 @@ $5 a month for the Essentials plan, on CodeRabbit's own pricing page, read 23 De
 
 ### Is there a free open-source alternative to CodeRabbit?
 
-Yes. gstack has the MIT licence: no licence fee and no paid API keys. It's the only one of the 3 we reviewed.
+Not a clear one. Each of the 3 repos we reviewed needs your own key or account, or has no standard licence. The table above shows which.
 
 ### Can I host it myself?
 

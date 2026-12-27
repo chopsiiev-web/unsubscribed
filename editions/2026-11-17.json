@@ -83,7 +83,7 @@
  {
   "title": "Dograh",
   "kind": "try",
-  "body": "Vapi's Core plan is $29 a month. Dograh is a voice agent platform you host yourself, and it has a visual workflow builder. The README says it's free to self-host and it starts with one Docker command. You still bring your own keys for the speech and language models, and you pay those providers yourself. If a live call breaks, you're the one fixing it. It has 72 contributors and the last commit was yesterday.",
+  "body": "Vapi's Core plan is $29 a month. Dograh is a voice agent platform you host yourself, and it has a visual workflow builder. The README says it's free to self-host and it starts with one Docker command. It comes with its own speech and language models, and the README says no API keys are needed. If a live call breaks, you're the one fixing it. It has 72 contributors and the last commit was yesterday.",
   "verdict": "Before you move your phone lines off Vapi, put a few real calls through Dograh and see how it does.",
   "other_side": "Keep paying if your agents take customer calls and you don't have time to look after a server.",
   "facts": {
@@ -126,7 +126,7 @@
    "runs": [
     "Your own server"
    ],
-   "needs_paid_keys": true
+   "needs_paid_keys": false
   },
   "langs": [
    [

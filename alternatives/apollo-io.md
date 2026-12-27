@@ -7,8 +7,8 @@ Apollo.io costs $49 per user a month, billed yearly, read on its pricing page 26
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Apollo.io](https://www.apollo.io/pricing) | $49 per user a month, billed yearly | — | — | — | — | — | — |
-| [Sellbird](https://github.com/ethanplusai/sellbird) | No licence fee | AGPL-3.0 | Your own server, Command line | 12,856 | 33 | 25 December 2026 | Test first |
-| [OpenOutreach](https://github.com/eracle/OpenOutreach) | No licence fee · needs paid API keys | Apache-2.0 | Command line, Your own server | 4,141 | 7 | 24 December 2026 | Test first |
+| [Sellbird](https://github.com/ethanplusai/sellbird) | No licence fee · bring your own key or account | AGPL-3.0 | Your own server, Command line | 12,856 | 33 | 25 December 2026 | Test first |
+| [OpenOutreach](https://github.com/eracle/OpenOutreach) | No licence fee · bring your own key or account | Apache-2.0 | Command line, Your own server | 4,141 | 7 | 24 December 2026 | Test first |
 
 Price from Apollo.io's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 
@@ -20,7 +20,7 @@ $49 per user a month, billed yearly, for the Basic plan, on Apollo.io's own pric
 
 ### Is there a free open-source alternative to Apollo.io?
 
-Yes. Sellbird has the AGPL-3.0 licence: no licence fee and no paid API keys. It's the only one of the 2 we reviewed.
+Not a clear one. Each of the 2 repos we reviewed needs your own key or account, or has no standard licence. The table above shows which.
 
 ### Can I host it myself?
 

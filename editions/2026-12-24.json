@@ -46,7 +46,7 @@
    "runs": [
     "Your own server"
    ],
-   "needs_paid_keys": false
+   "needs_paid_keys": true
   },
   "langs": [
    [
