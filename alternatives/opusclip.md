@@ -2,13 +2,14 @@
 
 SupoClip is our top open-source alternative to OpusClip. Verdict: Ready to switch. 4,642 stars, last commit 27 December 2026.
 
-OpusClip costs $15 a month on its own pricing page, read 22 November 2026. We've reviewed 2 repos that replace it.
+OpusClip costs $15 a month on its own pricing page, read 27 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [OpusClip](https://www.opus.pro/pricing) | $15 a month | — | — | — | — | — | — |
 | [SupoClip](https://github.com/FujiwaraChoki/supoclip) | No licence fee · needs paid API keys | AGPL-3.0 | Your own server | 4,642 | 9 | 27 December 2026 | Ready to switch |
 | [AutoClip](https://github.com/zhouxiaoka/autoclip) | No licence fee | MIT | Desktop app, Command line | 25,358 | 33 | 27 December 2026 | Test first |
+| [AI YouTube Shorts Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) | No licence fee · needs paid API keys | MIT | Command line | 6,890 | 3 | 18 December 2026 | Test first |
 
 Price from OpusClip's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
 
@@ -16,11 +17,11 @@ Price from OpusClip's own pricing page. Repo numbers from GitHub, refreshed 27 D
 
 ### How much does OpusClip cost?
 
-$15 a month for the Starter plan, on OpusClip's own pricing page, read 22 November 2026.
+$15 a month for the Starter plan, on OpusClip's own pricing page, read 27 December 2026.
 
 ### Is there a free open-source alternative to OpusClip?
 
-Yes. AutoClip has the MIT licence: no licence fee and no paid API keys. It's the only one of the 2 we reviewed.
+Yes. AutoClip has the MIT licence: no licence fee and no paid API keys. It's the only one of the 3 we reviewed.
 
 ### Can I host it myself?
 
@@ -30,5 +31,6 @@ Yes: SupoClip runs on your own server.
 
 - [SupoClip review](https://chopsiiev-web.github.io/unsubscribed/repo/supoclip.html)
 - [AutoClip review](https://chopsiiev-web.github.io/unsubscribed/repo/autoclip.html)
+- [AI YouTube Shorts Generator review](https://chopsiiev-web.github.io/unsubscribed/repo/ai-youtube-shorts-generator.html)
 
 Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/opusclip.html

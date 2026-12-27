@@ -1,0 +1,34 @@
+# Open-source alternatives to ngrok
+
+Piko is our top open-source alternative to ngrok on GitHub. Verdict: Test first. 2,207 stars, last commit 9 November 2026.
+
+ngrok costs $10 a month on its own pricing page, read 27 December 2026. We've reviewed 2 repos that replace it.
+
+| Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
+|---|---|---|---|--:|--:|---|---|
+| [ngrok](https://ngrok.com/pricing) | $10 a month | — | — | — | — | — | — |
+| [Piko](https://github.com/andydunstall/piko) | No licence fee | MIT | Your own server, Command line | 2,207 | 15 | 9 November 2026 | Test first |
+| [Octelium](https://github.com/octelium/octelium) | No licence fee | AGPL-3.0 | Your own server, Command line | 4,303 | 2 | 27 December 2026 | Not yet |
+
+Price from ngrok's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
+
+## Questions people ask
+
+### How much does ngrok cost?
+
+$10 a month for the Hobbyist plan, on ngrok's own pricing page, read 27 December 2026.
+
+### Is there a free open-source alternative to ngrok?
+
+Yes. Piko has the MIT licence: no licence fee and no paid API keys. Both repos we reviewed are free like this.
+
+### Can I host it myself?
+
+Yes: Piko, Octelium run on your own server.
+
+## Our reviews
+
+- [Piko review](https://chopsiiev-web.github.io/unsubscribed/repo/piko.html)
+- [Octelium review](https://chopsiiev-web.github.io/unsubscribed/repo/octelium.html)
+
+Web page: https://chopsiiev-web.github.io/unsubscribed/alternatives/ngrok.html

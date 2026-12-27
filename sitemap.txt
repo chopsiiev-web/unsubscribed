@@ -53,6 +53,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/midjourney.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/monarch-money.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/multilogin.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/myfitnesspal-premium.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/ngrok.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/notion.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/odoo.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/opusclip.html
@@ -85,6 +86,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/zendesk.html
 https://chopsiiev-web.github.io/unsubscribed/repo/actual.html
 https://chopsiiev-web.github.io/unsubscribed/repo/affine.html
 https://chopsiiev-web.github.io/unsubscribed/repo/agnes-video-generator.html
+https://chopsiiev-web.github.io/unsubscribed/repo/ai-youtube-shorts-generator.html
 https://chopsiiev-web.github.io/unsubscribed/repo/airbyte.html
 https://chopsiiev-web.github.io/unsubscribed/repo/alexandrie.html
 https://chopsiiev-web.github.io/unsubscribed/repo/anarlog.html
@@ -166,6 +168,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/monty.html
 https://chopsiiev-web.github.io/unsubscribed/repo/n8n.html
 https://chopsiiev-web.github.io/unsubscribed/repo/nhost.html
 https://chopsiiev-web.github.io/unsubscribed/repo/nocodb.html
+https://chopsiiev-web.github.io/unsubscribed/repo/octelium.html
 https://chopsiiev-web.github.io/unsubscribed/repo/odoo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/omnivoice.html
 https://chopsiiev-web.github.io/unsubscribed/repo/op-studio.html
@@ -177,6 +180,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/openhack.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openidea.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openobserve.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openoutreach.html
+https://chopsiiev-web.github.io/unsubscribed/repo/openpencil.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openproject.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opensign.html
 https://chopsiiev-web.github.io/unsubscribed/repo/orca.html
@@ -185,6 +189,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/pascal-editor.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pdfcraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/photocraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pi.html
+https://chopsiiev-web.github.io/unsubscribed/repo/piko.html
 https://chopsiiev-web.github.io/unsubscribed/repo/plane.html
 https://chopsiiev-web.github.io/unsubscribed/repo/promptfoo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/reactive-resume.html
