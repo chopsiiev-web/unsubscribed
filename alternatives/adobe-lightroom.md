@@ -1,15 +1,15 @@
 # Open-source alternatives to Adobe Lightroom
 
-LightCraft is our top open-source alternative to Adobe Lightroom on GitHub. Verdict: Test first. 17,308 stars, last commit 27 December 2026.
+LightCraft is our top open-source alternative to Adobe Lightroom on GitHub. Verdict: Test first. 17,367 stars, last commit 28 December 2026.
 
 Adobe Lightroom costs $11.99 a month, yearly contract, read on its pricing page 27 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Adobe Lightroom](https://www.adobe.com/products/photoshop-lightroom/plans.html) | $11.99 a month, yearly contract | — | — | — | — | — | — |
-| [LightCraft](https://github.com/storytold/lightcraft) | No licence fee | Apache-2.0 | Desktop app | 17,308 | 366 | 27 December 2026 | Test first |
+| [LightCraft](https://github.com/storytold/lightcraft) | No licence fee | Apache-2.0 | Desktop app | 17,367 | 368 | 28 December 2026 | Test first |
 
-Price from Adobe Lightroom's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
+Price from Adobe Lightroom's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
 
 ## Questions people ask
 

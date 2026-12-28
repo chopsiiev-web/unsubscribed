@@ -8,9 +8,9 @@ ngrok costs $10 a month on its own pricing page, read 27 December 2026. We've re
 |---|---|---|---|--:|--:|---|---|
 | [ngrok](https://ngrok.com/pricing) | $10 a month | — | — | — | — | — | — |
 | [Piko](https://github.com/andydunstall/piko) | No licence fee | MIT | Your own server, Command line | 2,207 | 15 | 9 November 2026 | Test first |
-| [Octelium](https://github.com/octelium/octelium) | No licence fee | AGPL-3.0 | Your own server, Command line | 4,303 | 2 | 27 December 2026 | Not yet |
+| [Octelium](https://github.com/octelium/octelium) | No licence fee | AGPL-3.0 | Your own server, Command line | 4,304 | 2 | 28 December 2026 | Not yet |
 
-Price from ngrok's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
+Price from ngrok's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
 
 ## Questions people ask
 

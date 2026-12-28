@@ -1,22 +1,22 @@
 # Open-source alternatives to Superhuman
 
-Inbox Zero is our top open-source alternative to Superhuman on GitHub. Verdict: Test first. 13,455 stars, last commit 26 December 2026.
+Inbox Zero is our top open-source alternative to Superhuman on GitHub. Verdict: Test first. 13,467 stars, last commit 27 December 2026.
 
-Superhuman costs $12 per user a month, billed yearly, read on its pricing page 10 December 2026. We've reviewed 2 repos that replace it.
+Superhuman costs $25 per user a month, billed yearly, read on its pricing page 28 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Superhuman](https://superhuman.com/plans) | $12 per user a month, billed yearly | — | — | — | — | — | — |
-| [Inbox Zero](https://github.com/elie222/inbox-zero) | Read the licence | Custom | Your own server | 13,455 | 100 | 26 December 2026 | Test first |
-| [Flectar Mail](https://github.com/flectar/mail) | No licence fee | AGPL-3.0 | Desktop app | 5,604 | 70 | 27 December 2026 | Test first |
+| [Superhuman](https://superhuman.com/pricing) | $25 per user a month, billed yearly | — | — | — | — | — | — |
+| [Inbox Zero](https://github.com/elie222/inbox-zero) | Read the licence | Custom | Your own server | 13,467 | 100 | 27 December 2026 | Test first |
+| [Flectar Mail](https://github.com/flectar/mail) | No licence fee | AGPL-3.0 | Desktop app | 5,728 | 73 | 28 December 2026 | Test first |
 
-Price from Superhuman's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
+Price from Superhuman's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
 
 ## Questions people ask
 
 ### How much does Superhuman cost?
 
-$12 per user a month, billed yearly, for the Pro plan, on Superhuman's own pricing page, read 10 December 2026.
+$25 per user a month, billed yearly, for the Starter plan, on Superhuman's own pricing page, read 28 December 2026.
 
 ### Is there a free open-source alternative to Superhuman?
 

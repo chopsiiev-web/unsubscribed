@@ -31,6 +31,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/doppler.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/e2b.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/elevenlabs.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/evernote.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/feedly-pro.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/figma.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/firebase.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/firecrawl-cloud.html
@@ -48,6 +49,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/langsmith.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/linear.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/loom.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/maltego.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/mathpix-snip.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/microsoft-365.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/midjourney.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/monarch-money.html
@@ -57,6 +59,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/ngrok.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/notion.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/odoo.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/opusclip.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/otter-ai.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/portainer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/postman.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/quickbooks.html
@@ -137,6 +140,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/harbor.html
 https://chopsiiev-web.github.io/unsubscribed/repo/harper.html
 https://chopsiiev-web.github.io/unsubscribed/repo/hex.html
 https://chopsiiev-web.github.io/unsubscribed/repo/hoppscotch.html
+https://chopsiiev-web.github.io/unsubscribed/repo/horizon.html
 https://chopsiiev-web.github.io/unsubscribed/repo/hyperframes.html
 https://chopsiiev-web.github.io/unsubscribed/repo/immich.html
 https://chopsiiev-web.github.io/unsubscribed/repo/inbox-zero.html
@@ -160,6 +164,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/loki.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mailflare.html
 https://chopsiiev-web.github.io/unsubscribed/repo/meshcentral.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mimik.html
+https://chopsiiev-web.github.io/unsubscribed/repo/mineru.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mini-swe-agent.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mistral-vibe.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mitmproxy.html
@@ -218,6 +223,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/voicestudio.html
 https://chopsiiev-web.github.io/unsubscribed/repo/voxcpm.html
 https://chopsiiev-web.github.io/unsubscribed/repo/wacrm.html
 https://chopsiiev-web.github.io/unsubscribed/repo/wealthfolio.html
+https://chopsiiev-web.github.io/unsubscribed/repo/whisper.html
 https://chopsiiev-web.github.io/unsubscribed/repo/wigolo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/zulip.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-16.html
@@ -254,3 +260,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-24.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-25.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-26.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-27.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-28.html

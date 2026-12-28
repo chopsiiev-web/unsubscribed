@@ -1,15 +1,15 @@
 # Open-source alternatives to HTTP Toolkit Pro
 
-mitmproxy is our top open-source alternative to HTTP Toolkit Pro on GitHub. Verdict: Ready to switch. 48,126 stars, last commit 26 December 2026.
+mitmproxy is our top open-source alternative to HTTP Toolkit Pro on GitHub. Verdict: Ready to switch. 48,155 stars, last commit 28 December 2026.
 
 HTTP Toolkit Pro costs €8 a month on its own pricing page, read 26 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [HTTP Toolkit Pro](https://httptoolkit.com/pricing/) | €8 a month | — | — | — | — | — | — |
-| [mitmproxy](https://github.com/mitmproxy/mitmproxy) | No licence fee | MIT | Command line, Desktop app | 48,126 | 650 | 26 December 2026 | Ready to switch |
+| [mitmproxy](https://github.com/mitmproxy/mitmproxy) | No licence fee | MIT | Command line, Desktop app | 48,155 | 652 | 28 December 2026 | Ready to switch |
 
-Price from HTTP Toolkit Pro's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
+Price from HTTP Toolkit Pro's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
 
 ## Questions people ask
 

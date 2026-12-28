@@ -1,18 +1,18 @@
 # Open-source alternatives to ElevenLabs
 
-VoiceStudio is our top open-source alternative to ElevenLabs. Verdict: Ready to switch. 136,244 stars, last commit 27 December 2026.
+VoiceStudio is our top open-source alternative to ElevenLabs. Verdict: Ready to switch. 136,781 stars, last commit 28 December 2026.
 
 ElevenLabs costs $6 a month on its own pricing page, read 24 December 2026. We've reviewed 4 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [ElevenLabs](https://elevenlabs.io/pricing) | $6 a month | — | — | — | — | — | — |
-| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | No licence fee | AGPL-3.0 | Desktop app, Your own server | 136,244 | 198 | 27 December 2026 | Ready to switch |
-| [Voicebox](https://github.com/jamiepine/voicebox) | No licence fee | MIT | Desktop app, Your own server | 63,830 | 128 | 16 December 2026 | Ready to switch |
-| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | No licence fee | Apache-2.0 | Command line, Your own server | 44,724 | 31 | 9 November 2026 | Test first |
-| [OmniVoice](https://github.com/k2-fsa/OmniVoice) | No licence fee | Apache-2.0 | Command line, Your own server | 18,840 | 22 | 21 December 2026 | Test first |
+| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | No licence fee | AGPL-3.0 | Desktop app, Your own server | 136,781 | 199 | 28 December 2026 | Ready to switch |
+| [Voicebox](https://github.com/jamiepine/voicebox) | No licence fee | MIT | Desktop app, Your own server | 63,928 | 128 | 16 December 2026 | Ready to switch |
+| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | No licence fee | Apache-2.0 | Command line, Your own server | 44,979 | 31 | 9 November 2026 | Test first |
+| [OmniVoice](https://github.com/k2-fsa/OmniVoice) | No licence fee | Apache-2.0 | Command line, Your own server | 18,867 | 22 | 21 December 2026 | Test first |
 
-Price from ElevenLabs's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
+Price from ElevenLabs's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
 
 ## Questions people ask
 

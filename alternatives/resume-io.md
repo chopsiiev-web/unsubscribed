@@ -1,15 +1,15 @@
 # Open-source alternatives to Resume.io
 
-Reactive Resume is our top open-source alternative to Resume.io on GitHub. Verdict: Ready to switch. 46,988 stars, last commit 27 December 2026.
+Reactive Resume is our top open-source alternative to Resume.io on GitHub. Verdict: Ready to switch. 47,010 stars, last commit 27 December 2026.
 
 Resume.io costs €49.95 a month on its own pricing page, read 27 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Resume.io](https://resume.io/pricing) | €49.95 a month | — | — | — | — | — | — |
-| [Reactive Resume](https://github.com/reactive-resume/reactive-resume) | No licence fee | MIT | Your own server | 46,988 | 290 | 27 December 2026 | Ready to switch |
+| [Reactive Resume](https://github.com/reactive-resume/reactive-resume) | No licence fee | MIT | Your own server | 47,010 | 291 | 27 December 2026 | Ready to switch |
 
-Price from Resume.io's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
+Price from Resume.io's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
 
 ## Questions people ask
 

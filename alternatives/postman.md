@@ -1,15 +1,15 @@
 # Open-source alternatives to Postman
 
-Hoppscotch is our top open-source alternative to Postman. Verdict: Ready to switch. 81,221 stars, last commit 14 December 2026.
+Hoppscotch is our top open-source alternative to Postman. Verdict: Ready to switch. 81,232 stars, last commit 28 December 2026.
 
 Postman costs $9 a month, billed yearly, read on its pricing page 20 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Postman](https://www.postman.com/pricing/) | $9 a month, billed yearly | — | — | — | — | — | — |
-| [Hoppscotch](https://github.com/hoppscotch/hoppscotch) | No licence fee | MIT | Desktop app, Your own server | 81,221 | 357 | 14 December 2026 | Ready to switch |
+| [Hoppscotch](https://github.com/hoppscotch/hoppscotch) | No licence fee | MIT | Desktop app, Your own server | 81,232 | 357 | 28 December 2026 | Ready to switch |
 
-Price from Postman's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
+Price from Postman's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
 
 ## Questions people ask
 

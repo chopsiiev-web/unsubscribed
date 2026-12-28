@@ -1,16 +1,16 @@
 # Open-source alternatives to Runway
 
-FreeVideo is our top open-source alternative to Runway on GitHub. Verdict: Test first. 6,707 stars, last commit 26 December 2026.
+FreeVideo is our top open-source alternative to Runway on GitHub. Verdict: Test first. 6,731 stars, last commit 28 December 2026.
 
 Runway costs $12 a month, billed yearly, read on its pricing page 23 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Runway](https://runwayml.com/pricing) | $12 a month, billed yearly | — | — | — | — | — | — |
-| [FreeVideo](https://github.com/FlashML-org/FreeVideo) | No licence fee | Apache-2.0 | Desktop app | 6,707 | 3 | 26 December 2026 | Test first |
-| [Agnes Video Generator](https://github.com/lcy362/agnes-video-generator) | No licence fee | MIT | Your own server, Command line | 1,443 | 5 | 26 December 2026 | Test first |
+| [FreeVideo](https://github.com/FlashML-org/FreeVideo) | No licence fee | Apache-2.0 | Desktop app | 6,731 | 3 | 28 December 2026 | Test first |
+| [Agnes Video Generator](https://github.com/lcy362/agnes-video-generator) | No licence fee | MIT | Your own server, Command line | 1,470 | 5 | 28 December 2026 | Test first |
 
-Price from Runway's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
+Price from Runway's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
 
 ## Questions people ask
 

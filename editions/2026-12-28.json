@@ -1,0 +1,319 @@
+[
+ {
+  "title": "Flectar Mail",
+  "intro": "Email and calendar in one native app, and it opens fast.",
+  "kind": "try",
+  "body": "Superhuman Starter is $25 per member a month, and they bill the whole year up front. Flectar Mail is an open source native app for email and calendar, and it's quick to use. There's no installer that updates itself, so you set it up and keep it current yourself. The README still calls the downloads beta, and there's nobody to write to when something breaks. 73 people have contributed so far. It got 120 stars today, which is more than twice what it usually gets.",
+  "verdict": "If your yearly Superhuman renewal is coming up, try Flectar Mail next to it first.",
+  "other_side": "Keep paying if you need a finished app and someone to call when it breaks.",
+  "facts": {
+   "repo": "flectar/mail",
+   "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+   "language": "Rust",
+   "stars": 5728,
+   "starsSince": 120,
+   "created": "2026-09-03",
+   "last_commit": "2026-12-28",
+   "license": "AGPL-3.0",
+   "contributors": 73,
+   "commits": 6944,
+   "days_old": 116,
+   "days_since_commit": 0,
+   "issues_ever": 771,
+   "stars_per_issue": 7,
+   "replaces": "Superhuman",
+   "plan": "Starter",
+   "price": "$25",
+   "per": "user per month",
+   "price_quote": "$25 per member / month, billed annually",
+   "billing": "yearly",
+   "pricing_url": "https://superhuman.com/pricing",
+   "readme_excerpt": "      Flectar Mail      English  ·  Español  ·  Deutsch  ·  Français  ·  Português (Brasil)  ·  Русский  ·  हिन्दी  ·  العربية  ·  简体中文       Email, made fast again   Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.       Website  ·  Download  ·  Report an issue  ·  Contribute                                                  Flectar Mail is a lightweight, native home for your email, calendars, and contacts. It is engineered to open instantly, stay responsive, and use a fraction of the memory of a typical web-based mail client. ## 🎨 Looks Flectar Mail has a look of its own, the one above and in the other pictures on this page. On Omarchy it can follow the system's theme, from **Look** in its [appearance settings](docs/features.md#appearance). From 0.1.0-beta.2 on, the downloads for Windows, macOS, iOS and Android also carry the look of their own system, in the design of Windows 11, of Apple's systems or of Android, each with that system's font, icons and window. **Look** chooses it there too, and Flectar Mail's own look stays the default. A build from source has one look, set by a [build option](docs/design-system.md#looks).        Windows-style   Material-style, on a tablet                                                   Apple-style   Omarchy                                                   Flectar Mail's own, on a phone   Material-style, on a phone   Apple-style, on a phone           ",
+   "url": "https://github.com/flectar/mail",
+   "strongest_verdict": "try",
+   "stars_today": 120,
+   "stars_average_day": 49,
+   "forks_today": 5,
+   "forks_average_day_before": 10.6,
+   "commits_last_12_weeks": 4258,
+   "commits_last_full_week": 1624,
+   "issues_opened_last_days": 238,
+   "issue_window_days": 6,
+   "price_team_of_10": 250.0
+  },
+  "tags": {
+   "domain": "Email & calendar",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    82.8
+   ],
+   [
+    "Slint",
+    12.5
+   ],
+   [
+    "Python",
+    2.5
+   ],
+   [
+    "Shell",
+    0.8
+   ],
+   [
+    "Java",
+    0.5
+   ],
+   [
+    "ArkTS",
+    0.3
+   ]
+  ],
+  "image": {
+   "src": "img/flectar__mail.jpg",
+   "from": "https://raw.githubusercontent.com/flectar/mail/HEAD/resources/screenshots/desktop-light.png",
+   "w": 1400,
+   "h": 848
+  }
+ },
+ {
+  "title": "Horizon",
+  "intro": "A self-hosted AI news tool that sends you a daily briefing, for people who follow too many feeds.",
+  "kind": "try",
+  "body": "Feedly Pro+ is €8 a month, and you have to pay for the whole year up front.\n\nHorizon does a similar job and you host it yourself. The README says it filters what comes in from your sources and takes out the duplicates.\n\nIt got 1,579 stars today, which is a lot more than it usually gets. Somebody pushed a commit today as well.",
+  "verdict": "If the yearly Feedly renewal is coming up, run Horizon next to it first.",
+  "other_side": "Keep paying if you don't want to run your own server just to read the news.",
+  "facts": {
+   "repo": "Thysrael/Horizon",
+   "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+   "language": "Python",
+   "stars": 21871,
+   "starsSince": 1579,
+   "created": "2026-02-20",
+   "last_commit": "2026-12-28",
+   "license": "MIT",
+   "contributors": 95,
+   "commits": 593,
+   "days_old": 311,
+   "days_since_commit": 0,
+   "issues_ever": 105,
+   "stars_per_issue": 208,
+   "replaces": "Feedly Pro+",
+   "plan": "Pro+",
+   "price": "€8",
+   "per": "month",
+   "price_quote": "€ 8 81 € 12 7 per month billed annually",
+   "billing": "yearly",
+   "pricing_url": "https://feedly.com/i/pro",
+   "readme_excerpt": "   🌅 Horizon    Enjoy the News itself. Leave others to Horizon                [ ](https://github.com/Thysrael/Horizon/releases/latest) [ ](LICENSE) [ ](https://github.com/astral-sh/uv) [ ](https://www.horizon1123.top/) [ ](https://thysrael.github.io/Horizon/) [ ](https://github.com/Thysrael/Horizon/commits/main) [ ](https://github.com/Thysrael/Horizon/pulls)                   📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达 [📖 Live Demo](https://thysrael.github.io/Horizon/) · [✨ What's New](#whats-new) · [📋 Configuration Guide](https://thysrael.github.io/Horizon/configuration) · [💬 QQ Groups](#community) **English** · [简体中文](docs/i18n/README.zh.md) · [日本語](docs/i18n/README.ja.md) · [Français](docs/i18n/README.fr.md)   ## Screenshots         Ranked Daily Briefing           Context, Summary & Discussion               More Screenshots             Terminal Output           Feishu Notification               Email Delivery           WeChat Delivery             ## What's New   - **[v2.1.0: Bluesky, GitHub Trending & WeCom Delivery](https://github.com/Thysrael/Horizon/releases/tag/v2.1.0)** - **[v2.0.0: Custom Profiles](https://github.com/Thysrael/Horizon/releases/tag/v2.0.0)**   [All releases →](https://github.com/Thysrael/Horizon/releases) · [Changelog](CHANGELOG.md) ## Why Horizon? Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then bri",
+   "url": "https://github.com/Thysrael/Horizon",
+   "strongest_verdict": "cancel",
+   "stars_today": 1579,
+   "stars_average_day": 70,
+   "forks_today": 73,
+   "forks_average_day_before": 21.8,
+   "commits_last_12_weeks": 223,
+   "commits_last_full_week": 94,
+   "issues_opened_last_days": 33,
+   "issue_window_days": 30,
+   "owner_public_repos": 36,
+   "owner_stars_all_repos": 22683,
+   "owner_other_top_repos": [
+    [
+     "Ficus",
+     381
+    ],
+    [
+     "awsome-system-resource",
+     116
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Just me",
+   "runs": [
+    "Command line",
+    "Your own server"
+   ],
+   "needs_paid_keys": true
+  },
+  "langs": [
+   [
+    "Python",
+    99.7
+   ],
+   [
+    "Shell",
+    0.2
+   ]
+  ],
+  "image": {
+   "src": "img/thysrael__horizon.jpg",
+   "from": "https://raw.githubusercontent.com/Thysrael/Horizon/HEAD/docs/assets/overview_en.png",
+   "w": 1400,
+   "h": 1396
+  }
+ },
+ {
+  "title": "MinerU",
+  "intro": "Open-source converter that takes PDFs and Office files and gives you Markdown or JSON you can pass straight to an AI model.",
+  "kind": "try",
+  "body": "Mathpix Snip Pro starts at $4.99 a month. MinerU reads PDFs and Office files and turns them into Markdown or JSON, and it keeps the tables and formulas. It's self-hosted, so it runs on your own machine and somebody has to keep it updated. It got 963 stars today. A normal day is about 85. If nobody on your side wants to maintain anything, Snip is still the easier choice.",
+  "verdict": "If you convert whole documents and don't mind running Python, try MinerU next to Snip.",
+  "other_side": "Keep paying if you just want it to work and don't want to install or maintain anything yourself.",
+  "facts": {
+   "repo": "opendatalab/MinerU",
+   "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "language": "Python",
+   "stars": 87660,
+   "starsSince": 963,
+   "created": "2024-02-29",
+   "last_commit": "2026-12-28",
+   "license": "NOASSERTION",
+   "contributors": 119,
+   "commits": 7504,
+   "days_old": 1033,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 88,
+   "replaces": "Mathpix Snip",
+   "plan": "Snip Pro",
+   "price": "$4.99",
+   "per": "month",
+   "price_quote": "Free Pro from $4.99/mo",
+   "pricing_url": "https://mathpix.com/pricing",
+   "readme_excerpt": "--- name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. ---               Make complex documents AI-ready      English  ·  简体中文  &nbsp;&nbsp;|&nbsp;&nbsp;  Docs  ·  Quick Start                                                          &nbsp;&nbsp;              Papers  &nbsp;  MinerU  ·  MinerU&nbsp;2.5  ·  MinerU&nbsp;2.5&nbsp;Pro  &nbsp;&nbsp;|&nbsp;&nbsp;  Community  &nbsp;  Discord  ·  WeChat        # Overview   Turn complex PDFs, images, and office documents into **AI-ready Markdown and structured data**. [Try the web demo](https://opendatalab.github.io/MinerU/demo/) or [run MinerU locally](https://opendatalab.github.io/MinerU/quick_start/). ## MinerU 4.5 - **Broader real-world coverage with stable accuracy**: Supports ultra-tall, ultra-wide, and foldout documents, and automatically rectifies skew and perspective distortion in scans and photos. Standard scores 95.71 on OmniDocBench 1.6 while holding 95.07 on Real5-OmniDocBench (-0.64 pts / -0.67%) and 91.85 on Wild-OmniDocBench (-4.03%), surpassing recent SOTA model PaddleOCR-VL-1.8 on both real-world benchmarks (Real5 94.67, Wild 91.18). - **Basic surpasses MinerU 2.5 with half the model size and 2–3× GPU speedup**: Basic reaches 93.07 on OmniDocBench 1.6 with much stronger table parsing, w",
+   "url": "https://github.com/opendatalab/MinerU",
+   "strongest_verdict": "cancel",
+   "stars_today": 963,
+   "stars_average_day": 85,
+   "forks_today": 27,
+   "forks_average_day_before": 6.1,
+   "commits_last_12_weeks": 470,
+   "commits_last_full_week": 83,
+   "issues_opened_last_days": 46,
+   "issue_window_days": 30,
+   "owner_public_repos": 68,
+   "owner_stars_all_repos": 112959,
+   "owner_other_top_repos": [
+    [
+     "PDF-Extract-Kit",
+     10088
+    ],
+    [
+     "DocLayout-YOLO",
+     2338
+    ],
+    [
+     "OmniDocBench",
+     2234
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Docs & office",
+   "audience": "Just me",
+   "runs": [
+    "Command line",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    98.0
+   ],
+   [
+    "JavaScript",
+    1.7
+   ],
+   [
+    "Dockerfile",
+    0.2
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Whisper",
+  "intro": "Open speech recognition model from OpenAI that turns audio into text, for developers who can run Python.",
+  "kind": "keep",
+  "body": "Otter Pro Annual costs $6.67 a month, and you have to pay for the whole year upfront. Whisper does speech recognition in many languages, and the README says it can translate speech too. You set it up yourself with Python and PyTorch, and when it breaks nobody answers. It got 204 stars today, a lot more than on a normal day. The last commit was 119 days ago.",
+  "verdict": "Keep Otter for now. Whisper has gone quiet, and for most people who pay for Otter it's too much setup.",
+  "other_side": "Switch if you're fine running Python and the transcripts are all you need.",
+  "facts": {
+   "repo": "openai/whisper",
+   "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+   "language": "Python",
+   "stars": 116562,
+   "starsSince": 204,
+   "created": "2022-09-16",
+   "last_commit": "2026-08-31",
+   "license": "MIT",
+   "contributors": 84,
+   "commits": 171,
+   "days_old": 1564,
+   "days_since_commit": 119,
+   "issues_ever": 4,
+   "stars_per_issue": 29140,
+   "replaces": "Otter.ai",
+   "plan": "Otter Pro Annual",
+   "price": "$6.67",
+   "per": "month",
+   "price_quote": "Otter Pro Annual: $6.67 USD per month (billed $79.99 annually)",
+   "billing": "yearly",
+   "pricing_url": "https://otter.ai/pricing",
+   "readme_excerpt": "# Whisper [[Blog]](https://openai.com/blog/whisper) [[Paper]](https://arxiv.org/abs/2212.04356) [[Model card]](https://github.com/openai/whisper/blob/main/model-card.md) [[Colab example]](https://colab.research.google.com/github/openai/whisper/blob/master/notebooks/LibriSpeech.ipynb) Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification. ## Approach   A Transformer sequence-to-sequence model is trained on various speech processing tasks, including multilingual speech recognition, speech translation, spoken language identification, and voice activity detection. These tasks are jointly represented as a sequence of tokens to be predicted by the decoder, allowing a single model to replace many stages of a traditional speech-processing pipeline. The multitask training format uses a set of special tokens that serve as task specifiers or classification targets. ## Setup We used Python 3.9.9 and [PyTorch](https://pytorch.org/) 1.10.1 to train and test our models, but the codebase is expected to be compatible with Python 3.8-3.11 and recent PyTorch versions. The codebase also depends on a few Python packages, most notably [OpenAI's tiktoken](https://github.com/openai/tiktoken) for their fast tokenizer implementation. You can download and install (or update to) the latest release of Whisper with the followi",
+   "url": "https://github.com/openai/whisper",
+   "strongest_verdict": "keep",
+   "stars_today": 204,
+   "stars_average_day": 75,
+   "forks_today": 25,
+   "forks_average_day_before": 14.7,
+   "commits_last_12_weeks": 0,
+   "commits_last_full_week": 0,
+   "issues_opened_last_days": 0,
+   "issue_window_days": 30,
+   "owner_public_repos": 251,
+   "owner_stars_all_repos": 1041010,
+   "owner_other_top_repos": [
+    [
+     "codex",
+     140362
+    ],
+    [
+     "openai-cookbook",
+     78793
+    ],
+    [
+     "gym",
+     37232
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Voice & speech",
+   "audience": "Just me",
+   "runs": [
+    "Command line",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    100.0
+   ]
+  ],
+  "image": null
+ }
+]

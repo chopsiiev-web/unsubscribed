@@ -1,16 +1,16 @@
 # Open-source alternatives to Airtable
 
-NocoDB is our top open-source alternative to Airtable on GitHub. Verdict: Ready to switch. 65,854 stars, last commit 26 December 2026.
+NocoDB is our top open-source alternative to Airtable on GitHub. Verdict: Ready to switch. 65,863 stars, last commit 28 December 2026.
 
 Airtable costs $20 per user a month, billed yearly, read on its pricing page 23 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Airtable](https://airtable.com/pricing) | $20 per user a month, billed yearly | — | — | — | — | — | — |
-| [NocoDB](https://github.com/nocodb/nocodb) | Read the licence | Custom | Your own server | 65,854 | 370 | 26 December 2026 | Ready to switch |
-| [Baserow](https://github.com/baserow/baserow) | Read the licence | Custom | Your own server | 6,607 | 80 | 24 December 2026 | Ready to switch |
+| [NocoDB](https://github.com/nocodb/nocodb) | Read the licence | Custom | Your own server | 65,863 | 370 | 28 December 2026 | Ready to switch |
+| [Baserow](https://github.com/baserow/baserow) | Read the licence | Custom | Your own server | 6,615 | 80 | 28 December 2026 | Ready to switch |
 
-Price from Airtable's own pricing page. Repo numbers from GitHub, refreshed 27 December 2026.
+Price from Airtable's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
 
 ## Questions people ask
 
