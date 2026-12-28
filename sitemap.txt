@@ -105,6 +105,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/cap.html
 https://chopsiiev-web.github.io/unsubscribed/repo/chatwoot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/claude-code-security-review.html
 https://chopsiiev-web.github.io/unsubscribed/repo/cline.html
+https://chopsiiev-web.github.io/unsubscribed/repo/compositor.html
 https://chopsiiev-web.github.io/unsubscribed/repo/crossdesk.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dataease.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dbdelve.html
@@ -189,6 +190,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/openobserve.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openoutreach.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openpencil.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openproject.html
+https://chopsiiev-web.github.io/unsubscribed/repo/openshot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opensign.html
 https://chopsiiev-web.github.io/unsubscribed/repo/orca.html
 https://chopsiiev-web.github.io/unsubscribed/repo/paca.html
@@ -206,6 +208,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/rustrak.html
 https://chopsiiev-web.github.io/unsubscribed/repo/sayit.html
 https://chopsiiev-web.github.io/unsubscribed/repo/screendrop.html
 https://chopsiiev-web.github.io/unsubscribed/repo/sellbird.html
+https://chopsiiev-web.github.io/unsubscribed/repo/shotcut.html
 https://chopsiiev-web.github.io/unsubscribed/repo/signudoc.html
 https://chopsiiev-web.github.io/unsubscribed/repo/sparkyfitness.html
 https://chopsiiev-web.github.io/unsubscribed/repo/stalwart.html
