@@ -64,6 +64,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/portainer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/postman.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/quickbooks.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/resume-io.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/retool.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/runway.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/salesforce.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/scribe.html
@@ -105,6 +106,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/chatwoot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/claude-code-security-review.html
 https://chopsiiev-web.github.io/unsubscribed/repo/cline.html
 https://chopsiiev-web.github.io/unsubscribed/repo/crossdesk.html
+https://chopsiiev-web.github.io/unsubscribed/repo/dataease.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dbdelve.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dbx.html
 https://chopsiiev-web.github.io/unsubscribed/repo/degenview.html
@@ -225,6 +227,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/wacrm.html
 https://chopsiiev-web.github.io/unsubscribed/repo/wealthfolio.html
 https://chopsiiev-web.github.io/unsubscribed/repo/whisper.html
 https://chopsiiev-web.github.io/unsubscribed/repo/wigolo.html
+https://chopsiiev-web.github.io/unsubscribed/repo/windmill.html
 https://chopsiiev-web.github.io/unsubscribed/repo/zulip.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-16.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-11-17.html
