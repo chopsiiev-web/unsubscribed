@@ -164,6 +164,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/limesurvey.html
 https://chopsiiev-web.github.io/unsubscribed/repo/locally-uncensored.html
 https://chopsiiev-web.github.io/unsubscribed/repo/logto.html
 https://chopsiiev-web.github.io/unsubscribed/repo/loki.html
+https://chopsiiev-web.github.io/unsubscribed/repo/mailcraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mailflare.html
 https://chopsiiev-web.github.io/unsubscribed/repo/meshcentral.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mimik.html
@@ -172,6 +173,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/mini-swe-agent.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mistral-vibe.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mitmproxy.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mlflow.html
+https://chopsiiev-web.github.io/unsubscribed/repo/moltskin.html
 https://chopsiiev-web.github.io/unsubscribed/repo/monty.html
 https://chopsiiev-web.github.io/unsubscribed/repo/n8n.html
 https://chopsiiev-web.github.io/unsubscribed/repo/nhost.html
@@ -267,3 +269,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-25.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-26.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-27.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-28.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-29.html

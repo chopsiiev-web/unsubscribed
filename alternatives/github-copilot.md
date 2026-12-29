@@ -1,15 +1,15 @@
 # Open-source alternatives to GitHub Copilot
 
-Kilo Code is our top open-source alternative to GitHub Copilot on GitHub. Verdict: Ready to switch. 28,424 stars, last commit 28 December 2026.
+Kilo Code is our top open-source alternative to GitHub Copilot on GitHub. Verdict: Ready to switch. 28,438 stars, last commit 29 December 2026.
 
 GitHub Copilot costs $10 per user a month on its own pricing page, read 19 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [GitHub Copilot](https://github.com/features/copilot/plans) | $10 per user a month | — | — | — | — | — | — |
-| [Kilo Code](https://github.com/Kilo-Org/kilocode) | No licence fee · bring your own key or account | MIT | Desktop app, Command line | 28,424 | 1,279 | 28 December 2026 | Ready to switch |
+| [Kilo Code](https://github.com/Kilo-Org/kilocode) | No licence fee · bring your own key or account | MIT | Desktop app, Command line | 28,438 | 1,279 | 29 December 2026 | Ready to switch |
 
-Price from GitHub Copilot's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
+Price from GitHub Copilot's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 
 ## Questions people ask
 

@@ -1,16 +1,16 @@
 # Open-source alternatives to Apollo.io
 
-Sellbird is our top open-source alternative to Apollo.io. Verdict: Test first. 12,994 stars, last commit 27 December 2026.
+Sellbird is our top open-source alternative to Apollo.io. Verdict: Test first. 13,119 stars, last commit 27 December 2026.
 
 Apollo.io costs $49 per user a month, billed yearly, read on its pricing page 26 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Apollo.io](https://www.apollo.io/pricing) | $49 per user a month, billed yearly | — | — | — | — | — | — |
-| [Sellbird](https://github.com/ethanplusai/sellbird) | No licence fee · bring your own key or account | AGPL-3.0 | Your own server, Command line | 12,994 | 33 | 27 December 2026 | Test first |
-| [OpenOutreach](https://github.com/eracle/OpenOutreach) | No licence fee · bring your own key or account | Apache-2.0 | Command line, Your own server | 4,151 | 7 | 24 December 2026 | Test first |
+| [Sellbird](https://github.com/ethanplusai/sellbird) | No licence fee · bring your own key or account | AGPL-3.0 | Your own server, Command line | 13,119 | 33 | 27 December 2026 | Test first |
+| [OpenOutreach](https://github.com/eracle/OpenOutreach) | No licence fee · bring your own key or account | Apache-2.0 | Command line, Your own server | 4,160 | 7 | 29 December 2026 | Test first |
 
-Price from Apollo.io's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
+Price from Apollo.io's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 
 ## Questions people ask
 

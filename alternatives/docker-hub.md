@@ -9,7 +9,7 @@ Docker Hub costs $9 per user a month on its own pricing page, read 9 December 20
 | [Docker Hub](https://www.docker.com/pricing/) | $9 per user a month | — | — | — | — | — | — |
 | [Harbor](https://github.com/goharbor/harbor) | No licence fee | Apache-2.0 | Your own server | 30,288 | 508 | 27 December 2026 | Ready to switch |
 
-Price from Docker Hub's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
+Price from Docker Hub's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 
 ## Questions people ask
 

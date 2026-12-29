@@ -1,16 +1,16 @@
 # Open-source alternatives to Tableau
 
-Superset is our top open-source alternative to Tableau. Verdict: Ready to switch. 76,158 stars, last commit 28 December 2026.
+Superset is our top open-source alternative to Tableau. Verdict: Ready to switch. 76,164 stars, last commit 29 December 2026.
 
 Tableau costs $15 per user a month, billed yearly, read on its pricing page 28 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Tableau](https://www.tableau.com/pricing) | $15 per user a month, billed yearly | — | — | — | — | — | — |
-| [Superset](https://github.com/apache/superset) | No licence fee | Apache-2.0 | Your own server | 76,158 | 1,985 | 28 December 2026 | Ready to switch |
-| [DataEase](https://github.com/dataease/dataease) | Read the licence | Custom | Your own server | 24,819 | 99 | 28 December 2026 | Test first |
+| [Superset](https://github.com/apache/superset) | No licence fee | Apache-2.0 | Your own server | 76,164 | 1,990 | 29 December 2026 | Ready to switch |
+| [DataEase](https://github.com/dataease/dataease) | Read the licence | Custom | Your own server | 24,824 | 99 | 29 December 2026 | Test first |
 
-Price from Tableau's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
+Price from Tableau's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 
 ## Questions people ask
 

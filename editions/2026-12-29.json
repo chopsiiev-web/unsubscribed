@@ -1,0 +1,236 @@
+[
+ {
+  "title": "It's a Plan",
+  "intro": "An open-source issue tracker you host yourself, for teams that want boards like Linear's and want AI agents on them too.",
+  "kind": "try",
+  "body": "Linear Basic is $10 per user a month, and it's billed for the whole year up front. A team of ten pays $100 a month.\n\nIt's a Plan does boards and issues on your own server, and the README says self-hosting has no per-seat price. The AI agents still need your own model key or Claude Code.\n\nSomebody on the team will have to look after the server. The repo is active and someone pushed a commit today.",
+  "verdict": "Worth trying next to Linear if the team keeps growing and someone can run a server.",
+  "other_side": "Keep paying if nobody on your team wants to look after a server.",
+  "facts": {
+   "repo": "croffasia/itsaplan",
+   "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
+   "language": "TypeScript",
+   "stars": 3543,
+   "starsSince": 20,
+   "created": "2026-07-14",
+   "last_commit": "2026-12-29",
+   "license": "AGPL-3.0",
+   "contributors": 83,
+   "commits": 965,
+   "days_old": 168,
+   "days_since_commit": 0,
+   "issues_ever": 307,
+   "stars_per_issue": 12,
+   "replaces": "Linear",
+   "plan": "Basic",
+   "price": "$10",
+   "per": "user per month",
+   "price_quote": "Basic $10 per user/month",
+   "billing": "yearly",
+   "pricing_url": "https://linear.app/pricing",
+   "readme_excerpt": "    # The open-source Linear alternative where AI agents take issues like teammates Give the routine work to your agents. Keep the decisions with your team.  In our cloud or on your own server. You never pay per person.         [Leave a review on Product Hunt](https://www.producthunt.com/products/it-s-a-plan/reviews) · [Follow updates on Threads](https://www.threads.com/@itsaplandev)                   **Trusted by**                             [All teams](ADOPTERS.md) · [Add your team →](https://itsaplan.dev/account/showcase)   ## Why It's a Plan An open source issue tracker, on your own server or in our cloud. Use it in one of three ways: - **Tracker.** The boards, timelines and docs your team already uses, on your own server, with no price per seat, forever. - **Tracker with AI.** No-code AI agents work on the same board as your people. Delegate issues to them, talk in comments, schedule their work and turn business processes into agent workflows. - **Autopilot.** Run the tracker from your AI app, such as Claude Code, Claude or ChatGPT. Say what you need in plain words, and it creates the issues and puts agents to work on them. ## What makes it different - **One price for the whole team:** $0, $240 or $500 a year when self-hosted, with unlimited seats. - **AI agents** on every plan, on your own model key or Claude Code. - **Docs and notes boards** on every plan. - **Free SSO** when self-hosted. Compare with [Linear](https://itsaplan.dev/linear-alternative) · [Plane](https:/",
+   "url": "https://github.com/croffasia/itsaplan",
+   "strongest_verdict": "try",
+   "stars_today": 20,
+   "stars_average_day": 21,
+   "forks_today": 4,
+   "forks_average_day_before": 4.3,
+   "commits_last_12_weeks": 577,
+   "commits_last_full_week": 65,
+   "issues_opened_last_days": 77,
+   "issue_window_days": 30,
+   "owner_public_repos": 10,
+   "owner_stars_all_repos": 3760,
+   "owner_other_top_repos": [
+    [
+     "cc-blueprint-toolkit",
+     201
+    ]
+   ],
+   "price_team_of_10": 100.0
+  },
+  "tags": {
+   "domain": "Project management",
+   "audience": "Small team",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    98.4
+   ],
+   [
+    "JavaScript",
+    1.0
+   ],
+   [
+    "CSS",
+    0.4
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "MailCraft",
+  "intro": "An open-source email client that looks and works like Outlook, for people who don't want to pay Microsoft for mail.",
+  "kind": "try",
+  "body": "Microsoft 365 Personal costs $9.99 a month. MailCraft copies the Outlook layout and the shortcuts, and it keeps every folder on disk, so it works offline. The README says it handles Exchange Online and opens .pst files. It only does mail, with your own mail servers.\n\nIt got 33 stars today. On a normal day it gets about 7, and 23 people have worked on it so far. It's still young, and if sync breaks there's nobody to call.",
+  "verdict": "If mail is the only thing Microsoft 365 is doing for you, run MailCraft next to Outlook for a while and see.",
+  "other_side": "Keep paying if the team wants a support line to call when something breaks.",
+  "facts": {
+   "repo": "ZIDAN44/mailcraft",
+   "description": "MailCraft: a free, open-source email client that works like Outlook. Local-first, clean-room, in pure Rust, for Windows, macOS, Linux and the browser.",
+   "language": "Rust",
+   "stars": 527,
+   "starsSince": 33,
+   "created": "2026-10-14",
+   "last_commit": "2026-12-29",
+   "license": "Apache-2.0",
+   "contributors": 23,
+   "commits": 2856,
+   "days_old": 76,
+   "days_since_commit": 0,
+   "issues_ever": 498,
+   "stars_per_issue": 1,
+   "replaces": "Microsoft 365",
+   "plan": "Microsoft 365 Personal",
+   "price": "$9.99",
+   "per": "month",
+   "price_quote": "Or $9.99 $6.99/first month",
+   "pricing_url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+   "readme_excerpt": " MailCraft     Local-first email: an open-source, clean-room alternative to Microsoft Outlook, written in Rust.    By Zinadin Zidan and the MailCraft contributors.                 mailcraft.dev  ·  Download  ·  Changelog  ·  Roadmap                          MailCraft gives you the everyday Outlook mail workflow with your own mail servers. It keeps a copy of your mail on your computer, so it works offline. ## Features - **Familiar:** three panes, a ribbon and the usual Outlook shortcuts. Drag messages onto folders. - **Accounts:** IMAP or POP with SMTP, JMAP, and Exchange Online (Graph) or on-premises (EWS). Sign in with Microsoft, add Gmail with an [app password](docs/oauth.md#add-the-account-with-an-app-password), see *All Inboxes*, open `.pst` and `.ost` files, and export `.pst` ones. - **Works offline:** every folder is kept on disk and synced in the background. Changes you make offline go to the server when you reconnect. - **Reading and writing:** conversations, formatted HTML, picture thumbnails, rich-text replies, signatures, drafts, an Outbox, **Print** and **Save as PDF**. - **Organising:** archive, flag, pin, snooze, categories, Focused and Other, rules, and Undo. - **Search:** works offline, with `from:`, `subject:`, `has:attachment`, `is:unread` and more. - **Calendar and people:** day, week and month views, meeting invitations, tasks, a To-Do Bar beside the mail, an address book, and CalDAV/CardDAV, with a mail account or on their own, from any such server (Nextc",
+   "url": "https://github.com/ZIDAN44/mailcraft",
+   "strongest_verdict": "try",
+   "stars_today": 33,
+   "stars_average_day": 7,
+   "forks_today": 0,
+   "forks_average_day_before": 1.3,
+   "commits_last_12_weeks": 2843,
+   "commits_last_full_week": 133,
+   "issues_opened_last_days": 207,
+   "issue_window_days": 30
+  },
+  "tags": {
+   "domain": "Email & calendar",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    99.6
+   ],
+   [
+    "Shell",
+    0.2
+   ],
+   [
+    "HTML",
+    0.1
+   ]
+  ],
+  "image": {
+   "src": "img/zidan44__mailcraft.jpg",
+   "from": "https://raw.githubusercontent.com/ZIDAN44/mailcraft/HEAD/docs/images/reading.png",
+   "w": 1400,
+   "h": 869
+  }
+ },
+ {
+  "title": "Moltskin",
+  "intro": "An open-source anti-detect browser where every profile is kept separate, for anyone who runs a lot of accounts or AI agents.",
+  "kind": "try",
+  "body": "Multilogin Pro starts at $7.67 a month, and you have to pay for the whole year at once. Moltskin runs on patched Chromium and gives every window its own fingerprint and proxy. It's self-hosted, so you install the kernel and a background daemon yourself and keep them running. Today it got 532 stars. On a normal day it gets around 30. Nineteen people have worked on it and the last commit was today. If it breaks there's nobody to call.",
+  "verdict": "Before renewing Multilogin for another year, run Moltskin next to it for a while. There's a lot going on and plenty of people work on it. It's still young though.",
+  "other_side": "Keep paying if your accounts can't afford something breaking that you'd then have to fix yourself.",
+  "facts": {
+   "repo": "yushui2022/Moltskin-Browser",
+   "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+   "language": "Python",
+   "stars": 1935,
+   "starsSince": 532,
+   "created": "2026-10-25",
+   "last_commit": "2026-12-29",
+   "license": "MIT",
+   "contributors": 19,
+   "commits": 807,
+   "days_old": 65,
+   "days_since_commit": 0,
+   "issues_ever": 178,
+   "stars_per_issue": 11,
+   "replaces": "Multilogin",
+   "plan": "Pro",
+   "price": "$7.67",
+   "per": "month",
+   "price_quote": "Paid plans now start from $7.67 per month when billed annually",
+   "billing": "yearly",
+   "pricing_url": "https://multilogin.com/pricing/",
+   "readme_excerpt": "        ### Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents                                                English  ·  简体中文  ·  Français        Website   ·  Tutorials  ·  Features  ·  Downloads  ·  AI &amp; MCP  ·  Docs  ·  Discord  ·  Community      --- **Moltskin** is a local-first, MIT open-source **anti-detect fingerprint browser** built on patched Chromium `159`. Each window runs in an isolated profile directory with its own coherent hardware/OS fingerprint, cookies, and proxy — designed both for **visual multi-account operations** and as a **profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright**. > **🤖 Using with Antigravity (`agy`), Claude Code, or Codex (Zero-GUI)?** Paste this prompt to your AI agent: *\"Clone `https://github.com/yushui2022/Moltskin-Browser`, read [`docs/AI_QUICKSTART.md`](docs/AI_QUICKSTART.md) to install the prebuilt kernel & background daemon, and set up isolated browser profiles for my tasks.\"* — **AI Jump Links**: [AI Zero-GUI Quickstart & Posting Playbook](docs/AI_QUICKSTART.md) · [`SKILL.md`](skills/moltskin-browser/SKILL.md) · [`llms.txt`](llms.txt)       ## Features - **C++ Kernel Fingerprint Isolation**: Built on Chromium `159.0.8154.113` with 10 orthogonal C++ patches (`41/41` native capability probes) — per-window OS/GPU/screen/font/Canvas/WebAudio profiles, coherent random hardware sampling without replacement, and WebRTC leak protection (while keeping the optional Personal Browser",
+   "url": "https://github.com/yushui2022/Moltskin-Browser",
+   "strongest_verdict": "try",
+   "stars_today": 532,
+   "stars_average_day": 30,
+   "forks_today": 15,
+   "forks_average_day_before": 9.7,
+   "commits_last_12_weeks": 747,
+   "commits_last_full_week": 65,
+   "issues_opened_last_days": 178,
+   "issue_window_days": 30,
+   "owner_public_repos": 18,
+   "owner_stars_all_repos": 2549,
+   "owner_other_top_repos": [
+    [
+     "MathModel-Skill",
+     466
+    ]
+   ]
+  },
+  "tags": {
+   "domain": "Security & privacy",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Python",
+    72.8
+   ],
+   [
+    "JavaScript",
+    15.4
+   ],
+   [
+    "HTML",
+    6.3
+   ],
+   [
+    "CSS",
+    4.5
+   ],
+   [
+    "Shell",
+    0.5
+   ],
+   [
+    "Objective-C",
+    0.3
+   ]
+  ],
+  "image": {
+   "src": "img/yushui2022__moltskin-browser.jpg",
+   "from": "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/HEAD/docs/screenshots/product-showcase.png",
+   "w": 1400,
+   "h": 832
+  }
+ }
+]

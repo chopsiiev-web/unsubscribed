@@ -1,15 +1,15 @@
 # Open-source alternatives to Firebase
 
-Nhost is our top open-source alternative to Firebase. Verdict: Test first. 9,420 stars, last commit 28 December 2026.
+Nhost is our top open-source alternative to Firebase. Verdict: Test first. 9,421 stars, last commit 29 December 2026.
 
 Firebase costs $9.37 a month on its own pricing page, read 25 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Firebase](https://firebase.google.com/pricing) | $9.37 a month | — | — | — | — | — | — |
-| [Nhost](https://github.com/nhost/nhost) | No licence fee | MIT | Your own server, Command line | 9,420 | 173 | 28 December 2026 | Test first |
+| [Nhost](https://github.com/nhost/nhost) | No licence fee | MIT | Your own server, Command line | 9,421 | 173 | 29 December 2026 | Test first |
 
-Price from Firebase's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
+Price from Firebase's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 
 ## Questions people ask
 

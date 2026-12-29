@@ -1,15 +1,15 @@
 # Open-source alternatives to Trello
 
-Kan is our top open-source alternative to Trello on GitHub. Verdict: Ready to switch. 6,169 stars, last commit 23 December 2026.
+Kan is our top open-source alternative to Trello on GitHub. Verdict: Ready to switch. 6,170 stars, last commit 23 December 2026.
 
 Trello costs $5 per user a month, billed yearly, read on its pricing page 26 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Trello](https://trello.com/pricing) | $5 per user a month, billed yearly | — | — | — | — | — | — |
-| [Kan](https://github.com/kanbn/kan) | No licence fee | AGPL-3.0 | Your own server | 6,169 | 69 | 23 December 2026 | Ready to switch |
+| [Kan](https://github.com/kanbn/kan) | No licence fee | AGPL-3.0 | Your own server | 6,170 | 69 | 23 December 2026 | Ready to switch |
 
-Price from Trello's own pricing page. Repo numbers from GitHub, refreshed 28 December 2026.
+Price from Trello's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 
 ## Questions people ask
 
