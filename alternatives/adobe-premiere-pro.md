@@ -9,7 +9,7 @@ Adobe Premiere Pro costs $22.99 a month, yearly contract, read on its pricing pa
 | [Adobe Premiere Pro](https://www.adobe.com/products/premiere/plans.html) | $22.99 a month, yearly contract | — | — | — | — | — | — |
 | [Shotcut](https://github.com/mltframework/shotcut) | No licence fee | GPL-3.0 | Desktop app | 16,091 | 85 | 28 December 2026 | Ready to switch |
 | [OpenShot](https://github.com/OpenShot/openshot-qt) | No licence fee | GPL-3.0 | Desktop app | 7,001 | 72 | 29 December 2026 | Test first |
-| [Editkin](https://github.com/Hao0321/Editkin) | No licence fee | GPL-3.0 | Desktop app | 1,497 | 2 | 22 December 2026 | Not yet |
+| [Editkin](https://github.com/Hao0321/Editkin) | No licence fee | GPL-3.0 | Desktop app | 1,497 | 2 | 5 November 2026 | Not yet |
 
 Price from Adobe Premiere Pro's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 

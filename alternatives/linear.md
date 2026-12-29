@@ -2,7 +2,7 @@
 
 It's a Plan is our top open-source alternative to Linear on GitHub. Verdict: Test first. 3,543 stars, last commit 29 December 2026.
 
-Linear costs $10 per user a month, billed yearly, read on its pricing page 29 December 2026.
+Linear costs $10 per user a month, billed yearly, read on its pricing page 3 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
@@ -15,7 +15,7 @@ Price from Linear's own pricing page. Repo numbers from GitHub, refreshed 29 Dec
 
 ### How much does Linear cost?
 
-$10 per user a month, billed yearly, for the Basic plan, on Linear's own pricing page, read 29 December 2026.
+$10 per user a month, billed yearly, for the Basic plan, on Linear's own pricing page, read 3 December 2026.
 
 ### Is there a free open-source alternative to Linear?
 

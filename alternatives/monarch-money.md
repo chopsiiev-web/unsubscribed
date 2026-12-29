@@ -9,7 +9,7 @@ Monarch Money costs $99.99 a year on its own pricing page, read 26 December 2026
 | [Monarch Money](https://www.monarchmoney.com/pricing) | $99.99 a year | — | — | — | — | — | — |
 | [Actual](https://github.com/actualbudget/actual) | No licence fee | MIT | Your own server, Desktop app | 31,103 | 884 | 28 December 2026 | Ready to switch |
 | [Sure](https://github.com/we-promise/sure) | No licence fee | AGPL-3.0 | Your own server | 19,796 | 561 | 29 December 2026 | Ready to switch |
-| [Wealthfolio](https://github.com/wealthfolio/wealthfolio) | No licence fee | AGPL-3.0 | Desktop app, Mobile app | 10,106 | 134 | 26 December 2026 | Test first |
+| [Wealthfolio](https://github.com/wealthfolio/wealthfolio) | No licence fee | AGPL-3.0 | Desktop app, Mobile app | 10,106 | 134 | 29 December 2026 | Test first |
 
 Price from Monarch Money's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 

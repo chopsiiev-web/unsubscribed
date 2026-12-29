@@ -8,7 +8,7 @@ Firecrawl Cloud costs $16 a month, billed yearly, read on its pricing page 13 De
 |---|---|---|---|--:|--:|---|---|
 | [Firecrawl Cloud](https://www.firecrawl.dev/pricing) | $16 a month, billed yearly | — | — | — | — | — | — |
 | [Firecrawl](https://github.com/firecrawl/firecrawl) | No licence fee | AGPL-3.0 | Your own server, Command line | 225,203 | 183 | 29 December 2026 | Test first |
-| [Wigolo](https://github.com/KnockOutEZ/wigolo) | Read the licence | Custom | Command line, Your own server | 5,756 | 34 | 28 December 2026 | Test first |
+| [Wigolo](https://github.com/KnockOutEZ/wigolo) | Read the licence | Custom | Command line, Your own server | 5,756 | 34 | 17 December 2026 | Test first |
 
 Price from Firecrawl Cloud's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 

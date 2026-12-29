@@ -8,7 +8,7 @@ Runway costs $12 a month, billed yearly, read on its pricing page 23 December 20
 |---|---|---|---|--:|--:|---|---|
 | [Runway](https://runwayml.com/pricing) | $12 a month, billed yearly | — | — | — | — | — | — |
 | [FreeVideo](https://github.com/FlashML-org/FreeVideo) | No licence fee | Apache-2.0 | Desktop app | 6,760 | 3 | 29 December 2026 | Test first |
-| [Agnes Video Generator](https://github.com/lcy362/agnes-video-generator) | No licence fee | MIT | Your own server, Command line | 1,503 | 5 | 28 December 2026 | Test first |
+| [Agnes Video Generator](https://github.com/lcy362/agnes-video-generator) | No licence fee | MIT | Your own server, Command line | 1,503 | 5 | 26 December 2026 | Test first |
 
 Price from Runway's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 

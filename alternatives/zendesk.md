@@ -9,7 +9,7 @@ Zendesk costs $19 per user a month, billed yearly, read on its pricing page 22 D
 | [Zendesk](https://www.zendesk.com/pricing/) | $19 per user a month, billed yearly | — | — | — | — | — | — |
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | Read the licence | Custom | Your own server | 42,074 | 414 | 29 December 2026 | Ready to switch |
 | [Libredesk](https://github.com/abhinavxd/libredesk) | No licence fee | AGPL-3.0 | Your own server | 5,869 | 51 | 28 December 2026 | Ready to switch |
-| [FreeScout](https://github.com/freescout-help-desk/freescout) | No licence fee | AGPL-3.0 | Your own server | 4,748 | 131 | 29 December 2026 | Ready to switch |
+| [FreeScout](https://github.com/freescout-help-desk/freescout) | No licence fee | AGPL-3.0 | Your own server | 4,748 | 131 | 26 December 2026 | Ready to switch |
 
 Price from Zendesk's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 

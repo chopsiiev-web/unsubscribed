@@ -9,7 +9,7 @@ JetBrains DataGrip costs $719.00 per user a year on its own pricing page, read 2
 | [JetBrains DataGrip](https://www.jetbrains.com/idea/buy/) | $719.00 per user a year | — | — | — | — | — | — |
 | [DBX](https://github.com/t8y2/dbx) | No licence fee | Apache-2.0 | Desktop app, Your own server | 34,968 | 563 | 29 December 2026 | Ready to switch |
 | [OpenIDEA](https://github.com/l0ng-ai/openidea) | No licence fee | Apache-2.0 | Desktop app | 17,789 | 452 | 29 December 2026 | Test first |
-| [DBDelve](https://github.com/ShayanAbbas1/dbdelve) | No licence fee | GPL-3.0 | Desktop app | 3,037 | 46 | 28 December 2026 | Test first |
+| [DBDelve](https://github.com/ShayanAbbas1/dbdelve) | No licence fee | GPL-3.0 | Desktop app | 3,037 | 46 | 29 December 2026 | Test first |
 
 Price from JetBrains DataGrip's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 

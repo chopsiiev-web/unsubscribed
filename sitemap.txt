@@ -15,6 +15,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/apollo-io.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/auth0.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/botpress.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/browserstack.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/buffer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/canva.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/chatgpt-plus.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/claude-code.html
@@ -52,6 +53,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/maltego.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/mathpix-snip.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/microsoft-365.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/midjourney.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/mixpanel.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/monarch-money.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/multilogin.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/myfitnesspal-premium.html
@@ -84,6 +86,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/trello.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/typeform.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/vapi.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/vercel.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/webflow.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/wispr-flow.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/zapier.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/zendesk.html
@@ -94,6 +97,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/ai-youtube-shorts-generator.ht
 https://chopsiiev-web.github.io/unsubscribed/repo/airbyte.html
 https://chopsiiev-web.github.io/unsubscribed/repo/alexandrie.html
 https://chopsiiev-web.github.io/unsubscribed/repo/anarlog.html
+https://chopsiiev-web.github.io/unsubscribed/repo/appflowy.html
 https://chopsiiev-web.github.io/unsubscribed/repo/appwrite.html
 https://chopsiiev-web.github.io/unsubscribed/repo/arcane.html
 https://chopsiiev-web.github.io/unsubscribed/repo/autoclip.html
@@ -101,6 +105,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/baserow.html
 https://chopsiiev-web.github.io/unsubscribed/repo/bettershot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/bigcapital.html
 https://chopsiiev-web.github.io/unsubscribed/repo/bknd.html
+https://chopsiiev-web.github.io/unsubscribed/repo/brightbean-studio.html
 https://chopsiiev-web.github.io/unsubscribed/repo/cap.html
 https://chopsiiev-web.github.io/unsubscribed/repo/chatwoot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/claude-code-security-review.html
@@ -148,6 +153,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/hyperframes.html
 https://chopsiiev-web.github.io/unsubscribed/repo/immich.html
 https://chopsiiev-web.github.io/unsubscribed/repo/inbox-zero.html
 https://chopsiiev-web.github.io/unsubscribed/repo/infisical.html
+https://chopsiiev-web.github.io/unsubscribed/repo/instatic.html
 https://chopsiiev-web.github.io/unsubscribed/repo/invoke.html
 https://chopsiiev-web.github.io/unsubscribed/repo/it-s-a-plan.html
 https://chopsiiev-web.github.io/unsubscribed/repo/jan.html
@@ -190,6 +196,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/openhack.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openidea.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openobserve.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openoutreach.html
+https://chopsiiev-web.github.io/unsubscribed/repo/openpanel.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openpencil.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openproject.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openshot.html

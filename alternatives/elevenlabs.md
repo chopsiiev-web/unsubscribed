@@ -10,7 +10,7 @@ ElevenLabs costs $6 a month on its own pricing page, read 24 December 2026. We'v
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | No licence fee | AGPL-3.0 | Desktop app, Your own server | 137,449 | 199 | 29 December 2026 | Ready to switch |
 | [Voicebox](https://github.com/jamiepine/voicebox) | No licence fee | MIT | Desktop app, Your own server | 64,002 | 128 | 16 December 2026 | Ready to switch |
 | [VoxCPM](https://github.com/OpenBMB/VoxCPM) | No licence fee | Apache-2.0 | Command line, Your own server | 45,763 | 31 | 9 November 2026 | Test first |
-| [OmniVoice](https://github.com/k2-fsa/OmniVoice) | No licence fee | Apache-2.0 | Command line, Your own server | 18,891 | 22 | 21 December 2026 | Test first |
+| [OmniVoice](https://github.com/k2-fsa/OmniVoice) | No licence fee | Apache-2.0 | Command line, Your own server | 18,891 | 22 | 11 December 2026 | Test first |
 
 Price from ElevenLabs's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
 

@@ -2,10 +2,10 @@
  {
   "title": "Upscayl",
   "intro": "A free desktop app for anyone who needs to make a small blurry photo bigger and sharper.",
-  "kind": "cancel",
-  "body": "Topaz Gigapixel is $149 a year on Mac and PC. Upscayl does the same job for free, but it needs a GPU with Vulkan support and a lot of integrated graphics chips don't have that, so check your laptop first. It got 157 stars today. On a normal day it gets around 34. Last commit was yesterday.",
-  "verdict": "If your graphics card supports Vulkan, you can cancel Topaz Gigapixel.",
-  "other_side": "Keep paying if your machine only has integrated graphics.",
+  "kind": "keep",
+  "body": "Topaz Gigapixel is $149 a year on Mac and PC. Upscayl does the same job for free, but it needs a GPU with Vulkan support and a lot of integrated graphics chips don't have that, so check your laptop first. It got 157 stars today. On a normal day it gets around 34. The last release is from December 2024. The main code hasn't changed since March, and the newer work sits on a side branch.",
+  "verdict": "Stay with Topaz Gigapixel if you count on updates. Upscayl hasn't had a release in almost two years.",
+  "other_side": "Switch if your graphics card supports Vulkan and the app as it is does what you need.",
   "facts": {
    "repo": "upscayl/upscayl",
    "description": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.",
@@ -13,12 +13,12 @@
    "stars": 53930,
    "starsSince": 157,
    "created": "2022-07-30",
-   "last_commit": "2026-12-06",
+   "last_commit": "2026-03-27",
    "license": "AGPL-3.0",
    "contributors": 49,
    "commits": 1114,
    "days_old": 1591,
-   "days_since_commit": 1,
+   "days_since_commit": 255,
    "issues_ever": 1000,
    "stars_per_issue": 54,
    "replaces": "Topaz Gigapixel",
@@ -29,7 +29,7 @@
    "pricing_url": "https://www.topazlabs.com/pricing",
    "readme_excerpt": "  # v2.15 is out! 🥳 [Download Now ⬇️](https://github.com/upscayl/upscayl/releases/latest)  Special thanks to our sponsors:           Warp, the intelligent terminal for developers     Use images as AI context in your terminal!               Requestly - Free & Open-Source alternative to Postman     All-in-one platform to Test, Mock and Intercept APIs.      #                      -->             # 🆙 Upscayl #### Free and Open Source AI Image Upscaler Upscayl lets you enlarge and enhance low-resolution images using advanced AI algorithms. Enlarge images without losing quality. It's almost like magic! 🎩🪄 **https://upscayl.org**     # Contents - [👨‍💻 Installation](#-installation) - [🐧 Linux](#-linux) - [🍎 macOS](#-macos) - [🐌 Windows](#-windows) - [👨‍🏫 Documentation - Tutorials and Guides](#-documentation---tutorials-and-guides) - [⚖️ Demo Results (Before and After)](#%EF%B8%8F-results) - [🤫 Roadmap](#-roadmap) - [🛠 Developing Upscayl](#-development) - [🤓 FAQ](#-faq) - [🎁 Donate and support the project](#-donate) - [❤ Credits](#-credits) # 👨‍💻 Installation > [!IMPORTANT] > You'll need a Vulkan compatible GPU (Graphics Card) to upscale images. Many iGPUs (integrated graphics) do not work but, no harm in trying :) ## 🐧 Linux                               Upscayl should be available on the software listings of most Linux operating systems. Your distro's Store app might also support the [Flatpak](https://flatpak.org/setup) or Snap version. ### 💼 Portable Method 1. Go to [releases secti",
    "url": "https://github.com/upscayl/upscayl",
-   "strongest_verdict": "cancel",
+   "strongest_verdict": "keep",
    "stars_today": 157,
    "stars_average_day": 34,
    "forks_today": 3,
@@ -45,7 +45,8 @@
      "custom-models",
      545
     ]
-   ]
+   ],
+   "last_release": "2024-12-25"
   },
   "tags": {
    "domain": "Design & images",
