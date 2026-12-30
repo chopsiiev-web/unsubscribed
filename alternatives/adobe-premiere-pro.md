@@ -1,17 +1,17 @@
 # Open-source alternatives to Adobe Premiere Pro
 
-Shotcut is our top open-source alternative to Adobe Premiere Pro on GitHub. Verdict: Ready to switch. 16,091 stars, last commit 28 December 2026.
+Shotcut is our top open-source alternative to Adobe Premiere Pro on GitHub. Verdict: Ready to switch. 16,105 stars, last commit 30 December 2026.
 
 Adobe Premiere Pro costs $22.99 a month, yearly contract, read on its pricing page 28 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Adobe Premiere Pro](https://www.adobe.com/products/premiere/plans.html) | $22.99 a month, yearly contract | — | — | — | — | — | — |
-| [Shotcut](https://github.com/mltframework/shotcut) | No licence fee | GPL-3.0 | Desktop app | 16,091 | 85 | 28 December 2026 | Ready to switch |
-| [OpenShot](https://github.com/OpenShot/openshot-qt) | No licence fee | GPL-3.0 | Desktop app | 7,001 | 72 | 29 December 2026 | Test first |
-| [Editkin](https://github.com/Hao0321/Editkin) | No licence fee | GPL-3.0 | Desktop app | 1,497 | 2 | 5 November 2026 | Not yet |
+| [Shotcut](https://github.com/mltframework/shotcut) | No licence fee | GPL-3.0 | Desktop app | 16,105 | 86 | 30 December 2026 | Ready to switch |
+| [OpenShot](https://github.com/OpenShot/openshot-qt) | No licence fee | GPL-3.0 | Desktop app | 7,004 | 72 | 29 December 2026 | Test first |
+| [Editkin](https://github.com/Hao0321/Editkin) | No licence fee | GPL-3.0 | Desktop app | 1,504 | 2 | 5 November 2026 | Not yet |
 
-Price from Adobe Premiere Pro's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
+Price from Adobe Premiere Pro's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 
 ## Questions people ask
 

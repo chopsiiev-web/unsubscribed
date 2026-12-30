@@ -64,6 +64,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/opusclip.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/otter-ai.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/portainer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/postman.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/pushbullet-pro.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/quickbooks.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/resume-io.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/retool.html
@@ -182,6 +183,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/mlflow.html
 https://chopsiiev-web.github.io/unsubscribed/repo/moltskin.html
 https://chopsiiev-web.github.io/unsubscribed/repo/monty.html
 https://chopsiiev-web.github.io/unsubscribed/repo/n8n.html
+https://chopsiiev-web.github.io/unsubscribed/repo/nectarlink.html
 https://chopsiiev-web.github.io/unsubscribed/repo/nhost.html
 https://chopsiiev-web.github.io/unsubscribed/repo/nocodb.html
 https://chopsiiev-web.github.io/unsubscribed/repo/octelium.html
@@ -277,3 +279,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-26.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-27.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-28.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-29.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-30.html

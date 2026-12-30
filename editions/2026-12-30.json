@@ -1,0 +1,83 @@
+[
+ {
+  "title": "NectarLink",
+  "intro": "An open-source app that connects your Android phone to your computer, and it works on Windows, Mac and Linux.",
+  "kind": "try",
+  "body": "NectarLink moves notifications and files between your own devices, and the README says it works without an account and without any cloud. Pushbullet Pro does the same job for $39.99 a year, paid for the whole year up front. The project is under three months old and the Mac app is still a preview. So far 64 people have contributed and the last commit was today. If it breaks you're on your own.",
+  "verdict": "If you're on Android with Windows or Linux, try it next to Pushbullet before you renew.",
+  "other_side": "Keep paying if you're on a Mac, or if you'd rather use something that's been around longer.",
+  "facts": {
+   "repo": "thtbee/nectarlink",
+   "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+   "language": "Rust",
+   "stars": 11380,
+   "starsSince": 137,
+   "created": "2026-10-04",
+   "last_commit": "2026-12-30",
+   "license": "GPL-3.0",
+   "contributors": 64,
+   "commits": 4093,
+   "days_old": 87,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 11,
+   "replaces": "Pushbullet Pro",
+   "plan": "Pushbullet Pro",
+   "price": "$39.99",
+   "per": "year",
+   "price_quote": "$39.99 per year",
+   "billing": "yearly",
+   "pricing_url": "https://www.pushbullet.com/pro",
+   "readme_excerpt": "  English  |  简体中文       # NectarLink **Your Android phone and your PC, working as one.** **[nectarlink.org](https://nectarlink.org)** Notifications, messages, calls, clipboard, files, photos, screen mirroring and phone apps in windows, between Android and Windows 10 (2004+), Windows 11, Linux or a Mac (preview). Free and open source. Local-first, end-to-end encrypted, no account and no cloud. Hi, I'm Bee, and yes, a bee built an app called NectarLink. I build cool stuff in the open on [𝕏 @thtbee_](https://x.com/thtbee_), so come see what's next. Feedback, bugs or ideas? DM me directly, or come hang out in the [Hive on Discord](https://nectarlink.org/discord). [ ](https://nectarlink.org) [ ](https://github.com/thtbee/nectarlink/releases/latest) [ ](https://github.com/thtbee/nectarlink/actions/workflows/ci.yml) [ ](LICENSES/LICENSING.md) [ ](LICENSES/LICENSING.md) [ ](https://nectarlink.org/discord)             ## Why NectarLink NectarLink came out of my own frustration. I kept juggling Phone Link for notifications and messages, KDE Connect for the clipboard and LocalSend for files, and always wanted one app that did all of it. So I made one. It covers what those three did for me, with one app on each side, plus a lot of new features I wanted that I think you'll enjoy having too. ## Download | | Download | Needs | |---|---|---| | **Windows (x64)** | [Installer (.exe)](https://github.com/thtbee/nectarlink/releases/download/v0.1.7/Nectarlink-0.1.7-x64-setup.exe) | Windows 10 (20",
+   "url": "https://github.com/thtbee/nectarlink",
+   "strongest_verdict": "try",
+   "stars_today": 137,
+   "stars_average_day": 131,
+   "forks_today": 8,
+   "forks_average_day_before": 8.5,
+   "issues_opened_last_days": 345,
+   "issue_window_days": 20
+  },
+  "tags": {
+   "domain": "Other",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Mobile app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    56.5
+   ],
+   [
+    "Kotlin",
+    24.3
+   ],
+   [
+    "QML",
+    14.7
+   ],
+   [
+    "C++",
+    1.2
+   ],
+   [
+    "PowerShell",
+    0.6
+   ],
+   [
+    "Python",
+    0.6
+   ]
+  ],
+  "image": {
+   "src": "img/thtbee__nectarlink.jpg",
+   "from": "https://raw.githubusercontent.com/thtbee/nectarlink/HEAD/docs/screenshots/desktop-glass-home.png",
+   "w": 1400,
+   "h": 842
+  }
+ }
+]

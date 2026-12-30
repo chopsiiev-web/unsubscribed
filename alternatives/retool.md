@@ -1,15 +1,15 @@
 # Open-source alternatives to Retool
 
-Windmill is our top open-source alternative to Retool. Verdict: Ready to switch. 19,290 stars, last commit 29 December 2026.
+Windmill is our top open-source alternative to Retool. Verdict: Ready to switch. 19,305 stars, last commit 30 December 2026.
 
 Retool costs $10 per user a month on its own pricing page, read 28 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Retool](https://retool.com/pricing) | $10 per user a month | — | — | — | — | — | — |
-| [Windmill](https://github.com/windmill-labs/windmill) | Read the licence | Custom | Your own server, Command line | 19,290 | 193 | 29 December 2026 | Ready to switch |
+| [Windmill](https://github.com/windmill-labs/windmill) | Read the licence | Custom | Your own server, Command line | 19,305 | 193 | 30 December 2026 | Ready to switch |
 
-Price from Retool's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
+Price from Retool's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 
 ## Questions people ask
 

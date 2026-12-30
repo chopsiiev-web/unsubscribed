@@ -1,16 +1,16 @@
 # Open-source alternatives to Adobe Photoshop
 
-PhotoCraft is our top open-source alternative to Adobe Photoshop on GitHub. Verdict: Test first. 86,647 stars, last commit 29 December 2026.
+PhotoCraft is our top open-source alternative to Adobe Photoshop on GitHub. Verdict: Test first. 86,867 stars, last commit 30 December 2026.
 
 Adobe Photoshop costs $19.99 a month, yearly contract, read on its pricing page 28 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Adobe Photoshop](https://www.adobe.com/products/photoshop/plans.html) | $19.99 a month, yearly contract | — | — | — | — | — | — |
-| [PhotoCraft](https://github.com/storytold/photocraft) | No licence fee | Apache-2.0 | Desktop app | 86,647 | 800 | 29 December 2026 | Test first |
-| [Compositor](https://github.com/robbietilton/Compositor) | No licence fee | MIT | Desktop app | 19,503 | 27 | 29 December 2026 | Test first |
+| [PhotoCraft](https://github.com/storytold/photocraft) | No licence fee | Apache-2.0 | Desktop app | 86,867 | 802 | 30 December 2026 | Test first |
+| [Compositor](https://github.com/robbietilton/Compositor) | No licence fee | MIT | Desktop app | 19,523 | 28 | 30 December 2026 | Test first |
 
-Price from Adobe Photoshop's own pricing page. Repo numbers from GitHub, refreshed 29 December 2026.
+Price from Adobe Photoshop's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 
 ## Questions people ask
 
