@@ -1,17 +1,17 @@
 # Open-source alternatives to Claude Code
 
-OpenCode is our top open-source alternative to Claude Code. Verdict: Test first. 237,819 stars, last commit 30 December 2026.
+OpenCode is our top open-source alternative to Claude Code. Verdict: Test first. 238,174 stars, last commit 31 December 2026.
 
 Claude Code costs $17 a month, billed yearly, read on its pricing page 24 December 2026. We've reviewed 5 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Claude Code](https://claude.com/pricing) | $17 a month, billed yearly | — | — | — | — | — | — |
-| [OpenCode](https://github.com/anomalyco/opencode) | No licence fee | MIT | Command line, Desktop app | 237,819 | 1,129 | 30 December 2026 | Test first |
-| [Pi](https://github.com/earendil-works/pi) | No licence fee · bring your own key or account | MIT | Command line | 130,621 | 325 | 30 December 2026 | Test first |
-| [jcode](https://github.com/1jehuang/jcode) | No licence fee · bring your own key or account | MIT | Command line | 24,279 | 65 | 30 December 2026 | Test first |
-| [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | Read the licence · bring your own key or account | Custom | Your own server | 20,989 | 96 | 30 December 2026 | Test first |
-| [Mistral Vibe](https://github.com/mistralai/mistral-vibe) | No licence fee · bring your own key or account | Apache-2.0 | Command line | 5,829 | 15 | 23 December 2026 | Test first |
+| [OpenCode](https://github.com/anomalyco/opencode) | No licence fee | MIT | Command line, Desktop app | 238,174 | 1,129 | 31 December 2026 | Test first |
+| [Pi](https://github.com/earendil-works/pi) | No licence fee · bring your own key or account | MIT | Command line | 130,830 | 325 | 31 December 2026 | Test first |
+| [jcode](https://github.com/1jehuang/jcode) | No licence fee · bring your own key or account | MIT | Command line | 24,302 | 65 | 31 December 2026 | Test first |
+| [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | Read the licence · bring your own key or account | Custom | Your own server | 20,996 | 96 | 31 December 2026 | Test first |
+| [Mistral Vibe](https://github.com/mistralai/mistral-vibe) | No licence fee · bring your own key or account | Apache-2.0 | Command line | 5,840 | 15 | 30 December 2026 | Test first |
 
 Price from Claude Code's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 

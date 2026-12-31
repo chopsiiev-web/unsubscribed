@@ -1,14 +1,14 @@
 # Open-source alternatives to Google Workspace
 
-Stalwart is our top open-source alternative to Google Workspace. Verdict: Test first. 17,368 stars, last commit 29 December 2026.
+Stalwart is our top open-source alternative to Google Workspace. Verdict: Test first. 17,395 stars, last commit 29 December 2026.
 
 Google Workspace costs €6.80 per user a month, yearly contract, read on its pricing page 30 November 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Google Workspace](https://workspace.google.com/pricing) | €6.80 per user a month, yearly contract | — | — | — | — | — | — |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Read the licence | None found | Your own server | 17,368 | 62 | 29 December 2026 | Test first |
-| [Mailflare](https://github.com/hieunc229/mailflare) | No licence fee · bring your own key or account | AGPL-3.0 | Your own server | 9,771 | 67 | 29 December 2026 | Test first |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Read the licence | None found | Your own server | 17,395 | 62 | 29 December 2026 | Test first |
+| [Mailflare](https://github.com/hieunc229/mailflare) | No licence fee · bring your own key or account | AGPL-3.0 | Your own server | 9,820 | 67 | 31 December 2026 | Test first |
 
 Price from Google Workspace's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 

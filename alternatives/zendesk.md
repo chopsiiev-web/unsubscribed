@@ -1,15 +1,15 @@
 # Open-source alternatives to Zendesk
 
-Chatwoot is our top open-source alternative to Zendesk. Verdict: Ready to switch. 42,110 stars, last commit 30 December 2026.
+Chatwoot is our top open-source alternative to Zendesk. Verdict: Ready to switch. 42,146 stars, last commit 30 December 2026.
 
 Zendesk costs $19 per user a month, billed yearly, read on its pricing page 22 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Zendesk](https://www.zendesk.com/pricing/) | $19 per user a month, billed yearly | — | — | — | — | — | — |
-| [Chatwoot](https://github.com/chatwoot/chatwoot) | Read the licence | Custom | Your own server | 42,110 | 414 | 30 December 2026 | Ready to switch |
-| [Libredesk](https://github.com/abhinavxd/libredesk) | No licence fee | AGPL-3.0 | Your own server | 5,898 | 51 | 28 December 2026 | Ready to switch |
-| [FreeScout](https://github.com/freescout-help-desk/freescout) | No licence fee | AGPL-3.0 | Your own server | 4,752 | 131 | 26 December 2026 | Ready to switch |
+| [Chatwoot](https://github.com/chatwoot/chatwoot) | Read the licence | Custom | Your own server | 42,146 | 414 | 30 December 2026 | Ready to switch |
+| [Libredesk](https://github.com/abhinavxd/libredesk) | No licence fee | AGPL-3.0 | Your own server | 5,916 | 51 | 31 December 2026 | Ready to switch |
+| [FreeScout](https://github.com/freescout-help-desk/freescout) | No licence fee | AGPL-3.0 | Your own server | 4,753 | 131 | 26 December 2026 | Ready to switch |
 
 Price from Zendesk's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 

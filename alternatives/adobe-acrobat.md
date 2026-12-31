@@ -1,13 +1,13 @@
 # Open-source alternatives to Adobe Acrobat
 
-PdfCraft is our top open-source alternative to Adobe Acrobat. Verdict: Test first. 24,974 stars, last commit 29 December 2026.
+PdfCraft is our top open-source alternative to Adobe Acrobat. Verdict: Test first. 25,081 stars, last commit 31 December 2026.
 
 Adobe Acrobat costs $14.99 a month, yearly contract, read on its pricing page 18 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Adobe Acrobat](https://www.adobe.com/acrobat/pricing.html) | $14.99 a month, yearly contract | — | — | — | — | — | — |
-| [PdfCraft](https://github.com/storytold/pdfcraft) | No licence fee | Apache-2.0 | Desktop app | 24,974 | 454 | 29 December 2026 | Test first |
+| [PdfCraft](https://github.com/storytold/pdfcraft) | No licence fee | Apache-2.0 | Desktop app | 25,081 | 454 | 31 December 2026 | Test first |
 
 Price from Adobe Acrobat's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 

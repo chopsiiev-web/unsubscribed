@@ -1,13 +1,13 @@
 # Open-source alternatives to MyFitnessPal Premium
 
-SparkyFitness is our top open-source alternative to MyFitnessPal Premium. Verdict: Test first. 7,674 stars, last commit 30 December 2026.
+SparkyFitness is our top open-source alternative to MyFitnessPal Premium. Verdict: Test first. 7,690 stars, last commit 31 December 2026.
 
 MyFitnessPal Premium costs $79.99 a year on its own pricing page, read 18 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [MyFitnessPal Premium](https://www.myfitnesspal.com/premium) | $79.99 a year | — | — | — | — | — | — |
-| [SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) | Read the licence | Custom | Your own server, Mobile app | 7,674 | 232 | 30 December 2026 | Test first |
+| [SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) | Read the licence | Custom | Your own server, Mobile app | 7,690 | 234 | 31 December 2026 | Test first |
 
 Price from MyFitnessPal Premium's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 

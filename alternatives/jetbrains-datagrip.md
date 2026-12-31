@@ -1,15 +1,15 @@
 # Open-source alternatives to JetBrains DataGrip
 
-DBX is our top open-source alternative to JetBrains DataGrip. Verdict: Ready to switch. 35,204 stars, last commit 30 December 2026.
+DBX is our top open-source alternative to JetBrains DataGrip. Verdict: Ready to switch. 35,531 stars, last commit 31 December 2026.
 
 JetBrains DataGrip costs $719.00 per user a year on its own pricing page, read 23 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [JetBrains DataGrip](https://www.jetbrains.com/idea/buy/) | $719.00 per user a year | — | — | — | — | — | — |
-| [DBX](https://github.com/t8y2/dbx) | No licence fee | Apache-2.0 | Desktop app, Your own server | 35,204 | 565 | 30 December 2026 | Ready to switch |
-| [OpenIDEA](https://github.com/l0ng-ai/openidea) | No licence fee | Apache-2.0 | Desktop app | 18,080 | 462 | 30 December 2026 | Test first |
-| [DBDelve](https://github.com/ShayanAbbas1/dbdelve) | No licence fee | GPL-3.0 | Desktop app | 3,047 | 46 | 30 December 2026 | Test first |
+| [DBX](https://github.com/t8y2/dbx) | No licence fee | Apache-2.0 | Desktop app, Your own server | 35,531 | 568 | 31 December 2026 | Ready to switch |
+| [OpenIDEA](https://github.com/l0ng-ai/openidea) | No licence fee | Apache-2.0 | Desktop app | 18,301 | 480 | 31 December 2026 | Test first |
+| [DBDelve](https://github.com/ShayanAbbas1/dbdelve) | No licence fee | GPL-3.0 | Desktop app | 3,063 | 47 | 31 December 2026 | Test first |
 
 Price from JetBrains DataGrip's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 

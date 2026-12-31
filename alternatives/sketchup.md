@@ -1,13 +1,13 @@
 # Open-source alternatives to SketchUp
 
-Pascal Editor is our top open-source alternative to SketchUp on GitHub. Verdict: Test first. 27,101 stars, last commit 30 December 2026.
+Pascal Editor is our top open-source alternative to SketchUp on GitHub. Verdict: Test first. 27,133 stars, last commit 30 December 2026.
 
 SketchUp costs 10.75 USD per user a month, billed yearly, read on its pricing page 20 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [SketchUp](https://www.sketchup.com/en/plans-and-pricing) | 10.75 USD per user a month, billed yearly | — | — | — | — | — | — |
-| [Pascal Editor](https://github.com/pascalorg/editor) | No licence fee | MIT | Command line, Your own server | 27,101 | 68 | 30 December 2026 | Test first |
+| [Pascal Editor](https://github.com/pascalorg/editor) | No licence fee | MIT | Command line, Your own server | 27,133 | 68 | 30 December 2026 | Test first |
 
 Price from SketchUp's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 

@@ -1,15 +1,15 @@
 # Open-source alternatives to TeamViewer
 
-RustDesk is our top open-source alternative to TeamViewer. Verdict: Ready to switch. 138,569 stars, last commit 29 December 2026.
+RustDesk is our top open-source alternative to TeamViewer. Verdict: Ready to switch. 138,844 stars, last commit 31 December 2026.
 
 TeamViewer costs $24.90 a month, billed yearly, read on its pricing page 26 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [TeamViewer](https://www.teamviewer.com/en/pricing/) | $24.90 a month, billed yearly | — | — | — | — | — | — |
-| [RustDesk](https://github.com/rustdesk/rustdesk) | No licence fee | AGPL-3.0 | Desktop app, Your own server | 138,569 | 569 | 29 December 2026 | Ready to switch |
-| [CrossDesk](https://github.com/kunkundi/crossdesk) | No licence fee | GPL-3.0 | Desktop app, Mobile app, Your own server | 15,114 | 49 | 30 December 2026 | Ready to switch |
-| [MeshCentral](https://github.com/Ylianst/MeshCentral) | No licence fee | Apache-2.0 | Your own server | 8,009 | 237 | 29 December 2026 | Ready to switch |
+| [RustDesk](https://github.com/rustdesk/rustdesk) | No licence fee | AGPL-3.0 | Desktop app, Your own server | 138,844 | 569 | 31 December 2026 | Ready to switch |
+| [CrossDesk](https://github.com/kunkundi/crossdesk) | No licence fee | GPL-3.0 | Desktop app, Mobile app, Your own server | 15,160 | 49 | 30 December 2026 | Ready to switch |
+| [MeshCentral](https://github.com/Ylianst/MeshCentral) | No licence fee | Apache-2.0 | Your own server | 8,012 | 237 | 31 December 2026 | Ready to switch |
 
 Price from TeamViewer's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 

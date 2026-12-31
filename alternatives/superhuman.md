@@ -1,14 +1,14 @@
 # Open-source alternatives to Superhuman
 
-Inbox Zero is our top open-source alternative to Superhuman on GitHub. Verdict: Test first. 13,482 stars, last commit 30 December 2026.
+Inbox Zero is our top open-source alternative to Superhuman on GitHub. Verdict: Test first. 13,497 stars, last commit 31 December 2026.
 
 Superhuman costs $25 per user a month, billed yearly, read on its pricing page 28 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Superhuman](https://superhuman.com/pricing) | $25 per user a month, billed yearly | — | — | — | — | — | — |
-| [Inbox Zero](https://github.com/elie222/inbox-zero) | Read the licence | Custom | Your own server | 13,482 | 100 | 30 December 2026 | Test first |
-| [Flectar Mail](https://github.com/flectar/mail) | No licence fee | AGPL-3.0 | Desktop app | 6,053 | 77 | 30 December 2026 | Test first |
+| [Inbox Zero](https://github.com/elie222/inbox-zero) | Read the licence | Custom | Your own server | 13,497 | 100 | 31 December 2026 | Test first |
+| [Flectar Mail](https://github.com/flectar/mail) | No licence fee | AGPL-3.0 | Desktop app | 6,150 | 80 | 31 December 2026 | Test first |
 
 Price from Superhuman's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 

@@ -1,13 +1,13 @@
 # Open-source alternatives to Sentry
 
-Rustrak is our top open-source alternative to Sentry. Verdict: Ready to switch. 2,264 stars, last commit 30 December 2026.
+Rustrak is our top open-source alternative to Sentry. Verdict: Ready to switch. 2,273 stars, last commit 30 December 2026.
 
 Sentry costs $29 a month on its own pricing page, read 22 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Sentry](https://sentry.io/pricing/) | $29 a month | — | — | — | — | — | — |
-| [Rustrak](https://github.com/rustrak/rustrak) | No licence fee | AGPL-3.0 | Your own server | 2,264 | 39 | 30 December 2026 | Ready to switch |
+| [Rustrak](https://github.com/rustrak/rustrak) | No licence fee | AGPL-3.0 | Your own server | 2,273 | 40 | 30 December 2026 | Ready to switch |
 
 Price from Sentry's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
 
