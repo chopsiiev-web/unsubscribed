@@ -1,15 +1,15 @@
 # Open-source alternatives to Buffer
 
-BrightBean Studio is our top open-source alternative to Buffer on GitHub. Verdict: Test first. 2,774 stars, last commit 17 December 2026.
+BrightBean Studio is our top open-source alternative to Buffer on GitHub. Verdict: Test first. 2,776 stars, last commit 17 December 2026.
 
 Buffer costs $5 a month, billed yearly, read on its pricing page 29 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Buffer](https://buffer.com/pricing) | $5 a month, billed yearly | — | — | — | — | — | — |
-| [BrightBean Studio](https://github.com/brightbeanxyz/brightbean-studio) | No licence fee | AGPL-3.0 | Your own server | 2,774 | 17 | 17 December 2026 | Test first |
+| [BrightBean Studio](https://github.com/brightbeanxyz/brightbean-studio) | No licence fee | AGPL-3.0 | Your own server | 2,776 | 17 | 17 December 2026 | Test first |
 
-Price from Buffer's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from Buffer's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 

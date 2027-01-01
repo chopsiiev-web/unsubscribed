@@ -1,15 +1,15 @@
 # Open-source alternatives to Granola
 
-Anarlog is our top open-source alternative to Granola. Verdict: Ready to switch. 15,482 stars, last commit 31 December 2026.
+Anarlog is our top open-source alternative to Granola. Verdict: Ready to switch. 15,514 stars, last commit 1 January 2027.
 
 Granola costs $14 per user a month on its own pricing page, read 19 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Granola](https://www.granola.ai/pricing) | $14 per user a month | — | — | — | — | — | — |
-| [Anarlog](https://github.com/fastrepl/anarlog) | No licence fee | MIT | Desktop app | 15,482 | 54 | 31 December 2026 | Ready to switch |
+| [Anarlog](https://github.com/fastrepl/anarlog) | No licence fee | MIT | Desktop app | 15,514 | 54 | 1 January 2027 | Ready to switch |
 
-Price from Granola's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from Granola's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 

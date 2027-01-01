@@ -20,6 +20,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/buffer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/canva.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/chatgpt-plus.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/claude-code.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/cleanmymac.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/clickup.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/coderabbit.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/confluence.html
@@ -44,6 +45,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/google-photos.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/google-workspace.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/grammarly.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/granola.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/hatchet-cloud.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/http-toolkit-pro.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/jetbrains-datagrip.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/jira.html
@@ -77,6 +79,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/sentry.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/sketchup.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/slack.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/snyk.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/sudowrite.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/supabase.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/superhuman.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/tableau.html
@@ -148,11 +151,13 @@ https://chopsiiev-web.github.io/unsubscribed/repo/freevideo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freqtrade.html
 https://chopsiiev-web.github.io/unsubscribed/repo/future-agi.html
 https://chopsiiev-web.github.io/unsubscribed/repo/genoffice.html
+https://chopsiiev-web.github.io/unsubscribed/repo/gridcraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/gstack.html
 https://chopsiiev-web.github.io/unsubscribed/repo/handy.html
 https://chopsiiev-web.github.io/unsubscribed/repo/hanko.html
 https://chopsiiev-web.github.io/unsubscribed/repo/harbor.html
 https://chopsiiev-web.github.io/unsubscribed/repo/harper.html
+https://chopsiiev-web.github.io/unsubscribed/repo/hatchet.html
 https://chopsiiev-web.github.io/unsubscribed/repo/hex.html
 https://chopsiiev-web.github.io/unsubscribed/repo/hoppscotch.html
 https://chopsiiev-web.github.io/unsubscribed/repo/horizon.html
@@ -180,6 +185,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/logto.html
 https://chopsiiev-web.github.io/unsubscribed/repo/loki.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mailcraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mailflare.html
+https://chopsiiev-web.github.io/unsubscribed/repo/mangodisk.html
 https://chopsiiev-web.github.io/unsubscribed/repo/meshcentral.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mimik.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mineru.html
@@ -213,6 +219,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/openshot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opensign.html
 https://chopsiiev-web.github.io/unsubscribed/repo/orca.html
 https://chopsiiev-web.github.io/unsubscribed/repo/paca.html
+https://chopsiiev-web.github.io/unsubscribed/repo/pagekin.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pascal-editor.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pdfcraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/photocraft.html
@@ -292,3 +299,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-27.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-28.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-29.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-30.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2027-01-01.html

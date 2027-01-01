@@ -1,15 +1,15 @@
 # Open-source alternatives to Adobe After Effects
 
-EffectCraft is our top open-source alternative to Adobe After Effects. Verdict: Test first. 10,328 stars, last commit 31 December 2026.
+EffectCraft is our top open-source alternative to Adobe After Effects. Verdict: Test first. 10,343 stars, last commit 1 January 2027.
 
 Adobe After Effects costs $22.99 a month, yearly contract, read on its pricing page 23 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Adobe After Effects](https://www.adobe.com/products/aftereffects/plans.html) | $22.99 a month, yearly contract | — | — | — | — | — | — |
-| [EffectCraft](https://github.com/storytold/effectcraft) | No licence fee | Apache-2.0 | Desktop app | 10,328 | 205 | 31 December 2026 | Test first |
+| [EffectCraft](https://github.com/storytold/effectcraft) | No licence fee | Apache-2.0 | Desktop app | 10,343 | 205 | 1 January 2027 | Test first |
 
-Price from Adobe After Effects's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from Adobe After Effects's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 

@@ -1,15 +1,15 @@
 # Open-source alternatives to Vercel
 
-Dokploy is our top open-source alternative to Vercel. Verdict: Ready to switch. 39,343 stars, last commit 30 December 2026.
+Dokploy is our top open-source alternative to Vercel. Verdict: Ready to switch. 39,362 stars, last commit 1 January 2027.
 
 Vercel costs $20 a month on its own pricing page, read 27 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Vercel](https://vercel.com/pricing) | $20 a month | — | — | — | — | — | — |
-| [Dokploy](https://github.com/Dokploy/dokploy) | Read the licence | Custom | Your own server | 39,343 | 464 | 30 December 2026 | Ready to switch |
+| [Dokploy](https://github.com/Dokploy/dokploy) | Read the licence | Custom | Your own server | 39,362 | 473 | 1 January 2027 | Ready to switch |
 
-Price from Vercel's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from Vercel's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 

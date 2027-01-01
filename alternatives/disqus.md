@@ -9,7 +9,7 @@ Disqus costs $18 a month, billed yearly, read on its pricing page 30 December 20
 | [Disqus](https://disqus.com/pricing/) | $18 a month, billed yearly | — | — | — | — | — | — |
 | [Isso](https://github.com/isso-comments/isso) | No licence fee | MIT | Your own server | 5,314 | 150 | 30 December 2026 | Ready to switch |
 
-Price from Disqus's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from Disqus's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 

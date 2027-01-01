@@ -1,16 +1,16 @@
 # Open-source alternatives to Figma
 
-OpenPencil is our top open-source alternative to Figma. Verdict: Test first. 11,867 stars, last commit 31 December 2026.
+OpenPencil is our top open-source alternative to Figma. Verdict: Test first. 11,899 stars, last commit 31 December 2026.
 
 Figma costs $3 per user a month on its own pricing page, read 27 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Figma](https://www.figma.com/pricing/) | $3 per user a month | — | — | — | — | — | — |
-| [OpenPencil](https://github.com/open-pencil/open-pencil) | No licence fee | MIT | Desktop app | 11,867 | 124 | 31 December 2026 | Test first |
-| [OP Studio](https://github.com/ZSeven-W/op-studio) | No licence fee | MIT | Desktop app, Command line | 8,175 | 29 | 30 December 2026 | Test first |
+| [OpenPencil](https://github.com/open-pencil/open-pencil) | No licence fee | MIT | Desktop app | 11,899 | 130 | 31 December 2026 | Test first |
+| [OP Studio](https://github.com/ZSeven-W/op-studio) | No licence fee | MIT | Desktop app, Command line | 8,184 | 29 | 1 January 2027 | Test first |
 
-Price from Figma's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from Figma's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 

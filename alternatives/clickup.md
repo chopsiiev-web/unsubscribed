@@ -1,15 +1,15 @@
 # Open-source alternatives to ClickUp
 
-Paca is our top open-source alternative to ClickUp. Verdict: Test first. 2,255 stars, last commit 31 December 2026.
+Paca is our top open-source alternative to ClickUp. Verdict: Test first. 2,260 stars, last commit 1 January 2027.
 
 ClickUp costs $9 per user a month, billed yearly, read on its pricing page 24 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [ClickUp](https://clickup.com/pricing) | $9 per user a month, billed yearly | — | — | — | — | — | — |
-| [Paca](https://github.com/Paca-AI/paca) | No licence fee | Apache-2.0 | Your own server | 2,255 | 81 | 31 December 2026 | Test first |
+| [Paca](https://github.com/Paca-AI/paca) | No licence fee | Apache-2.0 | Your own server | 2,260 | 84 | 1 January 2027 | Test first |
 
-Price from ClickUp's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from ClickUp's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 

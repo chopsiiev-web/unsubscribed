@@ -1,18 +1,18 @@
 # Open-source alternatives to DocuSign eSignature
 
-Documenso is our top open-source alternative to DocuSign eSignature. Verdict: Ready to switch. 16,232 stars, last commit 22 December 2026.
+Documenso is our top open-source alternative to DocuSign eSignature. Verdict: Ready to switch. 16,241 stars, last commit 22 December 2026.
 
 DocuSign eSignature costs 9 € a month, billed yearly, read on its pricing page 23 December 2026. We've reviewed 4 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [DocuSign eSignature](https://www.docusign.com/products-and-pricing) | 9 € a month, billed yearly | — | — | — | — | — | — |
-| [Documenso](https://github.com/documenso/documenso) | No licence fee | AGPL-3.0 | Your own server | 16,232 | 196 | 22 December 2026 | Ready to switch |
-| [OpenSign](https://github.com/OpenSignLabs/OpenSign) | Read the licence | Custom | Your own server | 7,483 | 37 | 21 December 2026 | Ready to switch |
-| [SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) | No licence fee | MIT | Your own server | 4,451 | 30 | 22 December 2026 | Ready to switch |
-| [DocuSeal](https://github.com/docusealco/docuseal) | No licence fee | AGPL-3.0 | Your own server, Mobile app | 19,440 | 6 | 28 December 2026 | Test first |
+| [Documenso](https://github.com/documenso/documenso) | No licence fee | AGPL-3.0 | Your own server | 16,241 | 196 | 22 December 2026 | Ready to switch |
+| [OpenSign](https://github.com/OpenSignLabs/OpenSign) | Read the licence | Custom | Your own server | 7,487 | 37 | 31 December 2026 | Ready to switch |
+| [SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) | No licence fee | MIT | Your own server | 4,455 | 30 | 22 December 2026 | Ready to switch |
+| [DocuSeal](https://github.com/docusealco/docuseal) | No licence fee | AGPL-3.0 | Your own server, Mobile app | 19,445 | 6 | 28 December 2026 | Test first |
 
-Price from DocuSign eSignature's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from DocuSign eSignature's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 

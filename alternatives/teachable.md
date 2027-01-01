@@ -9,7 +9,7 @@ Teachable costs $29 a month, billed yearly, read on its pricing page 27 December
 | [Teachable](https://teachable.com/pricing) | $29 a month, billed yearly | — | — | — | — | — | — |
 | [Frappe Learning](https://github.com/frappe/lms) | No licence fee | AGPL-3.0 | Your own server | 3,597 | 112 | 31 December 2026 | Test first |
 
-Price from Teachable's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from Teachable's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 

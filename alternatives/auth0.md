@@ -1,18 +1,18 @@
 # Open-source alternatives to Auth0
 
-SuperTokens is our top open-source alternative to Auth0. Verdict: Ready to switch. 15,340 stars, last commit 18 December 2026.
+SuperTokens is our top open-source alternative to Auth0. Verdict: Ready to switch. 15,339 stars, last commit 18 December 2026.
 
 Auth0 costs $35 a month on its own pricing page, read 30 December 2026. We've reviewed 4 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Auth0](https://auth0.com/pricing) | $35 a month | — | — | — | — | — | — |
-| [SuperTokens](https://github.com/supertokens/supertokens-core) | Read the licence | Custom | Your own server | 15,340 | 51 | 18 December 2026 | Ready to switch |
-| [Logto](https://github.com/logto-io/logto) | No licence fee | MPL-2.0 | Your own server | 15,107 | 145 | 31 December 2026 | Ready to switch |
-| [Hanko](https://github.com/teamhanko/hanko) | No licence fee | AGPL-3.0 | Your own server | 9,106 | 70 | 17 December 2026 | Ready to switch |
+| [SuperTokens](https://github.com/supertokens/supertokens-core) | Read the licence | Custom | Your own server | 15,339 | 51 | 18 December 2026 | Ready to switch |
+| [Logto](https://github.com/logto-io/logto) | No licence fee | MPL-2.0 | Your own server | 15,108 | 145 | 31 December 2026 | Ready to switch |
+| [Hanko](https://github.com/teamhanko/hanko) | No licence fee | AGPL-3.0 | Your own server | 9,105 | 70 | 17 December 2026 | Ready to switch |
 | [Authgear](https://github.com/authgear/authgear-server) | No licence fee | Apache-2.0 | Your own server | 2,192 | 57 | 23 December 2026 | Test first |
 
-Price from Auth0's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from Auth0's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 

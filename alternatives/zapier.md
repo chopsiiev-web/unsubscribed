@@ -1,15 +1,15 @@
 # Open-source alternatives to Zapier
 
-n8n is our top open-source alternative to Zapier on GitHub. Verdict: Ready to switch. 216,116 stars, last commit 31 December 2026.
+n8n is our top open-source alternative to Zapier on GitHub. Verdict: Ready to switch. 216,187 stars, last commit 1 January 2027.
 
 Zapier costs $19.99 a month, billed yearly, read on its pricing page 24 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Zapier](https://zapier.com/pricing) | $19.99 a month, billed yearly | — | — | — | — | — | — |
-| [n8n](https://github.com/n8n-io/n8n) | Read the licence | Custom | Your own server | 216,116 | 933 | 31 December 2026 | Ready to switch |
+| [n8n](https://github.com/n8n-io/n8n) | Read the licence | Custom | Your own server | 216,187 | 933 | 1 January 2027 | Ready to switch |
 
-Price from Zapier's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from Zapier's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 

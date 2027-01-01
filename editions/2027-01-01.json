@@ -1,0 +1,468 @@
+[
+ {
+  "title": "Hatchet",
+  "intro": "Open source engine for background jobs and durable workflows, for developers who want to host it themselves.",
+  "kind": "try",
+  "body": "Hatchet Cloud starts at $425 a month, and you have to sign up for a year. The README says you can self-host the same platform with the CLI and Docker. Then it's your server and your upkeep, and there's nobody to call when it breaks. Cloud also adds SSO and multi-region deployments, according to the README. 97 people have worked on it and the last commit was yesterday. It got 35 stars today. On a normal day it gets about 8.",
+  "verdict": "If you can run Docker, self-host it next to Cloud and try both before you sign the contract.",
+  "other_side": "Keep paying if you need SSO or multi-region and don't want to run that yourself.",
+  "facts": {
+   "repo": "hatchet-dev/hatchet",
+   "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+   "language": "Go",
+   "stars": 8866,
+   "starsSince": 35,
+   "created": "2023-12-15",
+   "last_commit": "2026-12-31",
+   "license": "MIT",
+   "contributors": 97,
+   "commits": 4209,
+   "days_old": 1113,
+   "days_since_commit": 1,
+   "issues_ever": 621,
+   "stars_per_issue": 14,
+   "replaces": "Hatchet Cloud",
+   "plan": "Volume plan",
+   "price": "$425",
+   "per": "month",
+   "price_quote": "Plans start at$425 a month",
+   "billing": "contract",
+   "pricing_url": "https://hatchet.run/pricing",
+   "readme_excerpt": "              ### An orchestration engine for background tasks, AI agents, and durable workflows [ ](https://docs.hatchet.run) [ ](https://opensource.org/licenses/MIT) [ ](https://pkg.go.dev/github.com/hatchet-dev/hatchet) [ ](https://www.npmjs.com/package/@hatchet-dev/typescript-sdk) [ ](https://hatchet.run/discord) [ ](https://twitter.com/hatchet_dev) [ ](https://github.com/hatchet-dev/hatchet)    Hatchet Cloud  ·  Documentation  ·  Website  ·  Issues      ### What is Hatchet? Hatchet is a platform for orchestrating background tasks, AI agents, and durable workflows at scale. It supports applications written in Python, TypeScript, Go and Ruby, and can be used as a service through [Hatchet Cloud](https://cloud.hatchet.run?utm_source=github&utm_medium=readme) or [self-hosting](https://docs.hatchet.run/self-hosting). Hatchet provides a full platform for queuing, automatic retries, durability, real-time monitoring, alerting, and logging. ### Get started quickly The fastest way to get started with Hatchet is signing up for [Hatchet Cloud](https://cloud.hatchet.run?utm_source=github&utm_medium=readme) to try it out! We recommend this even if you plan on self-hosting, so you can have a look at what a fully-deployed Hatchet platform looks like. To run Hatchet locally, the fastest path for setup is to install the Hatchet CLI (on MacOS, Linux or WSL) - note that this requires [Docker](https://www.docker.com/get-started) installed locally to work: ```sh curl -fsSL https://install.hatc",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "strongest_verdict": "cancel",
+   "stars_today": 35,
+   "stars_average_day": 8,
+   "forks_today": 8,
+   "forks_average_day_before": 1.8,
+   "commits_last_12_weeks": 520,
+   "commits_last_full_week": 21,
+   "issues_opened_last_days": 29,
+   "issue_window_days": 30,
+   "owner_public_repos": 34,
+   "owner_stars_all_repos": 10059,
+   "owner_other_top_repos": [
+    [
+     "icepick",
+     572
+    ],
+    [
+     "durable-execution-the-hard-way",
+     177
+    ],
+    [
+     "brickie",
+     155
+    ]
+   ],
+   "needs_paid_keys": false,
+   "keys_quote": "To run Hatchet locally, the fastest path for setup is to install the Hatchet CLI (on MacOS, Linux or WSL) - note that this requires [Docker](https://www.docker.com/get-started) installed locally to work"
+  },
+  "tags": {
+   "domain": "Automation",
+   "audience": "Company",
+   "runs": [
+    "Your own server",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Go",
+    86.2
+   ],
+   [
+    "PLpgSQL",
+    10.4
+   ],
+   [
+    "TypeScript",
+    1.1
+   ],
+   [
+    "Shell",
+    1.1
+   ],
+   [
+    "Python",
+    0.5
+   ],
+   [
+    "HTML",
+    0.4
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Firecrawl",
+  "intro": "The open source code behind Firecrawl, which turns web pages into clean Markdown that AI agents can read.",
+  "kind": "cancel",
+  "body": "Firecrawl Cloud's Hobby plan is $16 a month and you have to pay for the whole year up front. This repo has Firecrawl Local, which is one binary you run on your own machine, and it scrapes and crawls from there without a server or a key. The full server is in there too if you want to self-host it with Docker Compose. Search and Alexandria are still Cloud only.\n\nIt got 1,189 stars today. On a normal day it gets about 230.",
+  "verdict": "If you mostly just scrape and crawl pages, you can cancel Firecrawl Cloud, because the local version does that on your own machine.",
+  "other_side": "Keep paying if your agents need search or Alexandria.",
+  "facts": {
+   "repo": "firecrawl/firecrawl",
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "language": "TypeScript",
+   "stars": 227645,
+   "starsSince": 1189,
+   "created": "2024-04-15",
+   "last_commit": "2026-12-31",
+   "license": "AGPL-3.0",
+   "contributors": 183,
+   "commits": 7184,
+   "days_old": 991,
+   "days_since_commit": 1,
+   "issues_ever": 1000,
+   "stars_per_issue": 228,
+   "replaces": "Firecrawl Cloud",
+   "plan": "Hobby",
+   "price": "$16",
+   "per": "month",
+   "price_quote": "Hobby: $19/month billed monthly ($16/month billed annually), 15,000 credits/month",
+   "billing": "yearly",
+   "pricing_url": "https://www.firecrawl.dev/pricing",
+   "readme_excerpt": "                                                               --- # **🔥 Firecrawl** **Knowledge infrastructure to make your agents smarter.** Firecrawl connects your agents to the web, and to [Alexandria](#alexandria), our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use. You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three. - **[Firecrawl Local](#firecrawl-local).** One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API on localhost. - **[Firecrawl Cloud](#firecrawl-cloud).** Everything Local does, at scale, with nothing to run. Cloud adds search and [Alexandria](https://alexandria.firecrawl.dev). - **[Self-hosting](#self-hosting).** Deploy the full Firecrawl server from `apps/api` on your own infrastructure. Try it now, with no signup or API key: ```bash npx -y firecrawl-cli@latest scrape https://firecrawl.dev ``` _Pst. Hey, you, join our stargazers :)_       --- ## Firecrawl Cloud Firecrawl Cloud runs everything Firecrawl Local does at scale, with no browser or machine of your own to look after. It also adds search, [Alexandria](#alexandria), Interact and Agent, all through a single API. - **Wo",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "strongest_verdict": "cancel",
+   "stars_today": 1189,
+   "stars_average_day": 230,
+   "forks_today": 29,
+   "forks_average_day_before": 26.2,
+   "commits_last_12_weeks": 699,
+   "commits_last_full_week": 9,
+   "issues_opened_last_days": 111,
+   "issue_window_days": 21,
+   "owner_public_repos": 104,
+   "owner_stars_all_repos": 328235,
+   "owner_other_top_repos": [
+    [
+     "open-lovable",
+     29121
+    ],
+    [
+     "anydoc",
+     24156
+    ],
+    [
+     "pdf-inspector",
+     20542
+    ]
+   ],
+   "needs_paid_keys": false,
+   "keys_quote": "Firecrawl Local scrapes, crawls and maps from your own machine without a database, queue or container, and it reaches Firecrawl Cloud when your AI agents need search or Alexandria."
+  },
+  "tags": {
+   "domain": "AI assistants & agents",
+   "audience": "Company",
+   "runs": [
+    "Your own server",
+    "Command line"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    73.2
+   ],
+   [
+    "Python",
+    10.1
+   ],
+   [
+    "Rust",
+    5.2
+   ],
+   [
+    "Java",
+    2.8
+   ],
+   [
+    "PHP",
+    2.2
+   ],
+   [
+    "Elixir",
+    1.7
+   ]
+  ],
+  "image": null
+ },
+ {
+  "title": "Pagekin",
+  "intro": "A free desktop app for people who write long novels or web serials, with an AI that helps while you write.",
+  "kind": "try",
+  "body": "Sudowrite's Hobby & Student plan is $10 a month. Pagekin is a free app for planning and revising long novels, and it runs on your own computer, so there's no server to run. You still need a model, either a cloud API key or Ollama on your own machine. The installers aren't signed, so your system may warn you or block them. It got 97 stars today. On a normal day it gets about 21.",
+  "verdict": "If you write long serials and already have a model to plug in, try Pagekin next to Sudowrite.",
+  "other_side": "Keep paying if you want a signed app that just works and you don't want to set up a model yourself.",
+  "facts": {
+   "repo": "EthanYoQ/Pagekin",
+   "description": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.",
+   "language": "TypeScript",
+   "stars": 4151,
+   "starsSince": 97,
+   "created": "2026-06-20",
+   "last_commit": "2027-01-01",
+   "license": "GPL-3.0",
+   "contributors": 19,
+   "commits": 9112,
+   "days_old": 195,
+   "days_since_commit": 0,
+   "issues_ever": 716,
+   "stars_per_issue": 6,
+   "replaces": "Sudowrite",
+   "plan": "Hobby & Student",
+   "price": "$10",
+   "per": "month",
+   "price_quote": "### $10 per month ### 300,000 credits per month",
+   "pricing_url": "https://www.sudowrite.com/pricing",
+   "readme_excerpt": "  [English](README_en.md) | **中文** | [日本語](README_ja.md)   # 书童 Pagekin **作者主导的开源 AI 长篇写作软件：你主笔，书童打下手。** 免费 · Windows / macOS / Linux（预览） · 作品存在本机 · 接你自己的模型（DeepSeek、OpenAI、Gemini，或 Ollama 本地模型）                          原名「AI 小说作家 / AI Novel Writer」          > [!TIP] > **先点右上角的 ⭐ Star 收藏书童，下次找得到。** 你的 Star 也会让更多写长篇的作者在 GitHub 上看到它。想收到新版本通知，再点 Watch → Custom → Releases。 ## 为什么用书童 **写小说的人：** - **每一步由你拍板。** AI 起草，改稿逐段和原稿对比，你决定留哪一版，AI 不会直接覆盖你的文字。 - **写到第 100 章，还记得第 3 章。** 人物状态按章取值，伏笔到期会提醒，章节蓝图先把每章想清楚。 - **装好就能写。** 下载安装包，添加一个模型（云端 API Key 或本机 Ollama 地址），新建作品。旧稿可以导入接着写。 **做 AI 工具的人：** - **一个产品观点：** 写长篇的 AI 不该一键生成，作者应该主导每一步。 - **开源的长篇状态管理：** 章节蓝图、按章回溯的人物状态和关系、带到期章节的伏笔线索，每章按需组装上下文，不靠一段越来越长的对话。 - **本地优先，模型自选：** 作品存在本机的作品文件夹和 SQLite 数据库，支持 OpenAI 兼容、OpenAI Responses、Gemini、Anthropic 协议，可以用 Ollama 全本地运行。GPL-3.0。 ## 三步开始 1. 从 [Releases](https://github.com/EthanYoQ/Pagekin/releases/latest) 下载对应系统的安装包（Windows 也可以 `winget install --id EthanYoQ.Pagekin --exact --source winget`）。打不开时看[安装指南](docs/guide/install.zh.md)。 2. 在设置里添加一个模型：填服务商、模型名和 API Key，或填本机 Ollama 地址。 3. 新建作品，按「设定 → 架构 → 蓝图 → 正文」往下写。     安装包与系统提示   | 系统 | 安装包 | | --- | --- | | Windows x64 | `ai-novel-writer-setup- .exe` | | macOS Apple Silicon（M1 到 M4 等） | `ai-novel-writer-mac-arm64- -installer.dmg` | | macOS Intel | `ai-novel-writer-mac-x64- -installer.dmg` | | Ubuntu 24.04（预览，x64） | `ai-novel-writer-linux-x64- .deb` | Windows 安装程序未进行代码签名，可能提示未知发布者。Mac 安装包为 ad-hoc 签名，未使用 Developer ID 签名或公证，Gatekeeper 可能阻止打开。请确认安装包来自本项目的官方 GitHub",
+   "url": "https://github.com/EthanYoQ/Pagekin",
+   "strongest_verdict": "try",
+   "stars_today": 97,
+   "stars_average_day": 21,
+   "forks_today": 0,
+   "forks_average_day_before": 3.2,
+   "commits_last_12_weeks": 6204,
+   "commits_last_full_week": 180,
+   "issues_opened_last_days": 185,
+   "issue_window_days": 24,
+   "owner_public_repos": 14,
+   "owner_stars_all_repos": 4418,
+   "owner_other_top_repos": [
+    [
+     "agent-xiaohongshu-workbench",
+     188
+    ]
+   ],
+   "needs_paid_keys": true,
+   "keys_quote": "在设置里添加一个模型：填服务商、模型名和 API Key，或填本机 Ollama 地址。"
+  },
+  "tags": {
+   "domain": "Docs & office",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": true
+  },
+  "langs": [
+   [
+    "TypeScript",
+    80.0
+   ],
+   [
+    "JavaScript",
+    17.9
+   ],
+   [
+    "PowerShell",
+    1.0
+   ],
+   [
+    "CSS",
+    0.8
+   ],
+   [
+    "C#",
+    0.1
+   ]
+  ],
+  "image": {
+   "src": "img/ethanyoq__pagekin.jpg",
+   "from": "https://raw.githubusercontent.com/EthanYoQ/Pagekin/HEAD/docs/assets/readme/pagekin-1.5.3-timeline-zh.gif",
+   "w": 1400,
+   "h": 787
+  }
+ },
+ {
+  "title": "GridCraft",
+  "intro": "An open-source spreadsheet app in Rust for desktop and browser, for people who want Excel without a subscription.",
+  "kind": "try",
+  "body": "Microsoft 365 Personal costs $9.99 a month. GridCraft is a desktop spreadsheet you download from the GitHub releases, and it also runs in the browser. It's free and you don't need a server for it.\n\nThe README calls it alpha and says it's about 50% ready for real work. Getting real XLSX files to come through right is still on their roadmap.\n\nIt's made by the team behind photocraft, and 193 people have worked on it so far.",
+  "verdict": "Run it on your own workbooks next to Excel before you cancel anything.",
+  "other_side": "Keep paying if you send .xlsx files back and forth with other people every day.",
+  "facts": {
+   "repo": "storytold/gridcraft",
+   "description": "GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.",
+   "language": "Rust",
+   "stars": 8543,
+   "starsSince": 31,
+   "created": "2026-10-07",
+   "last_commit": "2026-12-31",
+   "license": "Apache-2.0",
+   "contributors": 193,
+   "commits": 5611,
+   "days_old": 86,
+   "days_since_commit": 1,
+   "issues_ever": 1000,
+   "stars_per_issue": 9,
+   "replaces": "Microsoft Excel",
+   "plan": "Microsoft 365 Personal",
+   "price": "$9.99",
+   "per": "month",
+   "price_quote": "Microsoft 365 Personal $9.99 $6.99/first month",
+   "pricing_url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+   "readme_excerpt": "                       GridCraft     Spreadsheets and data; an open-source, high-performance modern spreadsheet application, built in pure Rust.      A fast, open-source, clean-room take on modern spreadsheet workflows. It runs natively on macOS, Windows, Linux and BSD, and in the browser via WebAssembly.   By the ArtCraft team.                                      GridCraft on getartcraft.com   ·  ArtCraft  ·  All Crafting Apps             Quarterly Sales Dashboard : a table with a totals row, conditional formatting, sparklines and two live charts — built entirely from GridCraft commands ( File → New → Sample ).    > [!NOTE] > **ArtCraft is a community of artists from all walks of life.** Painters, photographers, > filmmakers, illustrators, designers, animators, hobbyists, and people who picked up a pencil > last week. If you make things, you're one of us. **[Come say hi on Discord](https://discord.gg/artcraft).**    A look around  ·  Why GridCraft  ·  Quick start  ·  For agents  ·  Architecture  ·  Roadmap  ·  The Crafting Apps  ·  License and credits    ## A look around          Formatting.  Accounting formats, cell styles, conditional rules and colour scales, frozen headers and a bar chart.         Formulas.  500+ functions, dynamic arrays, LET and LAMBDA, structured table references.             Dark mode  and the Insert tab: tables, charts, sparklines, pictures, shapes, links and comments.         Pivot tables.  Field list, filters, layouts, date grouping and show-value",
+   "url": "https://github.com/storytold/gridcraft",
+   "strongest_verdict": "try",
+   "stars_today": 31,
+   "stars_average_day": 99,
+   "forks_today": 2,
+   "forks_average_day_before": 9.7,
+   "commits_last_12_weeks": 3300,
+   "commits_last_full_week": 105,
+   "issues_opened_last_days": 168,
+   "issue_window_days": 13,
+   "owner_public_repos": 82,
+   "owner_stars_all_repos": 353931,
+   "owner_other_top_repos": [
+    [
+     "photocraft",
+     87227
+    ],
+    [
+     "craft-anything",
+     57922
+    ],
+    [
+     "artcraft",
+     44751
+    ]
+   ],
+   "needs_paid_keys": false,
+   "keys_quote": "One Rust codebase for desktop and the web. No subscription, no licence server, no telemetry."
+  },
+  "tags": {
+   "domain": "Docs & office",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    98.3
+   ],
+   [
+    "Python",
+    0.8
+   ],
+   [
+    "Shell",
+    0.5
+   ],
+   [
+    "PowerShell",
+    0.4
+   ]
+  ],
+  "image": {
+   "src": "img/storytold__gridcraft.jpg",
+   "from": "https://raw.githubusercontent.com/storytold/gridcraft/HEAD/docs/images/hero-sales.png",
+   "w": 1400,
+   "h": 875
+  }
+ },
+ {
+  "title": "MangoDisk",
+  "intro": "A free, open-source desktop app that finds the caches and leftover files taking up space on your disk.",
+  "kind": "try",
+  "body": "CleanMyMac 5 costs $3.33 a month, and that's only if you pay for the whole year up front. MangoDisk is a desktop app from the people who made MoneyPrinterTurbo. The README says the core features are free, and it runs on your own machine.\n\nIt picked up 148 stars today.\n\nThe repo is about five months old and there's nobody doing support for it. Back up anything you care about before you let it clean.",
+  "verdict": "Worth trying MangoDisk before the yearly CleanMyMac renewal comes up.",
+  "other_side": "Keep paying if you want a company to answer when a cleanup goes wrong.",
+  "facts": {
+   "repo": "harry0703/MangoDisk",
+   "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
+   "language": "Rust",
+   "stars": 8358,
+   "starsSince": 148,
+   "created": "2026-08-01",
+   "last_commit": "2026-12-26",
+   "license": "GPL-3.0",
+   "contributors": 7,
+   "commits": 531,
+   "days_old": 153,
+   "days_since_commit": 6,
+   "issues_ever": 128,
+   "stars_per_issue": 65,
+   "replaces": "CleanMyMac",
+   "plan": "CleanMyMac 5 Annual, Plan for 1 Mac",
+   "price": "$3.33",
+   "per": "month",
+   "price_quote": "Plan for 1 Mac $3.33/month",
+   "billing": "yearly",
+   "pricing_url": "https://macpaw.com/store/cleanmymac",
+   "readme_excerpt": "    MangoDisk    Open-source disk cleanup and storage analysis for  macOS ,  Windows , and  Linux     English ·  简体中文  ·  繁體中文  ·  日本語  ·  한국어  ·  Русский  ·  Português (Brasil)                                                   GitHub Releases  ·  Installation guide    ## What MangoDisk Can Do ### Storage #### 1. Deep Cleanup Find caches, build artifacts, and local AI models left by apps and developer tools, even in hidden folders. - **System and user caches**: Clear temporary system files, diagnostic data, and caches that can be rebuilt. - **Application caches**: Clear caches, logs, update packages, and temporary files left by apps. - **Browser data**: Clear caches and temporary web data from Chrome, Edge, Firefox, Brave, Arc, Opera, and other browsers. - **Developer tools and Xcode**: Clear caches from package managers, IDEs, and compilers, as well as Xcode development data. - **Container caches**: Remove unused build caches and other data that Docker and similar tools can regenerate. - **Project build artifacts**: Clean up regenerable dependencies, caches, and build directories from Node.js, Rust, Gradle, Swift, Python, .NET, Godot, CMake, and other projects. - **AI tools**: Remove caches, old logs, and temporary downloads from ChatGPT, Codex, Claude, and similar apps. - **AI models**: Check how much space local models in Ollama, LM Studio, Hugging Face, and ComfyUI use. Choose which models to remove. You’ll need to download any deleted models you want to use later. - **Ap",
+   "url": "https://github.com/harry0703/MangoDisk",
+   "strongest_verdict": "try",
+   "stars_today": 148,
+   "stars_average_day": 55,
+   "forks_today": 3,
+   "forks_average_day_before": 3.4,
+   "commits_last_12_weeks": 268,
+   "commits_last_full_week": 1,
+   "issues_opened_last_days": 38,
+   "issue_window_days": 30,
+   "owner_public_repos": 7,
+   "owner_stars_all_repos": 162737,
+   "owner_other_top_repos": [
+    [
+     "MoneyPrinterTurbo",
+     151667
+    ],
+    [
+     "AudioNotes",
+     2599
+    ]
+   ],
+   "needs_paid_keys": false,
+   "keys_quote": "All core features are free for personal and commercial use under GPL-3.0."
+  },
+  "tags": {
+   "domain": "Other",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Rust",
+    71.6
+   ],
+   [
+    "TypeScript",
+    16.4
+   ],
+   [
+    "Vue",
+    10.5
+   ],
+   [
+    "CSS",
+    0.4
+   ],
+   [
+    "JavaScript",
+    0.4
+   ],
+   [
+    "C++",
+    0.3
+   ]
+  ],
+  "image": {
+   "src": "img/harry0703__mangodisk.jpg",
+   "from": "https://assets.mangodisk.app/images/screenshots/en/light-00-overview.jpg?ver=3.0.0",
+   "w": 1400,
+   "h": 973
+  }
+ }
+]

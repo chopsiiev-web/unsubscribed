@@ -1,15 +1,15 @@
 # Open-source alternatives to Algolia
 
-Typesense is our top open-source alternative to Algolia on GitHub. Verdict: Ready to switch. 27,311 stars, last commit 14 December 2026.
+Typesense is our top open-source alternative to Algolia on GitHub. Verdict: Ready to switch. 27,312 stars, last commit 14 December 2026.
 
 Algolia costs $0.50 a month on its own pricing page, read 31 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Algolia](https://www.algolia.com/pricing/) | $0.50 a month | — | — | — | — | — | — |
-| [Typesense](https://github.com/typesense/typesense) | No licence fee | GPL-3.0 | Your own server | 27,311 | 60 | 14 December 2026 | Ready to switch |
+| [Typesense](https://github.com/typesense/typesense) | No licence fee | GPL-3.0 | Your own server | 27,312 | 60 | 14 December 2026 | Ready to switch |
 
-Price from Algolia's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from Algolia's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 

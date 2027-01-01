@@ -1,15 +1,15 @@
 # Open-source alternatives to Mixpanel
 
-OpenPanel is our top open-source alternative to Mixpanel. Verdict: Ready to switch. 7,444 stars, last commit 22 December 2026.
+OpenPanel is our top open-source alternative to Mixpanel. Verdict: Ready to switch. 7,446 stars, last commit 22 December 2026.
 
 Mixpanel costs $50 a month, at 2.5M events, read on its pricing page 29 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Mixpanel](https://mixpanel.com/pricing/) | $50 a month, at 2.5M events | — | — | — | — | — | — |
-| [OpenPanel](https://github.com/Openpanel-dev/openpanel) | No licence fee | AGPL-3.0 | Your own server | 7,444 | 60 | 22 December 2026 | Ready to switch |
+| [OpenPanel](https://github.com/Openpanel-dev/openpanel) | No licence fee | AGPL-3.0 | Your own server | 7,446 | 60 | 22 December 2026 | Ready to switch |
 
-Price from Mixpanel's own pricing page. Repo numbers from GitHub, refreshed 30 December 2026.
+Price from Mixpanel's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
 
 ## Questions people ask
 
