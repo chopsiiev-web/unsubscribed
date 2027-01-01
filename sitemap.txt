@@ -116,6 +116,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/bigcapital.html
 https://chopsiiev-web.github.io/unsubscribed/repo/bknd.html
 https://chopsiiev-web.github.io/unsubscribed/repo/brightbean-studio.html
 https://chopsiiev-web.github.io/unsubscribed/repo/bruno.html
+https://chopsiiev-web.github.io/unsubscribed/repo/canvix.html
 https://chopsiiev-web.github.io/unsubscribed/repo/cap.html
 https://chopsiiev-web.github.io/unsubscribed/repo/chatwoot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/claude-code-security-review.html
@@ -151,6 +152,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/freevideo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/freqtrade.html
 https://chopsiiev-web.github.io/unsubscribed/repo/future-agi.html
 https://chopsiiev-web.github.io/unsubscribed/repo/genoffice.html
+https://chopsiiev-web.github.io/unsubscribed/repo/gramax.html
 https://chopsiiev-web.github.io/unsubscribed/repo/gridcraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/gstack.html
 https://chopsiiev-web.github.io/unsubscribed/repo/handy.html
@@ -228,6 +230,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/piko.html
 https://chopsiiev-web.github.io/unsubscribed/repo/plane.html
 https://chopsiiev-web.github.io/unsubscribed/repo/promptfoo.html
 https://chopsiiev-web.github.io/unsubscribed/repo/quiet.html
+https://chopsiiev-web.github.io/unsubscribed/repo/quill-forms.html
 https://chopsiiev-web.github.io/unsubscribed/repo/reactive-resume.html
 https://chopsiiev-web.github.io/unsubscribed/repo/rocket-chat.html
 https://chopsiiev-web.github.io/unsubscribed/repo/rustdesk.html
@@ -245,6 +248,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/supertokens.html
 https://chopsiiev-web.github.io/unsubscribed/repo/supoclip.html
 https://chopsiiev-web.github.io/unsubscribed/repo/sure.html
 https://chopsiiev-web.github.io/unsubscribed/repo/tapflow.html
+https://chopsiiev-web.github.io/unsubscribed/repo/temps.html
 https://chopsiiev-web.github.io/unsubscribed/repo/trivy.html
 https://chopsiiev-web.github.io/unsubscribed/repo/twenty.html
 https://chopsiiev-web.github.io/unsubscribed/repo/typesense.html
