@@ -18,6 +18,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/botpress.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/browserstack.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/buffer.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/canva.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/chatgpt-business.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/chatgpt-plus.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/claude-code.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/cleanmymac.html
