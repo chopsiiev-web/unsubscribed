@@ -1,15 +1,15 @@
 # Open-source alternatives to Pushbullet Pro
 
-NectarLink is our top open-source alternative to Pushbullet Pro on GitHub. Verdict: Test first. 11,624 stars, last commit 1 January 2027.
+NectarLink is our top open-source alternative to Pushbullet Pro on GitHub. Verdict: Test first. 11,741 stars, last commit 2 January 2027.
 
 Pushbullet Pro costs $39.99 a year on its own pricing page, read 30 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Pushbullet Pro](https://www.pushbullet.com/pro) | $39.99 a year | — | — | — | — | — | — |
-| [NectarLink](https://github.com/thtbee/nectarlink) | No licence fee | GPL-3.0 | Desktop app, Mobile app | 11,624 | 66 | 1 January 2027 | Test first |
+| [NectarLink](https://github.com/thtbee/nectarlink) | No licence fee | GPL-3.0 | Desktop app, Mobile app | 11,741 | 67 | 2 January 2027 | Test first |
 
-Price from Pushbullet Pro's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Pushbullet Pro's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

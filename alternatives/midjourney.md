@@ -1,15 +1,15 @@
 # Open-source alternatives to Midjourney
 
-Invoke is our top open-source alternative to Midjourney on GitHub. Verdict: Test first. 29,542 stars, last commit 1 January 2027.
+Invoke is our top open-source alternative to Midjourney on GitHub. Verdict: Test first. 29,555 stars, last commit 2 January 2027.
 
 Midjourney costs $10 a month on its own pricing page, read 22 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Midjourney](https://docs.midjourney.com/docs/plans) | $10 a month | — | — | — | — | — | — |
-| [Invoke](https://github.com/invoke-ai/InvokeAI) | No licence fee | Apache-2.0 | Desktop app, Your own server | 29,542 | 456 | 1 January 2027 | Test first |
+| [Invoke](https://github.com/invoke-ai/InvokeAI) | No licence fee | Apache-2.0 | Desktop app, Your own server | 29,555 | 457 | 2 January 2027 | Test first |
 
-Price from Midjourney's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Midjourney's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

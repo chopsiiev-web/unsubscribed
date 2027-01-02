@@ -1,15 +1,15 @@
 # Open-source alternatives to Feedly Pro+
 
-Horizon is our top open-source alternative to Feedly Pro+. Verdict: Test first. 25,078 stars, last commit 1 January 2027.
+Horizon is our top open-source alternative to Feedly Pro+. Verdict: Test first. 25,372 stars, last commit 2 January 2027.
 
 Feedly Pro+ costs €8 a month, billed yearly, read on its pricing page 28 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Feedly Pro+](https://feedly.com/i/pro) | €8 a month, billed yearly | — | — | — | — | — | — |
-| [Horizon](https://github.com/Thysrael/Horizon) | No licence fee · bring your own key or account | MIT | Command line, Your own server | 25,078 | 124 | 1 January 2027 | Test first |
+| [Horizon](https://github.com/Thysrael/Horizon) | No licence fee · bring your own key or account | MIT | Command line, Your own server | 25,372 | 134 | 2 January 2027 | Test first |
 
-Price from Feedly Pro+'s own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Feedly Pro+'s own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

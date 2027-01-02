@@ -45,7 +45,9 @@
      "auth-wiki",
      212
     ]
-   ]
+   ],
+   "price_at": "500 monthly active users",
+   "price_read": "2027-01-01"
   },
   "tags": {
    "domain": "Security & privacy",
@@ -135,7 +137,9 @@
      11751
     ]
    ],
-   "billing": "yearly"
+   "billing": "yearly",
+   "price_each": "host",
+   "price_read": "2027-01-01"
   },
   "tags": {
    "domain": "Hosting & DevOps",

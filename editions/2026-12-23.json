@@ -363,8 +363,8 @@
   "title": "Open Code Review",
   "intro": "Alibaba's open source AI code review tool, and the reviews run on whatever model you point it at.",
   "kind": "try",
-  "body": "CodeRabbit Essentials is listed at $5. Open Code Review reads your Git diffs and sends the changed files to an LLM agent, and the agent leaves comments on specific lines.\n\nThe README says it ran inside the company for two years and tens of thousands of developers used it there. 254 people have contributed to it and someone pushed a commit today.\n\nYou have to set up your own model endpoint and pay for the tokens yourself. With a saving this small, the token bill eats into it.",
-  "verdict": "If you already pay for an OpenAI or Anthropic key, run it next to CodeRabbit for a while. When the token bill comes out smaller than the plan, cancel the plan.",
+  "body": "CodeRabbit Essentials charges $1 for every 25 files it reviews. Open Code Review reads your Git diffs and sends the changed files to an LLM agent, and the agent leaves comments on specific lines.\n\nThe README says it ran inside the company for two years and tens of thousands of developers used it there. 254 people have contributed to it and someone pushed a commit today.\n\nYou have to set up your own model endpoint and pay for the tokens yourself. CodeRabbit is cheap on small pull requests, so the token bill can eat the saving.",
+  "verdict": "If you already pay for an OpenAI or Anthropic key, run it next to CodeRabbit for a while. When the token bill comes out smaller than CodeRabbit's, cancel CodeRabbit.",
   "other_side": "Keep paying if you don't want to set up a CLI and look after a model endpoint yourself.",
   "facts": {
    "repo": "alibaba/open-code-review",
@@ -383,9 +383,9 @@
    "stars_per_issue": 83,
    "replaces": "CodeRabbit",
    "plan": "Essentials",
-   "price": "$5",
-   "per": "month",
-   "price_quote": "Standard rates only. Add-ons are billed separately. | 5 Carrots ($5)",
+   "price": "$1",
+   "per": "use",
+   "price_quote": "1 Carrot = $1 | Essentials 1 Carrot per 25 files",
    "pricing_url": "https://www.coderabbit.ai/pricing",
    "readme_excerpt": "         OpenCodeReview                                                                                            English |  简体中文  |  日本語  |  한국어  |  Русский  |  Türkçe  |  Français  |  Tiếng Việt  |  Bahasa Indonesia  |  Português (Brasil)    --- ## What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we incubated it into an open source project for the community. Simply configure a model endpoint to get started. It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. The agent can read full file contents, search the codebase, inspect other changed files for context, and produce deep reviews — not just surface-level diff feedback. Beyond diff review, `ocr scan` reviews entire files for auditing unfamiliar codebases or directories that have no meaningful diff. Visit the [official website](https://open-codereview.ai) for more details.   ## Benchmark > We continually refine Open Code Review using its performance on the benchmark and real code review tasks from tens of thousands of developers at Alibaba. We balance review quality, token usage, and review time to make the tool practical for everyday use at sc",
    "url": "https://github.com/alibaba/open-code-review",
@@ -413,7 +413,9 @@
      "easyexcel",
      33483
     ]
-   ]
+   ],
+   "price_each": "25 files reviewed",
+   "price_read": "2027-01-01"
   },
   "tags": {
    "domain": "Developer tools",

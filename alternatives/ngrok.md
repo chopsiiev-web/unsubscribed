@@ -1,16 +1,16 @@
 # Open-source alternatives to ngrok
 
-Octelium is our top open-source alternative to ngrok on GitHub. Verdict: Not yet. 4,314 stars, last commit 31 December 2026.
+Octelium is our top open-source alternative to ngrok on GitHub. Verdict: Not yet. 4,315 stars, last commit 2 January 2027.
 
 ngrok costs $10 a month on its own pricing page, read 27 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [ngrok](https://ngrok.com/pricing) | $10 a month | — | — | — | — | — | — |
-| [Octelium](https://github.com/octelium/octelium) | No licence fee | AGPL-3.0 | Your own server, Command line | 4,314 | 2 | 31 December 2026 | Not yet |
+| [Octelium](https://github.com/octelium/octelium) | No licence fee | AGPL-3.0 | Your own server, Command line | 4,315 | 2 | 2 January 2027 | Not yet |
 | [Piko](https://github.com/andydunstall/piko) | No licence fee | MIT | Your own server, Command line | 2,206 | 15 | 25 October 2026 | Not yet |
 
-Price from ngrok's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from ngrok's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

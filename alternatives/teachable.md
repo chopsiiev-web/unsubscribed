@@ -1,15 +1,15 @@
 # Open-source alternatives to Teachable
 
-Frappe Learning is our top open-source alternative to Teachable. Verdict: Test first. 3,597 stars, last commit 31 December 2026.
+Frappe Learning is our top open-source alternative to Teachable. Verdict: Test first. 3,599 stars, last commit 31 December 2026.
 
 Teachable costs $29 a month, billed yearly, read on its pricing page 27 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Teachable](https://teachable.com/pricing) | $29 a month, billed yearly | — | — | — | — | — | — |
-| [Frappe Learning](https://github.com/frappe/lms) | No licence fee | AGPL-3.0 | Your own server | 3,597 | 112 | 31 December 2026 | Test first |
+| [Frappe Learning](https://github.com/frappe/lms) | No licence fee | AGPL-3.0 | Your own server | 3,599 | 112 | 31 December 2026 | Test first |
 
-Price from Teachable's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Teachable's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

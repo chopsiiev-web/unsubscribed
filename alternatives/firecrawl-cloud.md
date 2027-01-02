@@ -1,22 +1,22 @@
 # Open-source alternatives to Firecrawl Cloud
 
-Firecrawl is our top open-source alternative to Firecrawl Cloud on GitHub. Verdict: Test first. 227,654 stars, last commit 31 December 2026.
+Firecrawl is our top open-source alternative to Firecrawl Cloud on GitHub. Verdict: Ready to switch. 228,718 stars, last commit 1 January 2027.
 
-Firecrawl Cloud costs $16 a month, billed yearly, read on its pricing page 13 December 2026. We've reviewed 2 repos that replace it.
+Firecrawl Cloud costs $16 a month, billed yearly, read on its pricing page 1 January 2027. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Firecrawl Cloud](https://www.firecrawl.dev/pricing) | $16 a month, billed yearly | — | — | — | — | — | — |
-| [Firecrawl](https://github.com/firecrawl/firecrawl) | No licence fee | AGPL-3.0 | Your own server, Command line | 227,654 | 183 | 31 December 2026 | Test first |
-| [Wigolo](https://github.com/KnockOutEZ/wigolo) | Read the licence | Custom | Command line, Your own server | 5,760 | 34 | 31 December 2026 | Test first |
+| [Firecrawl](https://github.com/firecrawl/firecrawl) | No licence fee | AGPL-3.0 | Your own server, Command line | 228,718 | 183 | 1 January 2027 | Ready to switch |
+| [Wigolo](https://github.com/KnockOutEZ/wigolo) | Read the licence | Custom | Command line, Your own server | 5,762 | 34 | 1 January 2027 | Test first |
 
-Price from Firecrawl Cloud's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Firecrawl Cloud's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 
 ### How much does Firecrawl Cloud cost?
 
-$16 a month, billed yearly, for the Hobby plan, on Firecrawl Cloud's own pricing page, read 13 December 2026.
+$16 a month, billed yearly, for the Hobby plan, on Firecrawl Cloud's own pricing page, read 1 January 2027.
 
 ### Is there a free open-source alternative to Firecrawl Cloud?
 

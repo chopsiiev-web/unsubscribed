@@ -1,15 +1,15 @@
 # Open-source alternatives to Hatchet Cloud
 
-Hatchet is our top open-source alternative to Hatchet Cloud on GitHub. Verdict: Test first. 8,869 stars, last commit 31 December 2026.
+Hatchet is our top open-source alternative to Hatchet Cloud on GitHub. Verdict: Test first. 9,252 stars, last commit 1 January 2027.
 
 Hatchet Cloud costs $425 a month, yearly contract, read on its pricing page 1 January 2027.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Hatchet Cloud](https://hatchet.run/pricing) | $425 a month, yearly contract | — | — | — | — | — | — |
-| [Hatchet](https://github.com/hatchet-dev/hatchet) | No licence fee | MIT | Your own server, Command line | 8,869 | 97 | 31 December 2026 | Test first |
+| [Hatchet](https://github.com/hatchet-dev/hatchet) | No licence fee | MIT | Your own server, Command line | 9,252 | 97 | 1 January 2027 | Test first |
 
-Price from Hatchet Cloud's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Hatchet Cloud's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

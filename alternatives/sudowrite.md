@@ -1,15 +1,15 @@
 # Open-source alternatives to Sudowrite
 
-Pagekin is our top open-source alternative to Sudowrite. Verdict: Test first. 4,153 stars, last commit 1 January 2027.
+Pagekin is our top open-source alternative to Sudowrite. Verdict: Test first. 4,208 stars, last commit 2 January 2027.
 
 Sudowrite costs $10 a month on its own pricing page, read 1 January 2027.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Sudowrite](https://www.sudowrite.com/pricing) | $10 a month | — | — | — | — | — | — |
-| [Pagekin](https://github.com/EthanYoQ/Pagekin) | No licence fee · bring your own key or account | GPL-3.0 | Desktop app | 4,153 | 19 | 1 January 2027 | Test first |
+| [Pagekin](https://github.com/EthanYoQ/Pagekin) | No licence fee · bring your own key or account | GPL-3.0 | Desktop app | 4,208 | 19 | 2 January 2027 | Test first |
 
-Price from Sudowrite's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Sudowrite's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

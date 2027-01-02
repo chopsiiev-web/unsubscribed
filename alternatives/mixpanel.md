@@ -1,21 +1,21 @@
 # Open-source alternatives to Mixpanel
 
-OpenPanel is our top open-source alternative to Mixpanel. Verdict: Ready to switch. 7,446 stars, last commit 22 December 2026.
+OpenPanel is our top open-source alternative to Mixpanel. Verdict: Ready to switch. 7,450 stars, last commit 22 December 2026.
 
-Mixpanel costs $50 a month, at 2.5M events, read on its pricing page 29 December 2026.
+Mixpanel costs $50 a month, at 2.5M events, read on its pricing page 1 January 2027.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Mixpanel](https://mixpanel.com/pricing/) | $50 a month, at 2.5M events | — | — | — | — | — | — |
-| [OpenPanel](https://github.com/Openpanel-dev/openpanel) | No licence fee | AGPL-3.0 | Your own server | 7,446 | 60 | 22 December 2026 | Ready to switch |
+| [Mixpanel](https://mixpanel.com/pricing/) | $50 a month, at 2.5M events · free up to 2M events a month | — | — | — | — | — | — |
+| [OpenPanel](https://github.com/Openpanel-dev/openpanel) | No licence fee | AGPL-3.0 | Your own server | 7,450 | 60 | 22 December 2026 | Ready to switch |
 
-Price from Mixpanel's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Mixpanel's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 
 ### How much does Mixpanel cost?
 
-$50 a month, at 2.5M events, for the Growth plan, on Mixpanel's own pricing page, read 29 December 2026.
+$50 a month, at 2.5M events, for the Growth plan, on Mixpanel's own pricing page, read 1 January 2027. It's free up to 2M events a month.
 
 ### Is there a free open-source alternative to Mixpanel?
 

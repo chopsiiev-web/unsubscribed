@@ -10,7 +10,7 @@ Typeform costs 28 USD a month on its own pricing page, read 1 January 2027. We'v
 | [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) | Read the licence | Custom | Your own server | 3,832 | 387 | 30 December 2026 | Ready to switch |
 | [Quill Forms](https://github.com/quillforms/quillforms) | No licence fee | LGPL-3.0 | Your own server | 623 | 18 | 13 December 2026 | Test first |
 
-Price from Typeform's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Typeform's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

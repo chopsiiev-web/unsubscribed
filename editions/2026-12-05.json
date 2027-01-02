@@ -366,7 +366,7 @@
   "title": "Airbyte",
   "intro": "Open-source tool for data teams that moves data from apps and databases into a warehouse or a lake.",
   "kind": "try",
-  "body": "Fivetran's pricing page lists a $5 base charge on Standard connections. Airbyte does the same pipeline job and the README has a long list of connectors. If you deploy Airbyte Core yourself you have to run the server, and fixing a broken sync is on you too. There was a commit today, so people are still working on it.",
+  "body": "Fivetran's pricing page lists a $5 base charge on each Standard connection, and the data you move costs extra. Airbyte does the same pipeline job and the README has a long list of connectors. If you deploy Airbyte Core yourself you have to run the server, and fixing a broken sync is on you too. There was a commit today, so people are still working on it.",
   "verdict": "Run Airbyte next to Fivetran on a few connections first and cancel later. Moving every pipeline at once is a big bet.",
   "other_side": "Keep paying if nobody on your team wants to run a data server and keep patching it.",
   "facts": {
@@ -416,7 +416,9 @@
      "quickstarts",
      215
     ]
-   ]
+   ],
+   "price_each": "connection",
+   "price_read": "2027-01-01"
   },
   "tags": {
    "domain": "Analytics & data",

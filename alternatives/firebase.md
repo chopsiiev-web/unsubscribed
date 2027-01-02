@@ -1,21 +1,21 @@
 # Open-source alternatives to Firebase
 
-Nhost is our top open-source alternative to Firebase. Verdict: Test first. 9,425 stars, last commit 31 December 2026.
+Nhost is our top open-source alternative to Firebase. Verdict: Test first. 9,427 stars, last commit 1 January 2027.
 
-Firebase costs $9.37 a month on its own pricing page, read 25 December 2026.
+Firebase costs $9.37 a month per Postgres database on its own pricing page, read 1 January 2027.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Firebase](https://firebase.google.com/pricing) | $9.37 a month | — | — | — | — | — | — |
-| [Nhost](https://github.com/nhost/nhost) | No licence fee | MIT | Your own server, Command line | 9,425 | 174 | 31 December 2026 | Test first |
+| [Firebase](https://firebase.google.com/pricing) | $9.37 a month per Postgres database | — | — | — | — | — | — |
+| [Nhost](https://github.com/nhost/nhost) | No licence fee | MIT | Your own server, Command line | 9,427 | 174 | 1 January 2027 | Test first |
 
-Price from Firebase's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Firebase's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 
 ### How much does Firebase cost?
 
-$9.37 a month for the Pay as you go (Blaze plan) plan, on Firebase's own pricing page, read 25 December 2026.
+$9.37 a month per Postgres database for the Pay as you go (Blaze plan) plan, on Firebase's own pricing page, read 1 January 2027.
 
 ### Is there a free open-source alternative to Firebase?
 

@@ -344,7 +344,7 @@
   "title": "gstack",
   "intro": "Slash commands that set up roles to review and test the code Claude Code or another coding agent just wrote.",
   "kind": "try",
-  "body": "gstack adds review and QA roles to Claude Code or Codex CLI. It's MIT-licensed. The model calls still cost money, and gstack's own eval says one run of the review panel came to $1.60. CodeRabbit Essentials is $1 a credit, and how many credits a task takes changes from task to task. Someone pushed a commit to gstack today, so it's not abandoned. You do have to wire it into your agent and keep it working yourself, and with CodeRabbit you don't.",
+  "body": "gstack adds review and QA roles to Claude Code or Codex CLI. It's MIT-licensed. The model calls still cost money, and gstack's own eval says one run of the review panel came to $1.60. CodeRabbit Essentials charges $1 for every 25 files it reviews. Someone pushed a commit to gstack today, so it's not abandoned. You do have to wire it into your agent and keep it working yourself, and with CodeRabbit you don't.",
   "verdict": "If you already use Claude Code or Codex CLI, try gstack next to CodeRabbit.",
   "other_side": "Keep paying if you want the reviews done for you and don't want to run a coding agent yourself.",
   "facts": {
@@ -365,8 +365,8 @@
    "replaces": "CodeRabbit",
    "plan": "Essentials",
    "price": "$1",
-   "per": "month",
-   "price_quote": "Each credit is $1. Credits used vary by task.",
+   "per": "use",
+   "price_quote": "1 Carrot = $1 | Essentials 1 Carrot per 25 files",
    "pricing_url": "https://www.coderabbit.ai/pricing",
    "readme_excerpt": "# gstack **gstack: ship agent-written code you can trust.** Review that catches blocking bugs, a guard that catches destructive commands, and a PR that carries its own evidence. gstack tests itself in public against the same model running without it, and deletes the skills that lose. Inside Claude Code, Codex CLI (`$` mentions), and other coding agents, gstack gives you slash-command roles: `/office-hours` pushes back on your idea, `/review` catches production bugs in your diff, `/qa` tests in a real browser, and `/gstack-ship` runs the review panel, tests, and opens the PR. Start on any local diff with `/review`, or run `/gstack-ship` when ready to open a PR. Free and MIT-licensed, built by [Garry Tan](https://x.com/garrytan), President & CEO of [Y Combinator](https://www.ycombinator.com/), for daily use. **Read next:** [Every eval, wins and losses](https://github.com/garrytan/gstack-evals) · [How one person's agent crews merged 197 PRs in 14 days, and what that number hides](capy/README.md) · [Why gstack](docs/why-gstack.md) ## Measured - **`/gstack-ship` review panel caught 78.9% of planted bugs vs 42.2% for one plain read on Claude Opus 5.5 (Nov 23, 2026).** Across 30 real gstack PRs with planted bugs (3 trials each, 90 per arm), the `/gstack-ship` first-pass review panel caught 71 of 90 (78.9%) on Claude Opus 5.5 against 38 of 90 (42.2%) for one plain review prompt (+36.7 percentage points, 95.2% range +24.6 to +48.7), at $1.60 vs $0.66 per run (~2.4x cost). On GPT-6.2 S",
    "url": "https://github.com/garrytan/gstack",
@@ -394,7 +394,9 @@
      "g-harness-evals",
      190
     ]
-   ]
+   ],
+   "price_each": "25 files reviewed",
+   "price_read": "2027-01-01"
   },
   "tags": {
    "domain": "Developer tools",

@@ -1,17 +1,17 @@
 # Open-source alternatives to Monarch Money
 
-Actual is our top open-source alternative to Monarch Money. Verdict: Ready to switch. 31,158 stars, last commit 31 December 2026.
+Actual is our top open-source alternative to Monarch Money. Verdict: Ready to switch. 31,197 stars, last commit 1 January 2027.
 
 Monarch Money costs $99.99 a year on its own pricing page, read 26 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Monarch Money](https://www.monarchmoney.com/pricing) | $99.99 a year | — | — | — | — | — | — |
-| [Actual](https://github.com/actualbudget/actual) | No licence fee | MIT | Your own server, Desktop app | 31,158 | 897 | 31 December 2026 | Ready to switch |
-| [Sure](https://github.com/we-promise/sure) | No licence fee | AGPL-3.0 | Your own server | 19,852 | 569 | 31 December 2026 | Ready to switch |
-| [Wealthfolio](https://github.com/wealthfolio/wealthfolio) | No licence fee | AGPL-3.0 | Desktop app, Mobile app | 10,147 | 137 | 31 December 2026 | Test first |
+| [Actual](https://github.com/actualbudget/actual) | No licence fee | MIT | Your own server, Desktop app | 31,197 | 904 | 1 January 2027 | Ready to switch |
+| [Sure](https://github.com/we-promise/sure) | No licence fee | AGPL-3.0 | Your own server | 19,881 | 570 | 2 January 2027 | Ready to switch |
+| [Wealthfolio](https://github.com/wealthfolio/wealthfolio) | No licence fee | AGPL-3.0 | Desktop app, Mobile app | 10,162 | 138 | 2 January 2027 | Test first |
 
-Price from Monarch Money's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Monarch Money's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

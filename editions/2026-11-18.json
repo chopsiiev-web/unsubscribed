@@ -192,7 +192,7 @@
   "title": "Claude Code Security Review",
   "intro": "A GitHub Action from Anthropic that has Claude look over pull requests for security holes, for teams that already review their code on GitHub.",
   "kind": "keep",
-  "body": "CodeRabbit Essentials is $24 per developer a month on the annual plan. This one is from the team that makes claude-code. It reads your pull requests and leaves comments where it finds security issues. You still need your own Claude API key, and it only looks for security problems. The last commit was 280 days ago.",
+  "body": "CodeRabbit Essentials charges $1 for every 25 files it reviews. This one is from the team that makes claude-code. It reads your pull requests and leaves comments where it finds security issues. You still need your own Claude API key, and it only looks for security problems. The last commit was 280 days ago.",
   "verdict": "Keep CodeRabbit. This one only checks security, and nobody has touched it in months.",
   "other_side": "Switch if all you want is security comments on your PRs and you already pay for a Claude API key.",
   "facts": {
@@ -212,9 +212,9 @@
    "stars_per_issue": 101,
    "replaces": "CodeRabbit",
    "plan": "Essentials",
-   "price": "$24",
-   "per": "user per month",
-   "price_quote": "Essentials retains the current Pro price of $30 per developer per month, or $24 per developer per month when billed annually.",
+   "price": "$1",
+   "per": "use",
+   "price_quote": "1 Carrot = $1 | Essentials 1 Carrot per 25 files",
    "pricing_url": "https://www.coderabbit.ai/pricing",
    "readme_excerpt": "# Claude Code Security Reviewer An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities. This action provides intelligent, context-aware security analysis for pull requests using Anthropic's Claude Code tool for deep semantic security analysis. See our blog post [here](https://www.anthropic.com/news/automate-security-reviews-with-claude-code) for more details. ## Features - **AI-Powered Analysis**: Uses Claude's advanced reasoning to detect security vulnerabilities with deep semantic understanding - **Diff-Aware Scanning**: For PRs, only analyzes changed files - **PR Comments**: Automatically comments on PRs with security findings - **Contextual Understanding**: Goes beyond pattern matching to understand code semantics - **Language Agnostic**: Works with any programming language - **False Positive Filtering**: Advanced filtering to reduce noise and focus on real vulnerabilities ## Quick Start Add this to your repository's `.github/workflows/security.yml`: ```yaml name: Security Review permissions: pull-requests: write # Needed for leaving PR comments contents: read on: pull_request: jobs: security: runs-on: ubuntu-latest steps: - uses: actions/checkout@v4 with: ref: ${{ github.event.pull_request.head.sha || github.sha }} fetch-depth: 2 - uses: anthropics/claude-code-security-review@main with: comment-pr: true claude-api-key: ${{ secrets.CLAUDE_API_KEY }} ``` ## Security Considerations This action is not hardened against pr",
    "url": "https://github.com/anthropics/claude-code-security-review",
@@ -243,8 +243,8 @@
      54832
     ]
    ],
-   "price_team_of_10": 240.0,
-   "billing": "yearly"
+   "price_each": "25 files reviewed",
+   "price_read": "2027-01-01"
   },
   "tags": {
    "domain": "Security & privacy",

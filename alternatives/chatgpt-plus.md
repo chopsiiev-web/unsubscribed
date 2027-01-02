@@ -1,17 +1,17 @@
 # Open-source alternatives to ChatGPT Plus
 
-Strata is our top open-source alternative to ChatGPT Plus on GitHub. Verdict: Test first. 72,583 stars, last commit 31 December 2026.
+Strata is our top open-source alternative to ChatGPT Plus on GitHub. Verdict: Test first. 73,061 stars, last commit 1 January 2027.
 
 ChatGPT Plus costs $20 a month on its own pricing page, read 7 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [ChatGPT Plus](https://openai.com/chatgpt/pricing) | $20 a month | — | — | — | — | — | — |
-| [Strata](https://github.com/Niko1221/Strata) | No licence fee | MIT | Desktop app | 72,583 | 655 | 31 December 2026 | Test first |
-| [Jan](https://github.com/janhq/jan) | Read the licence | Custom | Desktop app | 47,007 | 193 | 18 November 2026 | Test first |
-| [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | No licence fee | AGPL-3.0 | Desktop app | 10,807 | 15 | 26 December 2026 | Test first |
+| [Strata](https://github.com/Niko1221/Strata) | No licence fee | MIT | Desktop app | 73,061 | 704 | 1 January 2027 | Test first |
+| [Jan](https://github.com/janhq/jan) | Read the licence | Custom | Desktop app | 47,026 | 193 | 18 November 2026 | Test first |
+| [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | No licence fee | AGPL-3.0 | Desktop app | 10,869 | 15 | 26 December 2026 | Test first |
 
-Price from ChatGPT Plus's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from ChatGPT Plus's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

@@ -1,15 +1,15 @@
 # Open-source alternatives to Maltego
 
-Flowsint is our top open-source alternative to Maltego. Verdict: Test first. 10,571 stars, last commit 28 December 2026.
+Flowsint is our top open-source alternative to Maltego. Verdict: Test first. 10,575 stars, last commit 2 January 2027.
 
 Maltego costs €3000 a year on its own pricing page, read 21 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Maltego](https://www.maltego.com/pricing/) | €3000 a year | — | — | — | — | — | — |
-| [Flowsint](https://github.com/flowsint/flowsint) | No licence fee | Apache-2.0 | Your own server | 10,571 | 30 | 28 December 2026 | Test first |
+| [Flowsint](https://github.com/flowsint/flowsint) | No licence fee | Apache-2.0 | Your own server | 10,575 | 30 | 2 January 2027 | Test first |
 
-Price from Maltego's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Maltego's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

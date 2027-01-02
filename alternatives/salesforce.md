@@ -1,17 +1,17 @@
 # Open-source alternatives to Salesforce Sales Cloud
 
-Twenty is our top open-source alternative to Salesforce Sales Cloud on GitHub. Verdict: Test first. 63,015 stars, last commit 1 January 2027.
+Twenty is our top open-source alternative to Salesforce Sales Cloud on GitHub. Verdict: Test first. 63,056 stars, last commit 1 January 2027.
 
 Salesforce Sales Cloud costs $25 per user a month on its own pricing page, read 30 December 2026. We've reviewed 3 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Salesforce Sales Cloud](https://www.salesforce.com/sales/pricing/) | $25 per user a month | — | — | — | — | — | — |
-| [Twenty](https://github.com/twentyhq/twenty) | Read the licence | Custom | Your own server, Command line | 63,015 | 810 | 1 January 2027 | Test first |
-| [Odoo](https://github.com/odoo/odoo) | Read the licence | Custom | Your own server | 56,795 | 4,476 | 1 January 2027 | Test first |
+| [Twenty](https://github.com/twentyhq/twenty) | Read the licence | Custom | Your own server, Command line | 63,056 | 810 | 1 January 2027 | Test first |
+| [Odoo](https://github.com/odoo/odoo) | Read the licence | Custom | Your own server | 56,806 | 4,477 | 2 January 2027 | Test first |
 | [Wukong AICRM](https://github.com/WuKongOpenSource/Wukong-AICRM) | Read the licence · bring your own key or account | Custom | Your own server | 2,220 | 11 | 11 September 2026 | Not yet |
 
-Price from Salesforce Sales Cloud's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Salesforce Sales Cloud's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

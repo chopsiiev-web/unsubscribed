@@ -28,6 +28,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/cursor.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/datadog-log-management.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/descript.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/devin.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/dex.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/disqus.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/docker-hub.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/docusign-esignature.html
@@ -79,6 +80,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/sentry.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/sketchup.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/slack.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/snyk.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/spotify-premium.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/sudowrite.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/supabase.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/superhuman.html
@@ -86,6 +88,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/tableau.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/teachable.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/teal.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/teamviewer.html
+https://chopsiiev-web.github.io/unsubscribed/alternatives/termius.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/topaz-gigapixel.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/tradingview.html
 https://chopsiiev-web.github.io/unsubscribed/alternatives/trello.html
@@ -196,7 +199,9 @@ https://chopsiiev-web.github.io/unsubscribed/repo/mistral-vibe.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mitmproxy.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mlflow.html
 https://chopsiiev-web.github.io/unsubscribed/repo/moltskin.html
+https://chopsiiev-web.github.io/unsubscribed/repo/monica.html
 https://chopsiiev-web.github.io/unsubscribed/repo/monty.html
+https://chopsiiev-web.github.io/unsubscribed/repo/motty.html
 https://chopsiiev-web.github.io/unsubscribed/repo/n8n.html
 https://chopsiiev-web.github.io/unsubscribed/repo/nectarlink.html
 https://chopsiiev-web.github.io/unsubscribed/repo/nhost.html
@@ -219,7 +224,9 @@ https://chopsiiev-web.github.io/unsubscribed/repo/openpencil.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openproject.html
 https://chopsiiev-web.github.io/unsubscribed/repo/openshot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/opensign.html
+https://chopsiiev-web.github.io/unsubscribed/repo/openspot-music.html
 https://chopsiiev-web.github.io/unsubscribed/repo/orca.html
+https://chopsiiev-web.github.io/unsubscribed/repo/osv-scanner.html
 https://chopsiiev-web.github.io/unsubscribed/repo/paca.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pagekin.html
 https://chopsiiev-web.github.io/unsubscribed/repo/pascal-editor.html
@@ -304,3 +311,4 @@ https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-28.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-29.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2026-12-30.html
 https://chopsiiev-web.github.io/unsubscribed/editions/2027-01-01.html
+https://chopsiiev-web.github.io/unsubscribed/editions/2027-01-02.html

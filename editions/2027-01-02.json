@@ -1,0 +1,261 @@
+[
+ {
+  "title": "Monica",
+  "intro": "An open-source personal CRM for keeping track of your friends and family, so you remember what's going on in their lives.",
+  "kind": "cancel",
+  "body": "Dex Premium is $12 a month. With Monica you log a dinner with a friend once and it shows up on their page and on your timeline. The README says you can use their hosted service or run it on your own server for free. On your own server you keep it running yourself, and there's nobody to call when it breaks.\n\nIt got 149 stars today. On a normal day it gets about 7. The last commit was also today.",
+  "verdict": "If you mostly use Dex to remember people and what you did together, you can cancel it.",
+  "other_side": "Keep paying if you don't want to move your records over or look after the setup yourself.",
+  "facts": {
+   "repo": "monicahq/monica",
+   "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+   "language": "PHP",
+   "stars": 26582,
+   "starsSince": 149,
+   "created": "2017-02-17",
+   "last_commit": "2027-01-02",
+   "license": "AGPL-3.0",
+   "contributors": 34,
+   "commits": 966,
+   "days_old": 3606,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 27,
+   "replaces": "Dex",
+   "plan": "Premium",
+   "price": "$12",
+   "per": "month",
+   "price_quote": "Premium $12 / month",
+   "pricing_url": "https://getdex.com/pricing",
+   "readme_excerpt": "             Monica     Monica is your open-source personal database for life.                          ## Introduction Monica is an open-source personal database for documenting your life. It helps you remember the people you care about, the things you own, the experiences you live, and the knowledge you accumulate, while keeping you in control of your information. Monica started as a personal CRM. Remembering the people you care about is still at its heart. Write down a dinner with a friend once and you can find it on your vault's timeline and on their page. Keep the recipe in a note, too, so you can make it again next year. ### Is Monica for you? You can start with one birthday you keep forgetting, a list of books you lend to friends or the repair history of your bike. You don't need to design a database or connect an AI assistant. Each account belongs to one person. Adding a friend doesn't notify them. You can share a contact by link and choose what the recipient can read. They can't edit the record. We also want couples, families, households and small organizations and communities to keep records together without giving up their private notes. Shared editing is a [goal for the people we build for](docs/STRATEGY.md#who-we-build-for), not a feature available today. ### Where to start Use [the hosted service](https://my.monicahq.com) or run Monica on your own server for free. The [user guide](https://my.monicahq.com/docs) covers both options. ## Main features - **Vaults** k",
+   "url": "https://github.com/monicahq/monica",
+   "strongest_verdict": "cancel",
+   "stars_today": 149,
+   "stars_average_day": 7,
+   "forks_today": 18,
+   "forks_average_day_before": 2.7,
+   "commits_last_12_weeks": 532,
+   "commits_last_full_week": 45,
+   "issues_opened_last_days": 114,
+   "issue_window_days": 24,
+   "owner_public_repos": 30,
+   "owner_stars_all_repos": 27806,
+   "owner_other_top_repos": [
+    [
+     "laravel-cloudflare",
+     353
+    ],
+    [
+     "chandler",
+     280
+    ],
+    [
+     "docker",
+     267
+    ]
+   ],
+   "needs_paid_keys": false,
+   "keys_quote": "Use [the hosted service](https://my.monicahq.com) or run Monica on your own server for free."
+  },
+  "tags": {
+   "domain": "Sales & CRM",
+   "audience": "Just me",
+   "runs": [
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "PHP",
+    87.6
+   ],
+   [
+    "Blade",
+    8.5
+   ],
+   [
+    "Python",
+    2.1
+   ],
+   [
+    "HTML",
+    1.3
+   ],
+   [
+    "Shell",
+    0.4
+   ]
+  ],
+  "image": {
+   "src": "img/monicahq__monica.jpg",
+   "from": "https://raw.githubusercontent.com/monicahq/monica/HEAD/docs/github/app_light_mode.webp",
+   "w": 1400,
+   "h": 788
+  }
+ },
+ {
+  "title": "Motty",
+  "intro": "It's an SSH client for the desktop, and it keeps the whole session in one window, so it's handy if you look after servers.",
+  "kind": "try",
+  "body": "Termius Pro costs $10 a month, and that's only if the whole year is paid up front. Motty is a desktop app, so there's no server to run, and there's a Docker build if you'd rather use it in the browser. It's made by the dbx team and it's been out for 72 days.",
+  "verdict": "Run Motty next to Termius for a few weeks before you cancel anything.",
+  "other_side": "Keep paying if you need a tool that's been around and working for years.",
+  "facts": {
+   "repo": "t8y2/motty",
+   "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+   "language": "Go",
+   "stars": 7196,
+   "starsSince": 124,
+   "created": "2026-10-22",
+   "last_commit": "2027-01-02",
+   "license": "Apache-2.0",
+   "contributors": 191,
+   "commits": 3597,
+   "days_old": 72,
+   "days_since_commit": 0,
+   "issues_ever": 1000,
+   "stars_per_issue": 7,
+   "replaces": "Termius",
+   "plan": "Pro",
+   "price": "$10",
+   "per": "month",
+   "price_quote": "Pro $10 month when paid annually",
+   "billing": "yearly",
+   "pricing_url": "https://termius.com/pricing",
+   "readme_excerpt": "   English |  简体中文  |  日本語  |  Русский                                                     A real session: the file panel, a shell following a deploy log, and the assistant reading the same terminal.     Motty is a desktop SSH client. The terminal, the SFTP panel, port forwards, remote desktops and an AI assistant share one window, so a session does not need a second app for files or a browser tab for a screen. A browser build also runs from a Docker image, for a NAS, a headless server or any machine where you would rather not install a desktop app. The full documentation lives at  ; this file covers the project, the packages and how to build it. ## Sponsors               Infistar puts Claude, GPT, Gemini, Grok, DeepSeek and 200+ other models behind one key: official channels and 100% official models, down to 0.1% of list price, with a thousand routes switched automatically and the recommendation of 100+ top open-source projects. Motty users get ¥5 of credit by registering through this link; in Motty, choose “无限星河AI（Infistar）” under Settings → AI assistant → Add provider.  Visit Infistar        ## Screenshots                                                                                     ## Why Motty?         Hosts stay organised.  Groups, tags, colours and icons, importable from OpenSSH config, PuTTY, MobaXterm and twelve more. Passwords go to an AES-256-GCM vault; the key lives in the system secret store.        A session you can watch.  Split the pane, then read the ho",
+   "url": "https://github.com/t8y2/motty",
+   "strongest_verdict": "try",
+   "stars_today": 124,
+   "stars_average_day": 100,
+   "forks_today": 24,
+   "forks_average_day_before": 12.5,
+   "commits_last_12_weeks": 3198,
+   "commits_last_full_week": 442,
+   "issues_opened_last_days": 208,
+   "issue_window_days": 5,
+   "owner_public_repos": 27,
+   "owner_stars_all_repos": 43343,
+   "owner_other_top_repos": [
+    [
+     "dbx",
+     35714
+    ],
+    [
+     "unihub",
+     297
+    ]
+   ],
+   "needs_paid_keys": false,
+   "keys_quote": "Quick start 1. Open **Hosts** and choose **New host**. 2. Enter a name, address and account name."
+  },
+  "tags": {
+   "domain": "Hosting & DevOps",
+   "audience": "Just me",
+   "runs": [
+    "Desktop app",
+    "Your own server"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "Go",
+    97.5
+   ],
+   [
+    "MDX",
+    0.8
+   ],
+   [
+    "TypeScript",
+    0.5
+   ],
+   [
+    "Shell",
+    0.5
+   ],
+   [
+    "Python",
+    0.4
+   ],
+   [
+    "JavaScript",
+    0.1
+   ]
+  ],
+  "image": {
+   "src": "img/t8y2__motty.jpg",
+   "from": "https://raw.githubusercontent.com/t8y2/motty/HEAD/assets/readme-hero.png",
+   "w": 1400,
+   "h": 875
+  }
+ },
+ {
+  "title": "OpenSpot Music",
+  "intro": "A free music app for phone and computer, for people who want to stream and download songs and don't want to pay for it.",
+  "kind": "keep",
+  "body": "Spotify Premium Individual is $12.99 a month after the first free month. OpenSpot says in its README that it's free, with no ads and no login. You install it as an app, so there's no server to run. It picked up 99 stars today. On a normal day it gets about 6. The last commit was 152 days ago, and it looks like nobody is working on it right now. Spotify has a whole company behind it that keeps the app working.",
+  "verdict": "Stay on Spotify for now. If the repo gets new commits, come back and look again.",
+  "other_side": "Switch if you're fine using an app that might not get fixes anymore.",
+  "facts": {
+   "repo": "BlackHatDevX/openspot-music-app",
+   "description": "OpenSpot is a free, open-source music app that lets you stream and download high-quality tracks across all your devices. With a sleek, intuitive UI built for a seamless experience, it supports Android, iOS, macOS, Windows, and Linux — so you can enjoy your favorite music anywhere, online or offline.",
+   "language": "TypeScript",
+   "stars": 3591,
+   "starsSince": 99,
+   "created": "2025-06-21",
+   "last_commit": "2026-08-03",
+   "license": "MIT",
+   "contributors": 8,
+   "commits": 138,
+   "days_old": 560,
+   "days_since_commit": 152,
+   "issues_ever": 65,
+   "stars_per_issue": 55,
+   "replaces": "Spotify Premium",
+   "plan": "Individual",
+   "price": "$12.99",
+   "per": "month",
+   "price_quote": "$0 for 1 month, then $12.99 per month after.",
+   "pricing_url": "https://www.spotify.com/premium/",
+   "readme_excerpt": "      OpenSpot Music    Stream & download high-quality music, free, no ads, no login.                                🌐 Language     English  |  简体中文  |  繁體中文  |  日本語  |  한국어  |  हिन्दी  |  ไทย  |  Français  |  Deutsch  |  Español  |  Italiano  |  Русский  |  Português  |  Nederlands  |  Polski  |  العربية  |  فارسی  |  Türkçe  |  Tiếng Việt  |  Bahasa Indonesia      ---     --- # 📦 Downloads             &nbsp;       &nbsp;       &nbsp;       &nbsp;               Download(v3.1.5) 👉  HERE     release date: 03/06/2026    ---   ### What's New in v3.1.5 - Import music directly from any public Spotify playlist URL. - Added support for Trending (from Spotify) in 75+ countries. - Fixed an issue where some playlists, albums, or songs appeared empty or incomplete in certain countries. - Fixed downloads being interrupted or killed while running in the background. - Fixed various offline mode issues for a more reliable listening experience. - Minor bug fixes and performance improvements. ### If you have any suggestion (new add-on or fix), message me on telegram > https://t.me/deveIoper_X --- ## ✨ Features   🎧 **High‑Quality Streaming** · 📥 **Offline Downloads** · ❤️ **Likes & Custom Playlists** 🔄 **Background Play** · 🚫 **No Login Required** · 🆓 **100% Free & Ad‑Free**   ### 🌍 Languages Supported (i18n) | 🇩🇪 Deutsch | 🇺🇸 English | 🇪🇸 Español | 🇫🇷 Français | 🇮🇱 עברית | 🇮🇳 हिन्दी | 🇰🇷 한국어 | 🇷🇺 Русский | 🇨🇳 中文 | 🇹🇷 Türkçe | |------------|------------|------------|------------|----------|---",
+   "url": "https://github.com/BlackHatDevX/openspot-music-app",
+   "strongest_verdict": "keep",
+   "stars_today": 99,
+   "stars_average_day": 6,
+   "forks_today": 3,
+   "forks_average_day_before": 1.0,
+   "commits_last_12_weeks": 0,
+   "commits_last_full_week": 0,
+   "issues_opened_last_days": 1,
+   "issue_window_days": 30,
+   "needs_paid_keys": false,
+   "keys_quote": "Stream & download high-quality music, free, no ads, no login."
+  },
+  "tags": {
+   "domain": "Video & audio",
+   "audience": "Just me",
+   "runs": [
+    "Mobile app",
+    "Desktop app"
+   ],
+   "needs_paid_keys": false
+  },
+  "langs": [
+   [
+    "TypeScript",
+    98.1
+   ],
+   [
+    "JavaScript",
+    1.4
+   ],
+   [
+    "Rust",
+    0.5
+   ]
+  ],
+  "image": null
+ }
+]

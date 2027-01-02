@@ -1,22 +1,22 @@
 # Open-source alternatives to Multilogin
 
-Donut Browser is our top open-source alternative to Multilogin. Verdict: Test first. 5,198 stars, last commit 1 January 2027.
+Donut Browser is our top open-source alternative to Multilogin. Verdict: Test first. 5,207 stars, last commit 2 January 2027.
 
-Multilogin costs $7.67 a month, billed yearly, read on its pricing page 29 December 2026. We've reviewed 2 repos that replace it.
+Multilogin costs $7.67 a month, billed yearly, at 10 profiles, read on its pricing page 1 January 2027. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Multilogin](https://multilogin.com/pricing/) | $7.67 a month, billed yearly | — | — | — | — | — | — |
-| [Donut Browser](https://github.com/donutbrowser/donutbrowser) | No licence fee | AGPL-3.0 | Desktop app | 5,198 | 15 | 1 January 2027 | Test first |
-| [Moltskin](https://github.com/yushui2022/Moltskin-Browser) | No licence fee | MIT | Desktop app, Command line | 3,280 | 27 | 1 January 2027 | Test first |
+| [Multilogin](https://multilogin.com/pricing/) | $7.67 a month, billed yearly, at 10 profiles | — | — | — | — | — | — |
+| [Donut Browser](https://github.com/donutbrowser/donutbrowser) | No licence fee | AGPL-3.0 | Desktop app | 5,207 | 15 | 2 January 2027 | Test first |
+| [Moltskin](https://github.com/yushui2022/Moltskin-Browser) | No licence fee | MIT | Desktop app, Command line | 3,379 | 27 | 2 January 2027 | Test first |
 
-Price from Multilogin's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Multilogin's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 
 ### How much does Multilogin cost?
 
-$7.67 a month, billed yearly, for the Pro plan, on Multilogin's own pricing page, read 29 December 2026.
+$7.67 a month, billed yearly, at 10 profiles, for the Pro plan, on Multilogin's own pricing page, read 1 January 2027.
 
 ### Is there a free open-source alternative to Multilogin?
 

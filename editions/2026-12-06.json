@@ -103,7 +103,9 @@
    "commits_last_full_week": 21,
    "issues_opened_last_days": 19,
    "issue_window_days": 30,
-   "billing": "yearly"
+   "billing": "yearly",
+   "price_at": "10 profiles",
+   "price_read": "2027-01-01"
   },
   "tags": {
    "domain": "Security & privacy",

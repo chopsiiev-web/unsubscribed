@@ -1,22 +1,22 @@
 # Open-source alternatives to Datadog Log Management
 
-Loki is our top open-source alternative to Datadog Log Management. Verdict: Test first. 29,695 stars, last commit 29 December 2026.
+Loki is our top open-source alternative to Datadog Log Management. Verdict: Test first. 29,699 stars, last commit 29 December 2026.
 
-Datadog Log Management costs $15 a month, billed yearly, read on its pricing page 26 December 2026. We've reviewed 2 repos that replace it.
+Datadog Log Management costs $15 a month per host, billed yearly, read on its pricing page 1 January 2027. We've reviewed 2 repos.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
-| [Datadog Log Management](https://www.datadoghq.com/pricing/) | $15 a month, billed yearly | — | — | — | — | — | — |
-| [Loki](https://github.com/grafana/loki) | No licence fee | AGPL-3.0 | Your own server | 29,695 | 1,404 | 29 December 2026 | Test first |
-| [OpenObserve](https://github.com/openobserve/openobserve) | No licence fee | AGPL-3.0 | Your own server | 23,572 | 196 | 1 January 2027 | Test first |
+| [Datadog Log Management](https://www.datadoghq.com/pricing/) | $15 a month per host, billed yearly | — | — | — | — | — | — |
+| [Loki](https://github.com/grafana/loki) | No licence fee | AGPL-3.0 | Your own server | 29,699 | 1,404 | 29 December 2026 | Test first |
+| [OpenObserve](https://github.com/openobserve/openobserve) | No licence fee | AGPL-3.0 | Your own server | 23,582 | 196 | 2 January 2027 | Test first |
 
-Price from Datadog Log Management's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Datadog Log Management's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 
 ### How much does Datadog Log Management cost?
 
-$15 a month, billed yearly, for the Infrastructure Pro plan, on Datadog Log Management's own pricing page, read 26 December 2026.
+$15 a month per host, billed yearly, for the Infrastructure Pro plan, on Datadog Log Management's own pricing page, read 1 January 2027.
 
 ### Is there a free open-source alternative to Datadog Log Management?
 

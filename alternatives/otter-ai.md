@@ -1,15 +1,15 @@
 # Open-source alternatives to Otter.ai
 
-Whisper is our top open-source alternative to Otter.ai. Verdict: Not yet. 117,187 stars, last commit 31 August 2026.
+Whisper is our top open-source alternative to Otter.ai. Verdict: Not yet. 117,331 stars, last commit 31 August 2026.
 
 Otter.ai costs $6.67 a month, billed yearly, read on its pricing page 28 December 2026.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Otter.ai](https://otter.ai/pricing) | $6.67 a month, billed yearly | — | — | — | — | — | — |
-| [Whisper](https://github.com/openai/whisper) | No licence fee | MIT | Command line, Your own server | 117,187 | 84 | 31 August 2026 | Not yet |
+| [Whisper](https://github.com/openai/whisper) | No licence fee | MIT | Command line, Your own server | 117,331 | 84 | 31 August 2026 | Not yet |
 
-Price from Otter.ai's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Otter.ai's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

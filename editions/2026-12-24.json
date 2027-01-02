@@ -85,7 +85,7 @@
   "title": "n8n",
   "intro": "It runs on your own server, and you connect your apps and AI by dragging boxes and lines on a screen.",
   "kind": "cancel",
-  "body": "Zapier Professional costs $19.99 a month if you pay for the year. n8n is the same kind of thing, and you build the automations on a canvas the way you would in Zapier. The README has a long list of apps it connects to. You run it on your own server with Docker, so anything that breaks is on you. For the AI steps you put in your own model keys. Someone pushed a commit today.",
+  "body": "Zapier Professional costs $19.99 a month for 750 tasks, if you pay for the year. n8n is the same kind of thing, and you build the automations on a canvas the way you would in Zapier. The README has a long list of apps it connects to. You run it on your own server with Docker, so anything that breaks is on you. For the AI steps you put in your own model keys. Someone pushed a commit today.",
   "verdict": "It needs a Docker container that stays up, and a team that can handle that can stop paying for Zapier.",
   "other_side": "Keep paying if you don't want to ever think about a server.",
   "facts": {
@@ -136,7 +136,9 @@
      1899
     ]
    ],
-   "billing": "yearly"
+   "billing": "yearly",
+   "price_at": "750 tasks a month",
+   "price_read": "2027-01-01"
   },
   "tags": {
    "domain": "Automation",

@@ -1,18 +1,18 @@
 # Open-source alternatives to Slack
 
-Rocket.Chat is our top open-source alternative to Slack on GitHub. Verdict: Ready to switch. 46,954 stars, last commit 30 December 2026.
+Rocket.Chat is our top open-source alternative to Slack on GitHub. Verdict: Ready to switch. 46,968 stars, last commit 30 December 2026.
 
 Slack costs $7.25 per user a month, billed yearly, read on its pricing page 31 December 2026. We've reviewed 4 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Slack](https://slack.com/pricing) | $7.25 per user a month, billed yearly | — | — | — | — | — | — |
-| [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Read the licence | Custom | Your own server, Mobile app | 46,954 | 1,115 | 30 December 2026 | Ready to switch |
-| [Zulip](https://github.com/zulip/zulip) | No licence fee | Apache-2.0 | Your own server | 26,588 | 1,394 | 1 January 2027 | Ready to switch |
-| [agentes.chat](https://github.com/agentes-chat/agentes-chat) | No licence fee · bring your own key or account | AGPL-3.0 | Your own server, Mobile app | 2,536 | 73 | 1 January 2027 | Test first |
-| [Quiet](https://github.com/TryQuiet/quiet) | No licence fee | GPL-3.0 | Desktop app, Mobile app | 2,674 | 60 | 27 October 2026 | Not yet |
+| [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Read the licence | Custom | Your own server, Mobile app | 46,968 | 1,115 | 30 December 2026 | Ready to switch |
+| [Zulip](https://github.com/zulip/zulip) | No licence fee | Apache-2.0 | Your own server | 26,592 | 1,394 | 2 January 2027 | Ready to switch |
+| [agentes.chat](https://github.com/agentes-chat/agentes-chat) | No licence fee · bring your own key or account | AGPL-3.0 | Your own server, Mobile app | 2,542 | 74 | 2 January 2027 | Test first |
+| [Quiet](https://github.com/TryQuiet/quiet) | No licence fee | GPL-3.0 | Desktop app, Mobile app | 2,676 | 60 | 27 October 2026 | Not yet |
 
-Price from Slack's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Slack's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

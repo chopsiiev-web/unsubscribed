@@ -1,15 +1,15 @@
 # Open-source alternatives to CleanMyMac
 
-MangoDisk is our top open-source alternative to CleanMyMac on GitHub. Verdict: Test first. 8,363 stars, last commit 26 December 2026.
+MangoDisk is our top open-source alternative to CleanMyMac on GitHub. Verdict: Test first. 8,445 stars, last commit 26 December 2026.
 
 CleanMyMac costs $3.33 a month, billed yearly, read on its pricing page 1 January 2027.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [CleanMyMac](https://macpaw.com/store/cleanmymac) | $3.33 a month, billed yearly | — | — | — | — | — | — |
-| [MangoDisk](https://github.com/harry0703/MangoDisk) | No licence fee | GPL-3.0 | Desktop app | 8,363 | 7 | 26 December 2026 | Test first |
+| [MangoDisk](https://github.com/harry0703/MangoDisk) | No licence fee | GPL-3.0 | Desktop app | 8,445 | 7 | 26 December 2026 | Test first |
 
-Price from CleanMyMac's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from CleanMyMac's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 

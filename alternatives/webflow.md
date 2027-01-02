@@ -1,16 +1,16 @@
 # Open-source alternatives to Webflow
 
-Webstudio is our top open-source alternative to Webflow on GitHub. Verdict: Ready to switch. 9,275 stars, last commit 31 December 2026.
+Webstudio is our top open-source alternative to Webflow on GitHub. Verdict: Ready to switch. 9,275 stars, last commit 1 January 2027.
 
 Webflow costs $15 a month, billed yearly, read on its pricing page 30 December 2026. We've reviewed 2 repos that replace it.
 
 | Option | Cost | Licence | Runs as | Stars | Contributors | Last commit | Verdict |
 |---|---|---|---|--:|--:|---|---|
 | [Webflow](https://webflow.com/pricing) | $15 a month, billed yearly | — | — | — | — | — | — |
-| [Webstudio](https://github.com/webstudio-is/webstudio) | No licence fee | AGPL-3.0 | Your own server | 9,275 | 52 | 31 December 2026 | Ready to switch |
-| [Instatic](https://github.com/CoreBunch/Instatic) | No licence fee | MIT | Your own server | 9,247 | 46 | 1 January 2027 | Ready to switch |
+| [Webstudio](https://github.com/webstudio-is/webstudio) | No licence fee | AGPL-3.0 | Your own server | 9,275 | 52 | 1 January 2027 | Ready to switch |
+| [Instatic](https://github.com/CoreBunch/Instatic) | No licence fee | MIT | Your own server | 9,252 | 46 | 1 January 2027 | Ready to switch |
 
-Price from Webflow's own pricing page. Repo numbers from GitHub, refreshed 1 January 2027.
+Price from Webflow's own pricing page. Repo numbers from GitHub, refreshed 2 January 2027.
 
 ## Questions people ask
 
