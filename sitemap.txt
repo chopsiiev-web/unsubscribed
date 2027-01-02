@@ -102,6 +102,7 @@ https://chopsiiev-web.github.io/unsubscribed/alternatives/zendesk.html
 https://chopsiiev-web.github.io/unsubscribed/repo/actual.html
 https://chopsiiev-web.github.io/unsubscribed/repo/affine.html
 https://chopsiiev-web.github.io/unsubscribed/repo/agentes-chat.html
+https://chopsiiev-web.github.io/unsubscribed/repo/agenticos.html
 https://chopsiiev-web.github.io/unsubscribed/repo/agnes-video-generator.html
 https://chopsiiev-web.github.io/unsubscribed/repo/ai-youtube-shorts-generator.html
 https://chopsiiev-web.github.io/unsubscribed/repo/airbyte.html
@@ -124,6 +125,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/cap.html
 https://chopsiiev-web.github.io/unsubscribed/repo/chatwoot.html
 https://chopsiiev-web.github.io/unsubscribed/repo/claude-code-security-review.html
 https://chopsiiev-web.github.io/unsubscribed/repo/cline.html
+https://chopsiiev-web.github.io/unsubscribed/repo/clips-kitty.html
 https://chopsiiev-web.github.io/unsubscribed/repo/compositor.html
 https://chopsiiev-web.github.io/unsubscribed/repo/crossdesk.html
 https://chopsiiev-web.github.io/unsubscribed/repo/dataease.html
@@ -143,6 +145,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/edgeever.html
 https://chopsiiev-web.github.io/unsubscribed/repo/editkin.html
 https://chopsiiev-web.github.io/unsubscribed/repo/effectcraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/erpnext.html
+https://chopsiiev-web.github.io/unsubscribed/repo/fastcrw.html
 https://chopsiiev-web.github.io/unsubscribed/repo/firecrawl.html
 https://chopsiiev-web.github.io/unsubscribed/repo/flectar-mail.html
 https://chopsiiev-web.github.io/unsubscribed/repo/flowsint.html
@@ -166,6 +169,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/hatchet.html
 https://chopsiiev-web.github.io/unsubscribed/repo/hex.html
 https://chopsiiev-web.github.io/unsubscribed/repo/hoppscotch.html
 https://chopsiiev-web.github.io/unsubscribed/repo/horizon.html
+https://chopsiiev-web.github.io/unsubscribed/repo/hotclip.html
 https://chopsiiev-web.github.io/unsubscribed/repo/hyperframes.html
 https://chopsiiev-web.github.io/unsubscribed/repo/immich.html
 https://chopsiiev-web.github.io/unsubscribed/repo/inbox-zero.html
@@ -188,6 +192,7 @@ https://chopsiiev-web.github.io/unsubscribed/repo/limesurvey.html
 https://chopsiiev-web.github.io/unsubscribed/repo/locally-uncensored.html
 https://chopsiiev-web.github.io/unsubscribed/repo/logto.html
 https://chopsiiev-web.github.io/unsubscribed/repo/loki.html
+https://chopsiiev-web.github.io/unsubscribed/repo/lowcoder.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mailcraft.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mailflare.html
 https://chopsiiev-web.github.io/unsubscribed/repo/mangodisk.html
